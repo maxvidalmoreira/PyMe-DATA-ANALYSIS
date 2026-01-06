@@ -1,0 +1,1804 @@
+fecha_servicio,sucursal,canal_origen,cliente,servicio,categoria_servicio,monto,costo,folio
+2025-08-01,Matriz,WhatsApp,Cliente D,Clase privada,Educación,512.58,150.52,S20250801-7342
+2025-08-01,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,282.99,116.64,S20250801-3438
+2025-08-01,Sucursal 2,Web,Cliente G,Masaje 60 min,Wellness,914.72,398.87,S20250801-8443
+2025-08-01,Sucursal 2,WhatsApp,Cliente A,Asesoría 1h,Consultoría,792.96,200.84,S20250801-4510
+2025-08-01,Sucursal 2,Instagram,Cliente E,Manicure,Estética,245.52,98.97,S20250801-2627
+2025-08-01,Matriz,WhatsApp,Cliente A,Facial express,Wellness,447.91,196.42,S20250801-2199
+2025-08-01,Matriz,Instagram,Cliente D,Corte de cabello,Estética,304.56,119.53,S20250801-7512
+2025-08-01,Matriz,Referido,Cliente F,Clase privada,Educación,534.4,168.82,S20250801-1990
+2025-08-02,Sucursal 2,Instagram,Cliente H,Masaje 60 min,Wellness,892.27,384.29,S20250802-9811
+2025-08-02,Matriz,Instagram,Cliente C,Corte de cabello,Estética,291.67,116.55,S20250802-8805
+2025-08-02,Sucursal 2,WhatsApp,Cliente C,Manicure,Estética,238.71,91.09,S20250802-2925
+2025-08-02,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,966.37,431.72,S20250802-8509
+2025-08-02,Sucursal 2,Referido,Cliente H,Manicure,Estética,216.06,85.79,S20250802-5752
+2025-08-02,Matriz,Walk-in,Cliente H,Clase privada,Educación,534.45,168.49,S20250802-3337
+2025-08-02,Sucursal 2,Walk-in,Cliente H,Corte de cabello,Estética,286.83,117.01,S20250802-5811
+2025-08-02,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,279.04,114.98,S20250802-3903
+2025-08-02,Sucursal 2,Referido,Cliente A,Corte de cabello,Estética,294.93,123.25,S20250802-7825
+2025-08-02,Matriz,Web,Cliente A,Corte de cabello,Estética,278.83,107.86,S20250802-2067
+2025-08-02,Sucursal 2,Web,Cliente D,Manicure,Estética,215.94,90.74,S20250802-9930
+2025-08-02,Matriz,Instagram,Cliente D,Clase privada,Educación,515.51,146.55,S20250802-1869
+2025-08-02,Matriz,Referido,Cliente D,Clase privada,Educación,509.86,156.6,S20250802-9451
+2025-08-02,Matriz,Instagram,Cliente G,Asesoría 1h,Consultoría,806.41,204.03,S20250802-1159
+2025-08-02,Sucursal 2,WhatsApp,Cliente B,Facial express,Wellness,448.27,200.64,S20250802-5182
+2025-08-02,Matriz,Web,Cliente D,Facial express,Wellness,436.46,187.83,S20250802-7905
+2025-08-02,Matriz,WhatsApp,Cliente I,Manicure,Estética,236.13,96.83,S20250802-8045
+2025-08-02,Matriz,Web,Cliente I,Clase privada,Educación,520.03,147.79,S20250802-1483
+2025-08-03,Sucursal 2,Walk-in,Cliente J,Asesoría 1h,Consultoría,721.97,178.42,S20250803-3408
+2025-08-03,Matriz,WhatsApp,Cliente E,Manicure,Estética,233.28,91.54,S20250803-1295
+2025-08-03,Matriz,Referido,Cliente D,Masaje 60 min,Wellness,848.95,368.82,S20250803-8077
+2025-08-03,Sucursal 2,Web,Cliente C,Clase privada,Educación,483.1,142.59,S20250803-6441
+2025-08-03,Sucursal 2,WhatsApp,Cliente A,Facial express,Wellness,445.26,211.77,S20250803-8568
+2025-08-03,Sucursal 2,WhatsApp,Cliente I,Corte de cabello,Estética,273.49,102.59,S20250803-9388
+2025-08-03,Sucursal 2,Walk-in,Cliente H,Corte de cabello,Estética,290.79,113.64,S20250803-8256
+2025-08-03,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,271.52,106.75,S20250803-4571
+2025-08-03,Matriz,Referido,Cliente J,Asesoría 1h,Consultoría,758.37,190.19,S20250803-9189
+2025-08-03,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,762.77,188.69,S20250803-6331
+2025-08-03,Matriz,WhatsApp,Cliente I,Clase privada,Educación,500.67,145.39,S20250803-4373
+2025-08-03,Matriz,Walk-in,Cliente J,Asesoría 1h,Consultoría,718.48,176.31,S20250803-2715
+2025-08-03,Matriz,Referido,Cliente I,Masaje 60 min,Wellness,883.35,377.52,S20250803-6184
+2025-08-03,Matriz,Referido,Cliente I,Corte de cabello,Estética,266.6,110.36,S20250803-3112
+2025-08-03,Matriz,Walk-in,Cliente E,Corte de cabello,Estética,292.26,122.29,S20250803-8267
+2025-08-04,Matriz,Web,Cliente C,Facial express,Wellness,469.47,216.52,S20250804-8165
+2025-08-04,Matriz,Walk-in,Cliente J,Corte de cabello,Estética,298.37,121.48,S20250804-6264
+2025-08-04,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,887.74,395.84,S20250804-6732
+2025-08-04,Sucursal 2,Walk-in,Cliente G,Masaje 60 min,Wellness,910.56,414.57,S20250804-9089
+2025-08-04,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,278.24,110.15,S20250804-3469
+2025-08-04,Matriz,Walk-in,Cliente H,Manicure,Estética,219.48,85.73,S20250804-1445
+2025-08-04,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,814.57,206.62,S20250804-1463
+2025-08-04,Sucursal 2,Instagram,Cliente B,Corte de cabello,Estética,258.27,105.9,S20250804-8644
+2025-08-04,Matriz,Web,Cliente F,Asesoría 1h,Consultoría,725.9,180.26,S20250804-1985
+2025-08-04,Matriz,Walk-in,Cliente H,Manicure,Estética,220.04,90.28,S20250804-6642
+2025-08-04,Matriz,Web,Cliente A,Clase privada,Educación,499.21,151.0,S20250804-4562
+2025-08-04,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,746.17,199.11,S20250804-4507
+2025-08-04,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,898.57,393.93,S20250804-7011
+2025-08-04,Matriz,Web,Cliente I,Clase privada,Educación,474.8,142.5,S20250804-4172
+2025-08-04,Matriz,Instagram,Cliente A,Facial express,Wellness,442.22,200.05,S20250804-8262
+2025-08-04,Matriz,Instagram,Cliente J,Facial express,Wellness,457.69,199.06,S20250804-4987
+2025-08-04,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,752.15,184.1,S20250804-3591
+2025-08-05,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,693.29,168.56,S20250805-5682
+2025-08-05,Matriz,Web,Cliente I,Clase privada,Educación,470.6,138.27,S20250805-5965
+2025-08-05,Matriz,Referido,Cliente E,Clase privada,Educación,462.15,137.22,S20250805-1042
+2025-08-05,Matriz,Instagram,Cliente H,Corte de cabello,Estética,252.64,104.93,S20250805-2734
+2025-08-05,Matriz,WhatsApp,Cliente I,Masaje 60 min,Wellness,875.97,389.86,S20250805-2866
+2025-08-05,Matriz,Instagram,Cliente D,Corte de cabello,Estética,269.09,104.71,S20250805-2787
+2025-08-05,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,715.28,170.91,S20250805-9898
+2025-08-05,Matriz,WhatsApp,Cliente B,Corte de cabello,Estética,265.33,106.49,S20250805-2394
+2025-08-05,Sucursal 2,WhatsApp,Cliente H,Facial express,Wellness,421.4,193.64,S20250805-3971
+2025-08-05,Matriz,Referido,Cliente I,Facial express,Wellness,414.11,187.02,S20250805-3386
+2025-08-05,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,727.73,184.69,S20250805-4425
+2025-08-05,Sucursal 2,WhatsApp,Cliente B,Clase privada,Educación,474.53,149.19,S20250805-2560
+2025-08-05,Matriz,Walk-in,Cliente B,Corte de cabello,Estética,274.09,111.7,S20250805-4196
+2025-08-05,Matriz,Web,Cliente H,Corte de cabello,Estética,258.56,103.65,S20250805-3832
+2025-08-05,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,697.7,184.75,S20250805-1155
+2025-08-05,Matriz,Walk-in,Cliente D,Manicure,Estética,212.02,82.94,S20250805-3616
+2025-08-05,Matriz,Referido,Cliente B,Masaje 60 min,Wellness,883.31,410.17,S20250805-4924
+2025-08-05,Matriz,Referido,Cliente G,Asesoría 1h,Consultoría,696.71,175.05,S20250805-8574
+2025-08-06,Matriz,Instagram,Cliente H,Clase privada,Educación,548.13,164.64,S20250806-4330
+2025-08-06,Matriz,Walk-in,Cliente H,Manicure,Estética,223.01,97.28,S20250806-7819
+2025-08-06,Matriz,Instagram,Cliente I,Clase privada,Educación,499.86,144.82,S20250806-8158
+2025-08-06,Matriz,WhatsApp,Cliente E,Clase privada,Educación,481.72,145.1,S20250806-1541
+2025-08-06,Matriz,Instagram,Cliente H,Facial express,Wellness,463.5,203.28,S20250806-7560
+2025-08-06,Sucursal 2,WhatsApp,Cliente E,Asesoría 1h,Consultoría,690.9,175.57,S20250806-3197
+2025-08-07,Matriz,Instagram,Cliente B,Asesoría 1h,Consultoría,743.77,183.23,S20250807-2640
+2025-08-07,Matriz,Referido,Cliente E,Asesoría 1h,Consultoría,724.13,186.88,S20250807-4619
+2025-08-07,Matriz,Web,Cliente B,Masaje 60 min,Wellness,894.02,386.91,S20250807-5755
+2025-08-07,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,269.11,106.21,S20250807-1605
+2025-08-07,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,264.13,104.04,S20250807-3507
+2025-08-07,Matriz,Referido,Cliente H,Corte de cabello,Estética,292.35,119.8,S20250807-2613
+2025-08-07,Matriz,Instagram,Cliente B,Masaje 60 min,Wellness,934.59,432.47,S20250807-2716
+2025-08-07,Matriz,Walk-in,Cliente J,Manicure,Estética,221.25,89.44,S20250807-9044
+2025-08-07,Matriz,Referido,Cliente G,Manicure,Estética,205.16,83.85,S20250807-1584
+2025-08-07,Matriz,Walk-in,Cliente H,Facial express,Wellness,460.84,208.77,S20250807-8374
+2025-08-07,Matriz,Instagram,Cliente E,Facial express,Wellness,453.87,197.81,S20250807-8755
+2025-08-07,Matriz,WhatsApp,Cliente B,Manicure,Estética,215.92,82.4,S20250807-9293
+2025-08-07,Matriz,Walk-in,Cliente C,Clase privada,Educación,490.55,146.04,S20250807-9233
+2025-08-07,Sucursal 2,Walk-in,Cliente E,Facial express,Wellness,438.64,204.0,S20250807-9484
+2025-08-07,Matriz,WhatsApp,Cliente D,Clase privada,Educación,483.72,146.49,S20250807-6239
+2025-08-07,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,906.9,405.95,S20250807-4945
+2025-08-07,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,510.7,154.93,S20250807-6838
+2025-08-07,Matriz,Instagram,Cliente B,Corte de cabello,Estética,275.84,114.53,S20250807-3421
+2025-08-08,Matriz,Walk-in,Cliente F,Corte de cabello,Estética,292.35,119.04,S20250808-4484
+2025-08-08,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,755.91,183.95,S20250808-8807
+2025-08-08,Sucursal 2,Instagram,Cliente D,Corte de cabello,Estética,295.93,126.3,S20250808-3030
+2025-08-08,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,748.96,180.77,S20250808-4789
+2025-08-08,Sucursal 2,WhatsApp,Cliente D,Manicure,Estética,224.14,88.51,S20250808-9202
+2025-08-08,Matriz,Walk-in,Cliente H,Masaje 60 min,Wellness,947.37,439.17,S20250808-6210
+2025-08-08,Sucursal 2,WhatsApp,Cliente H,Manicure,Estética,229.5,93.38,S20250808-8635
+2025-08-08,Sucursal 2,Instagram,Cliente H,Manicure,Estética,231.23,90.97,S20250808-2762
+2025-08-09,Matriz,Web,Cliente A,Asesoría 1h,Consultoría,772.88,195.99,S20250809-7810
+2025-08-09,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,296.13,123.03,S20250809-6468
+2025-08-09,Matriz,Web,Cliente C,Manicure,Estética,232.85,92.85,S20250809-5885
+2025-08-09,Matriz,Referido,Cliente F,Clase privada,Educación,502.06,147.34,S20250809-9572
+2025-08-09,Sucursal 2,Instagram,Cliente G,Asesoría 1h,Consultoría,799.06,201.67,S20250809-3385
+2025-08-09,Matriz,Web,Cliente G,Corte de cabello,Estética,312.94,122.98,S20250809-5179
+2025-08-09,Matriz,WhatsApp,Cliente C,Facial express,Wellness,484.66,217.76,S20250809-5615
+2025-08-09,Sucursal 2,Instagram,Cliente E,Manicure,Estética,212.71,82.29,S20250809-6536
+2025-08-09,Sucursal 2,Walk-in,Cliente G,Asesoría 1h,Consultoría,796.01,197.07,S20250809-3881
+2025-08-09,Matriz,WhatsApp,Cliente B,Facial express,Wellness,460.79,214.14,S20250809-5619
+2025-08-09,Sucursal 2,Walk-in,Cliente H,Facial express,Wellness,468.93,212.93,S20250809-1345
+2025-08-09,Matriz,Instagram,Cliente I,Clase privada,Educación,541.02,160.28,S20250809-6989
+2025-08-09,Matriz,Instagram,Cliente B,Corte de cabello,Estética,301.66,117.28,S20250809-3006
+2025-08-10,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,713.48,184.24,S20250810-7309
+2025-08-10,Matriz,Walk-in,Cliente A,Facial express,Wellness,473.09,217.55,S20250810-8111
+2025-08-10,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,728.87,180.55,S20250810-4504
+2025-08-10,Matriz,Instagram,Cliente H,Manicure,Estética,212.28,82.67,S20250810-7377
+2025-08-10,Matriz,WhatsApp,Cliente B,Manicure,Estética,221.33,87.38,S20250810-1938
+2025-08-10,Sucursal 2,Walk-in,Cliente D,Masaje 60 min,Wellness,940.91,404.52,S20250810-2631
+2025-08-10,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,735.53,177.5,S20250810-6316
+2025-08-10,Matriz,WhatsApp,Cliente D,Facial express,Wellness,427.64,202.96,S20250810-9327
+2025-08-10,Matriz,Walk-in,Cliente F,Manicure,Estética,233.48,94.56,S20250810-4793
+2025-08-10,Matriz,Web,Cliente G,Asesoría 1h,Consultoría,765.68,194.84,S20250810-2411
+2025-08-10,Matriz,Referido,Cliente B,Masaje 60 min,Wellness,901.78,369.2,S20250810-6214
+2025-08-10,Matriz,Instagram,Cliente B,Corte de cabello,Estética,255.65,103.97,S20250810-1599
+2025-08-10,Matriz,WhatsApp,Cliente J,Manicure,Estética,198.16,82.5,S20250810-3184
+2025-08-10,Matriz,Instagram,Cliente I,Corte de cabello,Estética,288.87,116.57,S20250810-1199
+2025-08-10,Matriz,WhatsApp,Cliente E,Corte de cabello,Estética,283.98,115.89,S20250810-5983
+2025-08-10,Matriz,WhatsApp,Cliente E,Masaje 60 min,Wellness,878.64,416.46,S20250810-7954
+2025-08-10,Matriz,WhatsApp,Cliente F,Facial express,Wellness,445.27,194.93,S20250810-9166
+2025-08-11,Matriz,Walk-in,Cliente B,Masaje 60 min,Wellness,964.33,435.57,S20250811-2432
+2025-08-11,Matriz,Web,Cliente C,Asesoría 1h,Consultoría,759.39,196.43,S20250811-7500
+2025-08-11,Matriz,Instagram,Cliente H,Masaje 60 min,Wellness,976.59,438.88,S20250811-5857
+2025-08-11,Matriz,Walk-in,Cliente J,Facial express,Wellness,451.68,194.92,S20250811-5842
+2025-08-11,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,750.55,196.76,S20250811-1958
+2025-08-11,Matriz,Walk-in,Cliente A,Manicure,Estética,213.33,83.04,S20250811-9368
+2025-08-11,Matriz,Walk-in,Cliente E,Manicure,Estética,205.33,79.02,S20250811-8325
+2025-08-11,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,265.44,106.18,S20250811-2186
+2025-08-11,Sucursal 2,Referido,Cliente C,Clase privada,Educación,505.35,142.58,S20250811-7536
+2025-08-11,Matriz,Instagram,Cliente F,Corte de cabello,Estética,284.56,118.11,S20250811-9868
+2025-08-11,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,774.58,189.29,S20250811-3289
+2025-08-11,Matriz,Walk-in,Cliente J,Masaje 60 min,Wellness,928.61,411.5,S20250811-4666
+2025-08-11,Matriz,WhatsApp,Cliente J,Manicure,Estética,210.3,80.62,S20250811-3113
+2025-08-11,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,705.97,174.69,S20250811-3386
+2025-08-11,Matriz,Web,Cliente J,Masaje 60 min,Wellness,920.73,392.29,S20250811-2508
+2025-08-12,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,655.95,169.57,S20250812-1867
+2025-08-12,Matriz,Walk-in,Cliente B,Masaje 60 min,Wellness,822.7,394.26,S20250812-7717
+2025-08-12,Sucursal 2,WhatsApp,Cliente G,Facial express,Wellness,433.82,186.96,S20250812-7754
+2025-08-12,Sucursal 2,WhatsApp,Cliente A,Corte de cabello,Estética,275.58,113.5,S20250812-4777
+2025-08-12,Matriz,Walk-in,Cliente G,Masaje 60 min,Wellness,797.25,355.92,S20250812-4733
+2025-08-12,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,280.18,106.99,S20250812-4495
+2025-08-12,Sucursal 2,Web,Cliente I,Corte de cabello,Estética,270.32,109.16,S20250812-6197
+2025-08-12,Sucursal 2,Walk-in,Cliente I,Asesoría 1h,Consultoría,766.66,199.01,S20250812-3647
+2025-08-12,Matriz,WhatsApp,Cliente I,Manicure,Estética,205.62,78.74,S20250812-9008
+2025-08-12,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,262.2,105.13,S20250812-2784
+2025-08-12,Matriz,Referido,Cliente D,Manicure,Estética,208.68,82.36,S20250812-5254
+2025-08-12,Sucursal 2,WhatsApp,Cliente D,Manicure,Estética,201.05,83.39,S20250812-5831
+2025-08-12,Matriz,Instagram,Cliente C,Clase privada,Educación,467.53,137.11,S20250812-1811
+2025-08-12,Matriz,Referido,Cliente F,Facial express,Wellness,430.81,194.57,S20250812-9674
+2025-08-12,Matriz,Instagram,Cliente B,Asesoría 1h,Consultoría,711.61,184.12,S20250812-4636
+2025-08-13,Matriz,WhatsApp,Cliente F,Facial express,Wellness,431.78,195.74,S20250813-7301
+2025-08-13,Matriz,Instagram,Cliente D,Clase privada,Educación,519.75,153.77,S20250813-2788
+2025-08-13,Sucursal 2,Instagram,Cliente C,Facial express,Wellness,452.4,207.44,S20250813-1205
+2025-08-13,Matriz,Referido,Cliente D,Manicure,Estética,224.46,89.81,S20250813-3474
+2025-08-13,Matriz,Referido,Cliente G,Corte de cabello,Estética,266.32,103.68,S20250813-5845
+2025-08-13,Matriz,WhatsApp,Cliente G,Masaje 60 min,Wellness,900.41,401.58,S20250813-1586
+2025-08-13,Matriz,WhatsApp,Cliente C,Clase privada,Educación,493.88,145.82,S20250813-1658
+2025-08-13,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,260.86,106.22,S20250813-9977
+2025-08-14,Matriz,Referido,Cliente D,Masaje 60 min,Wellness,862.59,406.16,S20250814-5444
+2025-08-14,Sucursal 2,Referido,Cliente F,Clase privada,Educación,554.67,170.28,S20250814-5560
+2025-08-14,Sucursal 2,Instagram,Cliente G,Asesoría 1h,Consultoría,763.79,187.38,S20250814-8109
+2025-08-14,Matriz,Instagram,Cliente B,Masaje 60 min,Wellness,865.31,384.72,S20250814-6589
+2025-08-14,Sucursal 2,Instagram,Cliente J,Corte de cabello,Estética,291.14,116.58,S20250814-3277
+2025-08-14,Sucursal 2,Referido,Cliente H,Masaje 60 min,Wellness,842.52,388.11,S20250814-2596
+2025-08-14,Matriz,Instagram,Cliente A,Facial express,Wellness,441.16,203.35,S20250814-5303
+2025-08-14,Matriz,Referido,Cliente J,Corte de cabello,Estética,280.11,109.45,S20250814-5277
+2025-08-14,Sucursal 2,Instagram,Cliente H,Asesoría 1h,Consultoría,736.52,188.14,S20250814-4420
+2025-08-14,Matriz,Instagram,Cliente I,Clase privada,Educación,488.82,152.44,S20250814-4318
+2025-08-14,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,872.19,409.11,S20250814-5861
+2025-08-14,Sucursal 2,Walk-in,Cliente I,Facial express,Wellness,426.6,185.85,S20250814-9287
+2025-08-14,Matriz,Referido,Cliente F,Facial express,Wellness,460.57,216.43,S20250814-2691
+2025-08-14,Sucursal 2,WhatsApp,Cliente I,Corte de cabello,Estética,276.74,113.28,S20250814-1874
+2025-08-14,Matriz,Walk-in,Cliente G,Manicure,Estética,211.99,82.28,S20250814-4045
+2025-08-14,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,750.67,199.52,S20250814-4982
+2025-08-15,Matriz,WhatsApp,Cliente H,Manicure,Estética,228.53,87.09,S20250815-4403
+2025-08-15,Matriz,Walk-in,Cliente B,Facial express,Wellness,426.58,191.45,S20250815-8912
+2025-08-15,Sucursal 2,Walk-in,Cliente B,Manicure,Estética,236.42,93.52,S20250815-8696
+2025-08-15,Sucursal 2,Referido,Cliente E,Asesoría 1h,Consultoría,792.13,193.38,S20250815-9031
+2025-08-15,Matriz,Instagram,Cliente C,Manicure,Estética,242.23,98.25,S20250815-6643
+2025-08-15,Sucursal 2,Instagram,Cliente C,Asesoría 1h,Consultoría,743.52,182.33,S20250815-7571
+2025-08-15,Matriz,WhatsApp,Cliente C,Facial express,Wellness,494.51,222.08,S20250815-7201
+2025-08-15,Matriz,Walk-in,Cliente J,Corte de cabello,Estética,266.26,105.13,S20250815-9671
+2025-08-16,Matriz,Referido,Cliente G,Corte de cabello,Estética,287.65,105.68,S20250816-2225
+2025-08-16,Matriz,WhatsApp,Cliente B,Corte de cabello,Estética,298.76,124.22,S20250816-2903
+2025-08-16,Matriz,Web,Cliente J,Corte de cabello,Estética,287.01,111.57,S20250816-8294
+2025-08-16,Matriz,Walk-in,Cliente B,Manicure,Estética,228.39,89.9,S20250816-4794
+2025-08-16,Sucursal 2,Walk-in,Cliente A,Corte de cabello,Estética,292.28,118.45,S20250816-9684
+2025-08-16,Matriz,Walk-in,Cliente J,Facial express,Wellness,441.58,196.27,S20250816-3588
+2025-08-16,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,314.98,125.17,S20250816-6177
+2025-08-17,Matriz,Instagram,Cliente H,Corte de cabello,Estética,280.24,112.93,S20250817-4921
+2025-08-17,Matriz,Referido,Cliente H,Clase privada,Educación,481.98,138.23,S20250817-1112
+2025-08-17,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,814.81,203.3,S20250817-5638
+2025-08-17,Sucursal 2,WhatsApp,Cliente A,Manicure,Estética,210.39,86.12,S20250817-4150
+2025-08-17,Matriz,WhatsApp,Cliente C,Facial express,Wellness,441.17,192.49,S20250817-5760
+2025-08-17,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,273.26,104.59,S20250817-2683
+2025-08-17,Matriz,Instagram,Cliente D,Manicure,Estética,210.31,86.12,S20250817-2294
+2025-08-17,Sucursal 2,Referido,Cliente C,Asesoría 1h,Consultoría,750.44,185.55,S20250817-2641
+2025-08-17,Sucursal 2,Web,Cliente F,Asesoría 1h,Consultoría,785.78,200.0,S20250817-1294
+2025-08-17,Matriz,WhatsApp,Cliente J,Clase privada,Educación,490.11,140.16,S20250817-7565
+2025-08-17,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,272.93,112.98,S20250817-4121
+2025-08-17,Matriz,Referido,Cliente F,Manicure,Estética,211.01,89.56,S20250817-2054
+2025-08-17,Matriz,WhatsApp,Cliente A,Asesoría 1h,Consultoría,740.67,177.16,S20250817-8866
+2025-08-17,Sucursal 2,Web,Cliente D,Asesoría 1h,Consultoría,733.62,190.72,S20250817-9077
+2025-08-17,Matriz,WhatsApp,Cliente C,Clase privada,Educación,485.8,147.26,S20250817-5684
+2025-08-18,Matriz,Instagram,Cliente D,Clase privada,Educación,512.73,150.83,S20250818-4512
+2025-08-18,Sucursal 2,Web,Cliente J,Clase privada,Educación,519.0,161.83,S20250818-2582
+2025-08-18,Matriz,Walk-in,Cliente B,Asesoría 1h,Consultoría,770.76,182.05,S20250818-3052
+2025-08-18,Matriz,Web,Cliente J,Clase privada,Educación,504.23,154.16,S20250818-8285
+2025-08-18,Sucursal 2,Walk-in,Cliente F,Clase privada,Educación,515.95,162.8,S20250818-7083
+2025-08-18,Matriz,Walk-in,Cliente I,Manicure,Estética,221.84,88.65,S20250818-2570
+2025-08-19,Matriz,Referido,Cliente E,Asesoría 1h,Consultoría,652.36,157.03,S20250819-5938
+2025-08-19,Matriz,Referido,Cliente A,Manicure,Estética,217.67,83.88,S20250819-2685
+2025-08-19,Matriz,Instagram,Cliente E,Masaje 60 min,Wellness,844.1,359.87,S20250819-5839
+2025-08-19,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,842.34,364.32,S20250819-9245
+2025-08-19,Matriz,WhatsApp,Cliente G,Manicure,Estética,212.17,84.45,S20250819-9263
+2025-08-19,Matriz,Instagram,Cliente C,Corte de cabello,Estética,268.74,102.3,S20250819-7952
+2025-08-19,Sucursal 2,WhatsApp,Cliente C,Facial express,Wellness,422.51,194.41,S20250819-1607
+2025-08-19,Matriz,Referido,Cliente H,Asesoría 1h,Consultoría,620.23,151.79,S20250819-7225
+2025-08-19,Sucursal 2,Referido,Cliente G,Corte de cabello,Estética,263.97,107.86,S20250819-1620
+2025-08-19,Matriz,WhatsApp,Cliente H,Masaje 60 min,Wellness,872.0,398.58,S20250819-4968
+2025-08-19,Sucursal 2,Referido,Cliente I,Clase privada,Educación,479.54,146.8,S20250819-5016
+2025-08-19,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,705.37,175.25,S20250819-9743
+2025-08-19,Sucursal 2,Instagram,Cliente E,Corte de cabello,Estética,252.63,100.15,S20250819-1650
+2025-08-20,Matriz,WhatsApp,Cliente B,Manicure,Estética,216.96,90.55,S20250820-1319
+2025-08-20,Matriz,Walk-in,Cliente E,Masaje 60 min,Wellness,856.89,387.6,S20250820-1292
+2025-08-20,Matriz,Web,Cliente F,Asesoría 1h,Consultoría,738.85,184.52,S20250820-5403
+2025-08-20,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,935.66,419.23,S20250820-2913
+2025-08-20,Matriz,WhatsApp,Cliente E,Corte de cabello,Estética,268.86,107.64,S20250820-3279
+2025-08-20,Matriz,Walk-in,Cliente E,Manicure,Estética,227.83,91.81,S20250820-6105
+2025-08-20,Sucursal 2,Referido,Cliente B,Manicure,Estética,225.55,86.38,S20250820-8385
+2025-08-20,Matriz,WhatsApp,Cliente B,Manicure,Estética,227.59,89.56,S20250820-2615
+2025-08-20,Sucursal 2,WhatsApp,Cliente J,Asesoría 1h,Consultoría,712.28,179.46,S20250820-8524
+2025-08-20,Matriz,WhatsApp,Cliente G,Manicure,Estética,206.98,83.33,S20250820-2258
+2025-08-20,Sucursal 2,Referido,Cliente E,Asesoría 1h,Consultoría,795.71,195.31,S20250820-7470
+2025-08-20,Matriz,Web,Cliente E,Corte de cabello,Estética,269.54,111.22,S20250820-2600
+2025-08-21,Matriz,Web,Cliente I,Manicure,Estética,225.25,92.29,S20250821-1925
+2025-08-21,Matriz,WhatsApp,Cliente A,Clase privada,Educación,460.98,134.62,S20250821-9282
+2025-08-21,Sucursal 2,WhatsApp,Cliente G,Clase privada,Educación,535.9,156.58,S20250821-9011
+2025-08-21,Matriz,Instagram,Cliente D,Manicure,Estética,215.57,86.41,S20250821-7280
+2025-08-21,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,281.87,111.95,S20250821-5240
+2025-08-21,Matriz,Web,Cliente E,Masaje 60 min,Wellness,804.53,367.39,S20250821-9959
+2025-08-21,Sucursal 2,Referido,Cliente I,Clase privada,Educación,475.84,146.62,S20250821-9375
+2025-08-21,Sucursal 2,Instagram,Cliente A,Facial express,Wellness,471.42,204.85,S20250821-5906
+2025-08-21,Sucursal 2,Walk-in,Cliente H,Manicure,Estética,220.76,92.48,S20250821-4132
+2025-08-21,Matriz,WhatsApp,Cliente C,Clase privada,Educación,533.25,164.38,S20250821-8284
+2025-08-21,Sucursal 2,Instagram,Cliente G,Corte de cabello,Estética,273.82,110.77,S20250821-7423
+2025-08-21,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,269.09,112.37,S20250821-1087
+2025-08-21,Sucursal 2,Instagram,Cliente D,Manicure,Estética,222.85,92.78,S20250821-5752
+2025-08-21,Sucursal 2,Walk-in,Cliente B,Corte de cabello,Estética,251.55,98.83,S20250821-1002
+2025-08-21,Sucursal 2,Walk-in,Cliente G,Clase privada,Educación,488.89,144.75,S20250821-1009
+2025-08-21,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,265.63,107.6,S20250821-5599
+2025-08-21,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,269.82,113.83,S20250821-1872
+2025-08-22,Sucursal 2,Web,Cliente E,Corte de cabello,Estética,289.17,113.91,S20250822-3368
+2025-08-22,Matriz,Referido,Cliente I,Asesoría 1h,Consultoría,763.9,194.11,S20250822-2689
+2025-08-22,Matriz,Walk-in,Cliente A,Clase privada,Educación,531.28,154.61,S20250822-8599
+2025-08-22,Matriz,Walk-in,Cliente D,Manicure,Estética,202.83,80.17,S20250822-6875
+2025-08-22,Matriz,Instagram,Cliente G,Facial express,Wellness,455.92,204.94,S20250822-5195
+2025-08-22,Sucursal 2,Web,Cliente B,Corte de cabello,Estética,283.23,114.19,S20250822-8122
+2025-08-22,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,280.06,112.76,S20250822-6420
+2025-08-22,Sucursal 2,Walk-in,Cliente H,Masaje 60 min,Wellness,934.7,432.19,S20250822-2064
+2025-08-22,Matriz,Walk-in,Cliente I,Facial express,Wellness,469.12,214.85,S20250822-6681
+2025-08-22,Matriz,Referido,Cliente I,Masaje 60 min,Wellness,932.33,416.51,S20250822-1894
+2025-08-22,Sucursal 2,Instagram,Cliente I,Facial express,Wellness,458.83,198.24,S20250822-5890
+2025-08-22,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,295.75,118.09,S20250822-6775
+2025-08-22,Matriz,WhatsApp,Cliente I,Clase privada,Educación,557.22,169.32,S20250822-3980
+2025-08-22,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,844.84,223.29,S20250822-2710
+2025-08-22,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,296.85,115.05,S20250822-1509
+2025-08-22,Matriz,Walk-in,Cliente F,Asesoría 1h,Consultoría,779.77,200.79,S20250822-6986
+2025-08-22,Sucursal 2,WhatsApp,Cliente D,Clase privada,Educación,523.51,162.15,S20250822-8872
+2025-08-22,Sucursal 2,Instagram,Cliente F,Facial express,Wellness,465.39,209.98,S20250822-7526
+2025-08-23,Sucursal 2,Referido,Cliente I,Corte de cabello,Estética,304.78,124.3,S20250823-8336
+2025-08-23,Sucursal 2,Walk-in,Cliente B,Corte de cabello,Estética,297.87,120.03,S20250823-5089
+2025-08-23,Sucursal 2,WhatsApp,Cliente D,Asesoría 1h,Consultoría,805.56,200.89,S20250823-2921
+2025-08-23,Matriz,WhatsApp,Cliente D,Clase privada,Educación,545.89,160.91,S20250823-8641
+2025-08-23,Sucursal 2,Referido,Cliente J,Masaje 60 min,Wellness,1059.06,479.91,S20250823-8665
+2025-08-23,Matriz,Instagram,Cliente C,Facial express,Wellness,456.82,195.64,S20250823-3930
+2025-08-23,Matriz,Referido,Cliente A,Facial express,Wellness,455.48,207.4,S20250823-7722
+2025-08-23,Matriz,Instagram,Cliente F,Asesoría 1h,Consultoría,772.16,199.74,S20250823-6259
+2025-08-23,Matriz,Walk-in,Cliente J,Clase privada,Educación,517.69,150.44,S20250823-2810
+2025-08-23,Sucursal 2,WhatsApp,Cliente C,Clase privada,Educación,518.28,152.93,S20250823-8895
+2025-08-23,Matriz,Web,Cliente E,Corte de cabello,Estética,291.61,112.6,S20250823-1290
+2025-08-23,Matriz,WhatsApp,Cliente E,Facial express,Wellness,469.66,199.37,S20250823-2889
+2025-08-23,Matriz,WhatsApp,Cliente C,Facial express,Wellness,474.88,212.77,S20250823-8667
+2025-08-23,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,782.27,190.74,S20250823-4169
+2025-08-23,Matriz,WhatsApp,Cliente B,Clase privada,Educación,523.62,157.98,S20250823-7629
+2025-08-23,Matriz,Referido,Cliente J,Corte de cabello,Estética,273.43,112.55,S20250823-3012
+2025-08-23,Matriz,Referido,Cliente A,Corte de cabello,Estética,292.1,118.51,S20250823-6296
+2025-08-24,Sucursal 2,Instagram,Cliente B,Asesoría 1h,Consultoría,795.48,191.45,S20250824-4308
+2025-08-24,Matriz,Referido,Cliente I,Clase privada,Educación,479.98,139.82,S20250824-1651
+2025-08-24,Matriz,Instagram,Cliente J,Manicure,Estética,220.33,85.46,S20250824-3586
+2025-08-24,Matriz,Referido,Cliente A,Asesoría 1h,Consultoría,723.84,190.42,S20250824-3581
+2025-08-24,Sucursal 2,Referido,Cliente I,Manicure,Estética,217.79,88.19,S20250824-1336
+2025-08-24,Matriz,Referido,Cliente E,Facial express,Wellness,468.17,219.93,S20250824-2767
+2025-08-24,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,264.02,106.86,S20250824-5685
+2025-08-24,Matriz,WhatsApp,Cliente E,Facial express,Wellness,463.97,215.83,S20250824-2558
+2025-08-24,Sucursal 2,WhatsApp,Cliente J,Asesoría 1h,Consultoría,730.19,180.24,S20250824-4754
+2025-08-25,Matriz,Walk-in,Cliente J,Masaje 60 min,Wellness,907.16,408.94,S20250825-9401
+2025-08-25,Matriz,Web,Cliente G,Manicure,Estética,217.24,85.33,S20250825-4116
+2025-08-25,Sucursal 2,WhatsApp,Cliente I,Manicure,Estética,219.01,86.88,S20250825-4472
+2025-08-25,Matriz,Walk-in,Cliente H,Facial express,Wellness,454.64,200.8,S20250825-8715
+2025-08-25,Matriz,Walk-in,Cliente J,Clase privada,Educación,479.71,141.98,S20250825-3356
+2025-08-25,Matriz,Web,Cliente H,Manicure,Estética,218.19,90.09,S20250825-5414
+2025-08-25,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,275.65,103.32,S20250825-3878
+2025-08-25,Sucursal 2,Referido,Cliente G,Asesoría 1h,Consultoría,816.46,211.6,S20250825-9174
+2025-08-25,Sucursal 2,Walk-in,Cliente J,Clase privada,Educación,512.07,155.9,S20250825-5608
+2025-08-25,Matriz,Instagram,Cliente J,Masaje 60 min,Wellness,901.96,427.5,S20250825-8642
+2025-08-25,Matriz,WhatsApp,Cliente E,Facial express,Wellness,428.28,197.18,S20250825-9714
+2025-08-25,Sucursal 2,WhatsApp,Cliente I,Manicure,Estética,226.87,97.31,S20250825-8158
+2025-08-26,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,265.29,111.1,S20250826-4607
+2025-08-26,Matriz,Web,Cliente A,Corte de cabello,Estética,270.92,105.21,S20250826-8193
+2025-08-26,Matriz,WhatsApp,Cliente G,Masaje 60 min,Wellness,817.85,381.67,S20250826-4535
+2025-08-26,Matriz,Instagram,Cliente G,Asesoría 1h,Consultoría,679.32,168.48,S20250826-3430
+2025-08-26,Matriz,Referido,Cliente J,Asesoría 1h,Consultoría,761.44,185.06,S20250826-2233
+2025-08-26,Sucursal 2,WhatsApp,Cliente E,Manicure,Estética,214.05,90.74,S20250826-7166
+2025-08-26,Sucursal 2,Walk-in,Cliente H,Facial express,Wellness,454.69,209.72,S20250826-4836
+2025-08-27,Matriz,Walk-in,Cliente I,Manicure,Estética,213.81,90.33,S20250827-2464
+2025-08-27,Sucursal 2,Instagram,Cliente B,Manicure,Estética,224.79,90.17,S20250827-4323
+2025-08-27,Matriz,Web,Cliente C,Corte de cabello,Estética,268.15,100.35,S20250827-1083
+2025-08-27,Sucursal 2,Instagram,Cliente F,Masaje 60 min,Wellness,915.38,406.67,S20250827-7509
+2025-08-27,Sucursal 2,Instagram,Cliente A,Asesoría 1h,Consultoría,699.37,179.79,S20250827-1244
+2025-08-27,Sucursal 2,Web,Cliente F,Clase privada,Educación,505.68,149.07,S20250827-2986
+2025-08-27,Matriz,Walk-in,Cliente E,Facial express,Wellness,443.18,203.0,S20250827-6775
+2025-08-27,Matriz,WhatsApp,Cliente G,Corte de cabello,Estética,286.28,111.51,S20250827-6884
+2025-08-27,Matriz,Referido,Cliente F,Masaje 60 min,Wellness,934.53,418.55,S20250827-9248
+2025-08-27,Sucursal 2,Walk-in,Cliente I,Masaje 60 min,Wellness,864.87,388.13,S20250827-5205
+2025-08-27,Matriz,Instagram,Cliente B,Clase privada,Educación,501.46,155.92,S20250827-1635
+2025-08-27,Matriz,Walk-in,Cliente F,Manicure,Estética,226.37,84.52,S20250827-9384
+2025-08-27,Sucursal 2,Walk-in,Cliente G,Asesoría 1h,Consultoría,714.04,182.98,S20250827-3207
+2025-08-27,Matriz,Referido,Cliente B,Corte de cabello,Estética,283.54,110.25,S20250827-6468
+2025-08-28,Matriz,WhatsApp,Cliente D,Clase privada,Educación,490.48,154.47,S20250828-3239
+2025-08-28,Sucursal 2,WhatsApp,Cliente G,Manicure,Estética,199.33,82.82,S20250828-2481
+2025-08-28,Matriz,WhatsApp,Cliente G,Facial express,Wellness,470.09,207.95,S20250828-5374
+2025-08-28,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,277.35,112.28,S20250828-6629
+2025-08-28,Sucursal 2,Referido,Cliente G,Clase privada,Educación,502.37,152.8,S20250828-8044
+2025-08-28,Matriz,Walk-in,Cliente E,Manicure,Estética,230.9,90.7,S20250828-4961
+2025-08-28,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,280.4,113.83,S20250828-4319
+2025-08-28,Matriz,Instagram,Cliente G,Masaje 60 min,Wellness,885.62,398.58,S20250828-3839
+2025-08-28,Matriz,Instagram,Cliente G,Asesoría 1h,Consultoría,795.06,186.73,S20250828-9339
+2025-08-28,Sucursal 2,Instagram,Cliente H,Manicure,Estética,222.85,87.8,S20250828-5945
+2025-08-29,Sucursal 2,Walk-in,Cliente I,Masaje 60 min,Wellness,903.15,404.05,S20250829-4187
+2025-08-29,Matriz,Web,Cliente B,Manicure,Estética,234.8,96.35,S20250829-4567
+2025-08-29,Sucursal 2,Instagram,Cliente A,Asesoría 1h,Consultoría,764.57,195.09,S20250829-1234
+2025-08-29,Sucursal 2,WhatsApp,Cliente G,Manicure,Estética,244.83,98.59,S20250829-9758
+2025-08-29,Matriz,Web,Cliente G,Corte de cabello,Estética,302.97,123.04,S20250829-5605
+2025-08-29,Matriz,WhatsApp,Cliente F,Masaje 60 min,Wellness,971.66,425.31,S20250829-8041
+2025-08-29,Matriz,Walk-in,Cliente G,Manicure,Estética,242.68,98.55,S20250829-5459
+2025-08-29,Sucursal 2,Referido,Cliente G,Manicure,Estética,248.4,101.95,S20250829-1421
+2025-08-29,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,761.38,197.32,S20250829-1727
+2025-08-30,Matriz,Walk-in,Cliente I,Asesoría 1h,Consultoría,832.58,215.1,S20250830-1369
+2025-08-30,Matriz,Walk-in,Cliente D,Facial express,Wellness,467.92,208.29,S20250830-1774
+2025-08-30,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,831.92,203.49,S20250830-8119
+2025-08-30,Matriz,Web,Cliente E,Manicure,Estética,239.64,96.41,S20250830-2090
+2025-08-30,Matriz,WhatsApp,Cliente B,Clase privada,Educación,512.35,152.25,S20250830-2493
+2025-08-30,Matriz,WhatsApp,Cliente E,Corte de cabello,Estética,288.38,117.31,S20250830-4272
+2025-08-30,Matriz,Web,Cliente J,Corte de cabello,Estética,286.86,114.66,S20250830-6714
+2025-08-30,Matriz,Web,Cliente H,Corte de cabello,Estética,291.89,118.33,S20250830-9734
+2025-08-30,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,306.6,117.4,S20250830-1695
+2025-08-31,Matriz,WhatsApp,Cliente G,Facial express,Wellness,458.53,202.38,S20250831-6692
+2025-08-31,Sucursal 2,Referido,Cliente B,Asesoría 1h,Consultoría,745.66,185.98,S20250831-8581
+2025-08-31,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,298.25,124.93,S20250831-2225
+2025-08-31,Matriz,Web,Cliente H,Corte de cabello,Estética,277.95,110.57,S20250831-7272
+2025-08-31,Matriz,Walk-in,Cliente B,Clase privada,Educación,530.05,161.73,S20250831-9373
+2025-08-31,Matriz,WhatsApp,Cliente A,Clase privada,Educación,538.68,158.5,S20250831-6997
+2025-08-31,Sucursal 2,Walk-in,Cliente B,Masaje 60 min,Wellness,943.29,418.95,S20250831-5344
+2025-08-31,Matriz,Instagram,Cliente G,Corte de cabello,Estética,247.94,101.6,S20250831-5955
+2025-08-31,Matriz,Instagram,Cliente E,Clase privada,Educación,482.12,147.98,S20250831-4394
+2025-08-31,Sucursal 2,WhatsApp,Cliente A,Corte de cabello,Estética,277.25,115.25,S20250831-1059
+2025-08-31,Sucursal 2,Referido,Cliente B,Asesoría 1h,Consultoría,710.69,169.6,S20250831-5386
+2025-08-31,Matriz,Referido,Cliente A,Asesoría 1h,Consultoría,796.58,206.0,S20250831-6812
+2025-08-31,Sucursal 2,WhatsApp,Cliente A,Masaje 60 min,Wellness,905.71,388.35,S20250831-6058
+2025-09-01,Matriz,WhatsApp,Cliente G,Facial express,Wellness,466.33,225.67,S20250901-7964
+2025-09-01,Sucursal 2,Walk-in,Cliente I,Masaje 60 min,Wellness,888.67,395.72,S20250901-3803
+2025-09-01,Sucursal 2,WhatsApp,Cliente I,Masaje 60 min,Wellness,871.42,398.0,S20250901-8731
+2025-09-01,Matriz,Instagram,Cliente C,Asesoría 1h,Consultoría,748.99,178.84,S20250901-7355
+2025-09-01,Sucursal 2,Referido,Cliente J,Facial express,Wellness,437.62,202.77,S20250901-2316
+2025-09-01,Matriz,Walk-in,Cliente G,Manicure,Estética,210.32,84.84,S20250901-9681
+2025-09-01,Matriz,WhatsApp,Cliente I,Clase privada,Educación,521.08,159.98,S20250901-3536
+2025-09-01,Matriz,WhatsApp,Cliente D,Clase privada,Educación,464.75,141.93,S20250901-8978
+2025-09-01,Matriz,Referido,Cliente A,Asesoría 1h,Consultoría,717.1,168.51,S20250901-4675
+2025-09-01,Sucursal 2,Referido,Cliente B,Facial express,Wellness,455.65,195.07,S20250901-1436
+2025-09-02,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,263.52,109.34,S20250902-7125
+2025-09-02,Matriz,Walk-in,Cliente H,Masaje 60 min,Wellness,874.08,391.75,S20250902-5298
+2025-09-02,Matriz,Web,Cliente I,Clase privada,Educación,492.72,148.08,S20250902-3681
+2025-09-02,Matriz,Walk-in,Cliente H,Facial express,Wellness,441.16,205.22,S20250902-8256
+2025-09-02,Sucursal 2,Referido,Cliente F,Facial express,Wellness,410.3,193.78,S20250902-1923
+2025-09-02,Matriz,Instagram,Cliente H,Facial express,Wellness,425.05,191.6,S20250902-8321
+2025-09-02,Matriz,WhatsApp,Cliente A,Facial express,Wellness,430.55,192.07,S20250902-9982
+2025-09-02,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,699.62,177.66,S20250902-4447
+2025-09-02,Matriz,Walk-in,Cliente B,Corte de cabello,Estética,259.41,105.21,S20250902-2763
+2025-09-03,Sucursal 2,Referido,Cliente A,Clase privada,Educación,514.52,151.64,S20250903-2332
+2025-09-03,Matriz,WhatsApp,Cliente C,Manicure,Estética,217.01,88.15,S20250903-9725
+2025-09-03,Matriz,Instagram,Cliente B,Facial express,Wellness,449.2,205.87,S20250903-9415
+2025-09-03,Sucursal 2,Web,Cliente B,Asesoría 1h,Consultoría,747.78,185.0,S20250903-5549
+2025-09-03,Sucursal 2,Walk-in,Cliente I,Facial express,Wellness,445.75,202.37,S20250903-8775
+2025-09-03,Matriz,WhatsApp,Cliente A,Facial express,Wellness,470.81,201.08,S20250903-5470
+2025-09-03,Matriz,Instagram,Cliente I,Manicure,Estética,215.61,85.19,S20250903-2578
+2025-09-03,Matriz,Referido,Cliente E,Facial express,Wellness,435.36,193.02,S20250903-7611
+2025-09-03,Matriz,Referido,Cliente A,Manicure,Estética,230.14,94.81,S20250903-3467
+2025-09-03,Matriz,WhatsApp,Cliente F,Clase privada,Educación,487.71,139.92,S20250903-7793
+2025-09-03,Matriz,Referido,Cliente G,Clase privada,Educación,507.94,154.49,S20250903-4621
+2025-09-03,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,714.18,179.53,S20250903-1002
+2025-09-03,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,762.25,194.24,S20250903-8566
+2025-09-03,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,734.51,186.31,S20250903-7334
+2025-09-03,Sucursal 2,Instagram,Cliente E,Facial express,Wellness,446.81,206.1,S20250903-9331
+2025-09-03,Matriz,Walk-in,Cliente F,Asesoría 1h,Consultoría,757.08,192.74,S20250903-4933
+2025-09-04,Sucursal 2,Instagram,Cliente J,Facial express,Wellness,450.01,200.89,S20250904-3198
+2025-09-04,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,756.54,193.93,S20250904-1094
+2025-09-04,Matriz,WhatsApp,Cliente A,Manicure,Estética,216.63,87.54,S20250904-8657
+2025-09-04,Matriz,Referido,Cliente D,Corte de cabello,Estética,307.05,120.41,S20250904-5663
+2025-09-04,Sucursal 2,Instagram,Cliente D,Facial express,Wellness,426.15,186.27,S20250904-7684
+2025-09-04,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,741.08,185.21,S20250904-8338
+2025-09-05,Matriz,Web,Cliente E,Asesoría 1h,Consultoría,717.31,168.68,S20250905-2412
+2025-09-05,Matriz,WhatsApp,Cliente E,Manicure,Estética,238.05,91.2,S20250905-9409
+2025-09-05,Sucursal 2,Instagram,Cliente J,Facial express,Wellness,485.04,226.14,S20250905-7443
+2025-09-05,Matriz,Web,Cliente H,Clase privada,Educación,460.72,140.45,S20250905-6643
+2025-09-05,Matriz,WhatsApp,Cliente D,Masaje 60 min,Wellness,945.97,421.25,S20250905-3518
+2025-09-05,Matriz,WhatsApp,Cliente A,Facial express,Wellness,479.51,215.34,S20250905-4245
+2025-09-05,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,300.16,126.59,S20250905-4529
+2025-09-05,Matriz,WhatsApp,Cliente F,Masaje 60 min,Wellness,956.05,414.51,S20250905-5163
+2025-09-05,Matriz,Referido,Cliente B,Facial express,Wellness,498.45,231.73,S20250905-4020
+2025-09-05,Sucursal 2,WhatsApp,Cliente B,Facial express,Wellness,499.48,227.31,S20250905-7804
+2025-09-06,Matriz,Referido,Cliente A,Asesoría 1h,Consultoría,815.12,215.7,S20250906-3444
+2025-09-06,Sucursal 2,Instagram,Cliente B,Clase privada,Educación,523.52,154.16,S20250906-1140
+2025-09-06,Matriz,Web,Cliente E,Manicure,Estética,244.24,96.7,S20250906-1661
+2025-09-06,Matriz,Referido,Cliente G,Corte de cabello,Estética,307.42,121.04,S20250906-4545
+2025-09-06,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,772.87,194.97,S20250906-8336
+2025-09-06,Matriz,WhatsApp,Cliente E,Manicure,Estética,234.0,91.5,S20250906-8663
+2025-09-06,Sucursal 2,Referido,Cliente A,Clase privada,Educación,559.06,165.66,S20250906-6005
+2025-09-06,Sucursal 2,Web,Cliente C,Facial express,Wellness,485.9,212.85,S20250906-4441
+2025-09-06,Matriz,WhatsApp,Cliente G,Facial express,Wellness,461.47,204.26,S20250906-5541
+2025-09-06,Matriz,Referido,Cliente E,Asesoría 1h,Consultoría,792.99,199.29,S20250906-6347
+2025-09-06,Matriz,WhatsApp,Cliente D,Facial express,Wellness,476.84,214.8,S20250906-4884
+2025-09-06,Matriz,Web,Cliente E,Facial express,Wellness,490.06,226.6,S20250906-4066
+2025-09-06,Matriz,Instagram,Cliente H,Facial express,Wellness,464.76,210.15,S20250906-9279
+2025-09-06,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,534.91,164.0,S20250906-4890
+2025-09-06,Matriz,Walk-in,Cliente A,Masaje 60 min,Wellness,964.99,430.24,S20250906-9521
+2025-09-06,Matriz,WhatsApp,Cliente J,Masaje 60 min,Wellness,933.81,421.41,S20250906-4525
+2025-09-06,Matriz,Walk-in,Cliente H,Facial express,Wellness,482.15,210.33,S20250906-6046
+2025-09-07,Matriz,Web,Cliente C,Manicure,Estética,211.61,83.7,S20250907-1053
+2025-09-07,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,281.23,110.4,S20250907-9283
+2025-09-07,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,275.47,107.63,S20250907-9877
+2025-09-07,Matriz,WhatsApp,Cliente G,Facial express,Wellness,459.44,194.71,S20250907-3739
+2025-09-07,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,750.25,183.97,S20250907-9089
+2025-09-07,Matriz,WhatsApp,Cliente I,Clase privada,Educación,500.84,151.15,S20250907-2748
+2025-09-07,Sucursal 2,Referido,Cliente G,Asesoría 1h,Consultoría,662.04,171.04,S20250907-5561
+2025-09-07,Matriz,Web,Cliente I,Facial express,Wellness,463.09,218.19,S20250907-6955
+2025-09-07,Sucursal 2,Web,Cliente I,Asesoría 1h,Consultoría,773.56,198.69,S20250907-7085
+2025-09-07,Sucursal 2,Walk-in,Cliente J,Clase privada,Educación,511.1,160.61,S20250907-8625
+2025-09-07,Matriz,Instagram,Cliente F,Corte de cabello,Estética,265.5,105.95,S20250907-1030
+2025-09-08,Sucursal 2,Web,Cliente E,Manicure,Estética,212.19,87.12,S20250908-9301
+2025-09-08,Matriz,Instagram,Cliente B,Asesoría 1h,Consultoría,758.2,198.76,S20250908-4507
+2025-09-08,Matriz,WhatsApp,Cliente B,Manicure,Estética,221.41,88.16,S20250908-7326
+2025-09-08,Sucursal 2,WhatsApp,Cliente C,Manicure,Estética,218.67,85.59,S20250908-4803
+2025-09-08,Matriz,Web,Cliente E,Clase privada,Educación,460.31,138.03,S20250908-7811
+2025-09-08,Matriz,WhatsApp,Cliente G,Clase privada,Educación,491.84,145.68,S20250908-1609
+2025-09-08,Matriz,Instagram,Cliente I,Masaje 60 min,Wellness,860.06,388.3,S20250908-5881
+2025-09-08,Matriz,WhatsApp,Cliente J,Clase privada,Educación,479.79,145.15,S20250908-2333
+2025-09-08,Matriz,Instagram,Cliente H,Corte de cabello,Estética,277.55,110.01,S20250908-6454
+2025-09-08,Matriz,Walk-in,Cliente G,Corte de cabello,Estética,262.69,106.15,S20250908-8489
+2025-09-08,Matriz,Web,Cliente J,Clase privada,Educación,517.36,154.66,S20250908-6311
+2025-09-08,Sucursal 2,WhatsApp,Cliente F,Masaje 60 min,Wellness,879.71,403.2,S20250908-1179
+2025-09-08,Matriz,Walk-in,Cliente A,Facial express,Wellness,464.11,206.25,S20250908-1273
+2025-09-08,Sucursal 2,WhatsApp,Cliente B,Clase privada,Educación,554.1,172.37,S20250908-7111
+2025-09-09,Sucursal 2,Web,Cliente I,Facial express,Wellness,453.04,206.47,S20250909-2529
+2025-09-09,Matriz,WhatsApp,Cliente H,Clase privada,Educación,482.76,140.67,S20250909-7683
+2025-09-09,Matriz,Walk-in,Cliente G,Manicure,Estética,206.98,82.96,S20250909-9184
+2025-09-09,Matriz,Walk-in,Cliente F,Clase privada,Educación,488.27,144.35,S20250909-4391
+2025-09-09,Sucursal 2,Referido,Cliente E,Clase privada,Educación,459.38,142.63,S20250909-9493
+2025-09-09,Sucursal 2,Web,Cliente I,Clase privada,Educación,477.28,147.25,S20250909-4937
+2025-09-10,Sucursal 2,Instagram,Cliente B,Manicure,Estética,221.05,86.86,S20250910-1049
+2025-09-10,Sucursal 2,WhatsApp,Cliente A,Manicure,Estética,219.94,81.61,S20250910-3135
+2025-09-10,Matriz,Instagram,Cliente E,Facial express,Wellness,467.59,213.96,S20250910-8796
+2025-09-10,Matriz,Walk-in,Cliente J,Masaje 60 min,Wellness,942.06,421.32,S20250910-8337
+2025-09-10,Sucursal 2,Referido,Cliente F,Facial express,Wellness,485.34,226.4,S20250910-4630
+2025-09-10,Matriz,WhatsApp,Cliente F,Manicure,Estética,204.83,77.65,S20250910-6545
+2025-09-10,Sucursal 2,WhatsApp,Cliente I,Asesoría 1h,Consultoría,757.92,181.75,S20250910-9874
+2025-09-10,Matriz,Instagram,Cliente H,Facial express,Wellness,447.52,200.38,S20250910-9095
+2025-09-10,Matriz,Instagram,Cliente B,Manicure,Estética,217.35,90.83,S20250910-3730
+2025-09-10,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,767.14,195.47,S20250910-9670
+2025-09-11,Matriz,Walk-in,Cliente D,Masaje 60 min,Wellness,908.65,445.07,S20250911-8447
+2025-09-11,Sucursal 2,WhatsApp,Cliente J,Asesoría 1h,Consultoría,789.55,193.39,S20250911-4734
+2025-09-11,Matriz,Instagram,Cliente C,Masaje 60 min,Wellness,920.25,405.13,S20250911-2238
+2025-09-11,Sucursal 2,WhatsApp,Cliente E,Clase privada,Educación,496.72,148.67,S20250911-1260
+2025-09-11,Matriz,Instagram,Cliente B,Corte de cabello,Estética,264.7,100.05,S20250911-5843
+2025-09-11,Matriz,WhatsApp,Cliente G,Asesoría 1h,Consultoría,714.14,181.47,S20250911-9607
+2025-09-11,Matriz,Referido,Cliente D,Asesoría 1h,Consultoría,667.5,169.89,S20250911-9602
+2025-09-11,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,824.41,362.28,S20250911-1883
+2025-09-11,Matriz,Instagram,Cliente B,Facial express,Wellness,440.48,202.59,S20250911-5830
+2025-09-11,Matriz,Instagram,Cliente J,Corte de cabello,Estética,280.04,108.37,S20250911-4979
+2025-09-11,Matriz,Instagram,Cliente H,Corte de cabello,Estética,273.49,110.2,S20250911-2306
+2025-09-11,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,292.05,117.77,S20250911-2181
+2025-09-11,Sucursal 2,Web,Cliente J,Clase privada,Educación,497.81,148.18,S20250911-6336
+2025-09-11,Sucursal 2,WhatsApp,Cliente J,Manicure,Estética,233.72,91.21,S20250911-8617
+2025-09-11,Sucursal 2,Referido,Cliente F,Asesoría 1h,Consultoría,736.32,186.01,S20250911-4029
+2025-09-12,Sucursal 2,WhatsApp,Cliente I,Clase privada,Educación,551.64,157.01,S20250912-9850
+2025-09-12,Sucursal 2,Walk-in,Cliente G,Clase privada,Educación,545.26,169.21,S20250912-5461
+2025-09-12,Matriz,WhatsApp,Cliente G,Asesoría 1h,Consultoría,795.49,187.63,S20250912-8211
+2025-09-12,Sucursal 2,Referido,Cliente D,Manicure,Estética,224.4,89.37,S20250912-5273
+2025-09-12,Matriz,Instagram,Cliente D,Asesoría 1h,Consultoría,796.31,191.68,S20250912-5595
+2025-09-12,Sucursal 2,Instagram,Cliente E,Facial express,Wellness,467.78,214.95,S20250912-9372
+2025-09-12,Sucursal 2,WhatsApp,Cliente F,Facial express,Wellness,462.11,206.04,S20250912-3111
+2025-09-12,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,772.78,184.98,S20250912-3704
+2025-09-12,Matriz,WhatsApp,Cliente D,Clase privada,Educación,517.35,154.17,S20250912-2444
+2025-09-12,Matriz,Web,Cliente G,Manicure,Estética,237.82,92.85,S20250912-2943
+2025-09-12,Matriz,Instagram,Cliente B,Clase privada,Educación,497.47,147.02,S20250912-1661
+2025-09-12,Sucursal 2,WhatsApp,Cliente G,Clase privada,Educación,506.34,154.41,S20250912-8323
+2025-09-12,Matriz,Instagram,Cliente J,Asesoría 1h,Consultoría,769.67,183.39,S20250912-5616
+2025-09-13,Matriz,Instagram,Cliente C,Corte de cabello,Estética,301.0,120.1,S20250913-3233
+2025-09-13,Matriz,Walk-in,Cliente F,Clase privada,Educación,528.57,160.42,S20250913-2235
+2025-09-13,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,984.59,430.81,S20250913-1293
+2025-09-13,Sucursal 2,Walk-in,Cliente D,Masaje 60 min,Wellness,968.21,436.53,S20250913-9823
+2025-09-13,Matriz,Web,Cliente I,Manicure,Estética,231.45,92.29,S20250913-1852
+2025-09-13,Sucursal 2,Referido,Cliente J,Manicure,Estética,226.63,91.21,S20250913-5585
+2025-09-13,Matriz,WhatsApp,Cliente J,Manicure,Estética,231.19,94.34,S20250913-4832
+2025-09-13,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,311.33,120.83,S20250913-9180
+2025-09-13,Matriz,Web,Cliente D,Manicure,Estética,248.83,102.73,S20250913-1438
+2025-09-13,Matriz,WhatsApp,Cliente E,Manicure,Estética,220.42,87.8,S20250913-2804
+2025-09-13,Matriz,Instagram,Cliente C,Asesoría 1h,Consultoría,787.19,203.64,S20250913-3618
+2025-09-13,Matriz,Instagram,Cliente B,Masaje 60 min,Wellness,908.27,429.52,S20250913-3726
+2025-09-13,Sucursal 2,Walk-in,Cliente D,Clase privada,Educación,502.24,149.01,S20250913-6619
+2025-09-13,Sucursal 2,WhatsApp,Cliente B,Corte de cabello,Estética,286.74,110.43,S20250913-5080
+2025-09-13,Matriz,Walk-in,Cliente A,Corte de cabello,Estética,280.69,110.28,S20250913-2411
+2025-09-13,Matriz,Walk-in,Cliente C,Facial express,Wellness,467.37,206.4,S20250913-8872
+2025-09-13,Matriz,WhatsApp,Cliente F,Clase privada,Educación,505.47,139.92,S20250913-9622
+2025-09-14,Matriz,Walk-in,Cliente G,Corte de cabello,Estética,276.82,116.92,S20250914-5165
+2025-09-14,Matriz,Referido,Cliente D,Asesoría 1h,Consultoría,799.32,206.7,S20250914-6149
+2025-09-14,Sucursal 2,Referido,Cliente E,Asesoría 1h,Consultoría,738.04,187.31,S20250914-3796
+2025-09-14,Sucursal 2,Web,Cliente H,Manicure,Estética,215.27,84.88,S20250914-3030
+2025-09-14,Matriz,Walk-in,Cliente A,Masaje 60 min,Wellness,905.45,419.8,S20250914-4731
+2025-09-14,Matriz,Instagram,Cliente B,Clase privada,Educación,490.06,144.11,S20250914-8877
+2025-09-14,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,279.56,106.86,S20250914-5494
+2025-09-14,Matriz,Walk-in,Cliente I,Manicure,Estética,227.46,93.74,S20250914-1198
+2025-09-14,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,785.22,200.82,S20250914-8395
+2025-09-14,Matriz,WhatsApp,Cliente H,Facial express,Wellness,439.35,196.3,S20250914-8566
+2025-09-14,Sucursal 2,Referido,Cliente G,Asesoría 1h,Consultoría,721.96,182.14,S20250914-3734
+2025-09-15,Matriz,Referido,Cliente F,Corte de cabello,Estética,304.26,118.14,S20250915-3089
+2025-09-15,Matriz,Instagram,Cliente F,Clase privada,Educación,513.02,160.22,S20250915-5158
+2025-09-15,Matriz,Instagram,Cliente H,Asesoría 1h,Consultoría,718.93,191.16,S20250915-9948
+2025-09-15,Sucursal 2,Instagram,Cliente E,Facial express,Wellness,438.08,196.52,S20250915-5607
+2025-09-15,Matriz,Walk-in,Cliente H,Manicure,Estética,223.67,91.96,S20250915-6478
+2025-09-15,Sucursal 2,Web,Cliente D,Asesoría 1h,Consultoría,773.83,192.04,S20250915-3608
+2025-09-15,Sucursal 2,WhatsApp,Cliente F,Corte de cabello,Estética,272.72,101.48,S20250915-7857
+2025-09-15,Sucursal 2,Walk-in,Cliente B,Masaje 60 min,Wellness,881.98,411.88,S20250915-9470
+2025-09-15,Matriz,Web,Cliente E,Asesoría 1h,Consultoría,726.51,184.98,S20250915-7168
+2025-09-15,Sucursal 2,Web,Cliente B,Clase privada,Educación,514.16,155.04,S20250915-2164
+2025-09-15,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,273.85,107.74,S20250915-2672
+2025-09-15,Matriz,Referido,Cliente J,Corte de cabello,Estética,279.52,105.95,S20250915-7105
+2025-09-15,Matriz,Walk-in,Cliente G,Manicure,Estética,232.28,90.01,S20250915-6602
+2025-09-15,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,877.62,387.65,S20250915-1645
+2025-09-15,Matriz,Walk-in,Cliente E,Clase privada,Educación,494.26,149.98,S20250915-5555
+2025-09-15,Sucursal 2,WhatsApp,Cliente J,Facial express,Wellness,471.73,213.74,S20250915-2094
+2025-09-16,Sucursal 2,WhatsApp,Cliente H,Corte de cabello,Estética,282.74,111.87,S20250916-1343
+2025-09-16,Matriz,Instagram,Cliente G,Masaje 60 min,Wellness,878.83,404.97,S20250916-1539
+2025-09-16,Matriz,Web,Cliente B,Asesoría 1h,Consultoría,716.89,182.85,S20250916-9364
+2025-09-16,Matriz,WhatsApp,Cliente I,Manicure,Estética,200.6,83.45,S20250916-9204
+2025-09-16,Sucursal 2,WhatsApp,Cliente E,Masaje 60 min,Wellness,883.08,399.52,S20250916-8045
+2025-09-16,Sucursal 2,WhatsApp,Cliente B,Masaje 60 min,Wellness,843.4,389.24,S20250916-3020
+2025-09-16,Sucursal 2,Walk-in,Cliente F,Asesoría 1h,Consultoría,681.87,174.29,S20250916-2093
+2025-09-16,Sucursal 2,Walk-in,Cliente H,Manicure,Estética,216.87,93.29,S20250916-9156
+2025-09-16,Matriz,Instagram,Cliente H,Manicure,Estética,208.39,86.79,S20250916-3213
+2025-09-16,Matriz,WhatsApp,Cliente B,Facial express,Wellness,438.37,187.88,S20250916-3917
+2025-09-16,Matriz,Referido,Cliente E,Facial express,Wellness,405.78,179.78,S20250916-2268
+2025-09-16,Matriz,WhatsApp,Cliente B,Corte de cabello,Estética,278.53,116.31,S20250916-6994
+2025-09-16,Matriz,Instagram,Cliente F,Manicure,Estética,207.08,83.95,S20250916-2911
+2025-09-16,Matriz,Instagram,Cliente C,Facial express,Wellness,431.62,179.87,S20250916-8404
+2025-09-17,Matriz,Instagram,Cliente E,Facial express,Wellness,470.0,220.57,S20250917-2236
+2025-09-17,Matriz,Web,Cliente G,Facial express,Wellness,410.11,179.46,S20250917-4478
+2025-09-17,Matriz,Referido,Cliente E,Manicure,Estética,219.4,87.58,S20250917-9539
+2025-09-17,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,781.98,202.45,S20250917-7845
+2025-09-17,Matriz,Web,Cliente C,Manicure,Estética,215.28,87.9,S20250917-5508
+2025-09-17,Matriz,Referido,Cliente D,Asesoría 1h,Consultoría,731.16,181.17,S20250917-3667
+2025-09-17,Matriz,Web,Cliente E,Manicure,Estética,222.23,90.39,S20250917-8302
+2025-09-17,Sucursal 2,WhatsApp,Cliente J,Manicure,Estética,214.63,90.8,S20250917-1182
+2025-09-17,Sucursal 2,Instagram,Cliente A,Corte de cabello,Estética,282.47,113.06,S20250917-9522
+2025-09-17,Sucursal 2,Web,Cliente E,Manicure,Estética,226.93,89.1,S20250917-2842
+2025-09-18,Matriz,Instagram,Cliente E,Masaje 60 min,Wellness,911.81,380.39,S20250918-7935
+2025-09-18,Matriz,Referido,Cliente E,Corte de cabello,Estética,260.99,103.3,S20250918-3834
+2025-09-18,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,883.69,393.57,S20250918-1748
+2025-09-18,Matriz,Instagram,Cliente B,Corte de cabello,Estética,272.9,111.12,S20250918-1153
+2025-09-18,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,786.83,193.81,S20250918-7731
+2025-09-18,Sucursal 2,Web,Cliente C,Asesoría 1h,Consultoría,781.57,197.72,S20250918-7783
+2025-09-18,Sucursal 2,Instagram,Cliente I,Corte de cabello,Estética,266.68,102.4,S20250918-4752
+2025-09-18,Sucursal 2,Walk-in,Cliente J,Clase privada,Educación,501.37,155.35,S20250918-9005
+2025-09-18,Matriz,Referido,Cliente G,Facial express,Wellness,433.72,183.02,S20250918-6018
+2025-09-19,Matriz,WhatsApp,Cliente C,Facial express,Wellness,491.13,228.77,S20250919-3371
+2025-09-19,Sucursal 2,Walk-in,Cliente D,Clase privada,Educación,520.58,161.36,S20250919-5179
+2025-09-19,Sucursal 2,Instagram,Cliente B,Corte de cabello,Estética,318.08,124.06,S20250919-6351
+2025-09-19,Matriz,Walk-in,Cliente C,Clase privada,Educación,517.31,153.52,S20250919-7944
+2025-09-19,Matriz,Instagram,Cliente B,Clase privada,Educación,548.19,160.36,S20250919-7626
+2025-09-19,Matriz,Instagram,Cliente B,Corte de cabello,Estética,290.53,120.72,S20250919-2503
+2025-09-19,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,820.11,211.69,S20250919-7136
+2025-09-19,Matriz,Walk-in,Cliente H,Manicure,Estética,222.74,90.35,S20250919-6245
+2025-09-20,Matriz,Instagram,Cliente D,Manicure,Estética,225.91,92.94,S20250920-4242
+2025-09-20,Matriz,Walk-in,Cliente A,Manicure,Estética,235.93,96.47,S20250920-1879
+2025-09-20,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,783.21,196.86,S20250920-3128
+2025-09-20,Sucursal 2,Walk-in,Cliente A,Manicure,Estética,234.81,93.43,S20250920-6414
+2025-09-20,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,958.51,419.33,S20250920-9775
+2025-09-20,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,280.61,106.64,S20250920-8466
+2025-09-20,Matriz,Walk-in,Cliente J,Clase privada,Educación,522.73,160.93,S20250920-9652
+2025-09-20,Matriz,WhatsApp,Cliente G,Clase privada,Educación,534.81,151.17,S20250920-6162
+2025-09-20,Matriz,Referido,Cliente J,Facial express,Wellness,480.78,216.87,S20250920-6953
+2025-09-21,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,895.76,406.3,S20250921-6168
+2025-09-21,Matriz,Web,Cliente E,Manicure,Estética,225.4,93.94,S20250921-2778
+2025-09-21,Sucursal 2,WhatsApp,Cliente G,Clase privada,Educación,525.55,166.84,S20250921-6582
+2025-09-21,Matriz,Walk-in,Cliente D,Clase privada,Educación,512.53,151.29,S20250921-9572
+2025-09-21,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,791.06,190.94,S20250921-7004
+2025-09-21,Matriz,Instagram,Cliente C,Corte de cabello,Estética,289.84,112.59,S20250921-5222
+2025-09-21,Matriz,Instagram,Cliente J,Clase privada,Educación,489.63,152.44,S20250921-1895
+2025-09-21,Matriz,Walk-in,Cliente I,Manicure,Estética,215.09,88.89,S20250921-4605
+2025-09-21,Matriz,WhatsApp,Cliente C,Manicure,Estética,225.96,90.16,S20250921-7627
+2025-09-21,Matriz,WhatsApp,Cliente J,Facial express,Wellness,464.22,213.0,S20250921-4597
+2025-09-21,Matriz,WhatsApp,Cliente C,Masaje 60 min,Wellness,907.17,401.23,S20250921-7841
+2025-09-21,Matriz,Instagram,Cliente C,Manicure,Estética,227.75,90.38,S20250921-7747
+2025-09-21,Sucursal 2,Walk-in,Cliente H,Clase privada,Educación,500.02,152.24,S20250921-2183
+2025-09-22,Matriz,WhatsApp,Cliente J,Facial express,Wellness,449.29,204.06,S20250922-1417
+2025-09-22,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,760.69,192.08,S20250922-2171
+2025-09-22,Matriz,Instagram,Cliente G,Clase privada,Educación,503.85,157.59,S20250922-9076
+2025-09-22,Matriz,Referido,Cliente C,Masaje 60 min,Wellness,885.14,393.97,S20250922-7095
+2025-09-22,Sucursal 2,Web,Cliente E,Asesoría 1h,Consultoría,714.78,166.69,S20250922-2300
+2025-09-22,Matriz,Instagram,Cliente A,Asesoría 1h,Consultoría,771.43,195.91,S20250922-4938
+2025-09-22,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,952.88,411.24,S20250922-3625
+2025-09-22,Matriz,Walk-in,Cliente J,Clase privada,Educación,486.02,143.6,S20250922-9334
+2025-09-22,Sucursal 2,Instagram,Cliente B,Asesoría 1h,Consultoría,809.11,208.11,S20250922-8644
+2025-09-22,Matriz,Instagram,Cliente F,Manicure,Estética,218.94,87.65,S20250922-3591
+2025-09-22,Matriz,Web,Cliente E,Corte de cabello,Estética,283.99,110.01,S20250922-4055
+2025-09-22,Matriz,WhatsApp,Cliente A,Asesoría 1h,Consultoría,761.5,184.62,S20250922-7224
+2025-09-23,Sucursal 2,Referido,Cliente I,Asesoría 1h,Consultoría,716.56,183.01,S20250923-6067
+2025-09-23,Matriz,Instagram,Cliente C,Asesoría 1h,Consultoría,721.57,176.91,S20250923-4054
+2025-09-23,Matriz,Instagram,Cliente I,Corte de cabello,Estética,263.47,107.99,S20250923-2232
+2025-09-23,Matriz,Instagram,Cliente G,Masaje 60 min,Wellness,839.17,362.99,S20250923-8611
+2025-09-23,Matriz,WhatsApp,Cliente G,Manicure,Estética,207.02,81.63,S20250923-6235
+2025-09-23,Matriz,Walk-in,Cliente F,Asesoría 1h,Consultoría,707.63,177.03,S20250923-6599
+2025-09-24,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,740.56,183.35,S20250924-3588
+2025-09-24,Sucursal 2,Instagram,Cliente E,Masaje 60 min,Wellness,932.82,427.19,S20250924-7875
+2025-09-24,Matriz,WhatsApp,Cliente D,Manicure,Estética,228.4,91.61,S20250924-1350
+2025-09-24,Matriz,Referido,Cliente I,Asesoría 1h,Consultoría,739.23,186.55,S20250924-7309
+2025-09-24,Matriz,Instagram,Cliente B,Corte de cabello,Estética,264.2,102.21,S20250924-2348
+2025-09-24,Matriz,Walk-in,Cliente B,Manicure,Estética,227.32,89.66,S20250924-8208
+2025-09-24,Matriz,Referido,Cliente F,Asesoría 1h,Consultoría,730.68,176.86,S20250924-4616
+2025-09-24,Sucursal 2,Walk-in,Cliente G,Manicure,Estética,223.86,86.41,S20250924-4536
+2025-09-24,Matriz,Walk-in,Cliente C,Clase privada,Educación,523.86,158.09,S20250924-7785
+2025-09-24,Sucursal 2,Instagram,Cliente J,Masaje 60 min,Wellness,838.28,371.56,S20250924-9824
+2025-09-24,Matriz,WhatsApp,Cliente A,Manicure,Estética,211.24,85.84,S20250924-7412
+2025-09-24,Sucursal 2,WhatsApp,Cliente A,Asesoría 1h,Consultoría,765.2,188.53,S20250924-1956
+2025-09-24,Sucursal 2,Instagram,Cliente G,Corte de cabello,Estética,272.89,110.53,S20250924-2317
+2025-09-24,Matriz,Web,Cliente I,Manicure,Estética,214.52,89.13,S20250924-2483
+2025-09-24,Matriz,Web,Cliente E,Manicure,Estética,214.21,86.52,S20250924-4022
+2025-09-24,Matriz,Web,Cliente A,Clase privada,Educación,461.14,139.8,S20250924-2047
+2025-09-24,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,273.01,110.01,S20250924-1771
+2025-09-25,Sucursal 2,Walk-in,Cliente F,Corte de cabello,Estética,291.95,116.11,S20250925-8550
+2025-09-25,Sucursal 2,Instagram,Cliente D,Masaje 60 min,Wellness,811.02,342.77,S20250925-3205
+2025-09-25,Sucursal 2,WhatsApp,Cliente C,Corte de cabello,Estética,280.64,109.21,S20250925-4063
+2025-09-25,Sucursal 2,Referido,Cliente F,Asesoría 1h,Consultoría,715.23,184.0,S20250925-2560
+2025-09-25,Matriz,Web,Cliente A,Corte de cabello,Estética,277.12,113.76,S20250925-2397
+2025-09-25,Matriz,WhatsApp,Cliente E,Facial express,Wellness,465.43,206.77,S20250925-7297
+2025-09-26,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,526.78,152.34,S20250926-5500
+2025-09-26,Sucursal 2,Walk-in,Cliente J,Manicure,Estética,234.19,93.44,S20250926-7198
+2025-09-26,Matriz,WhatsApp,Cliente D,Masaje 60 min,Wellness,1001.36,460.98,S20250926-1036
+2025-09-26,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,291.45,114.04,S20250926-5067
+2025-09-26,Sucursal 2,Referido,Cliente B,Clase privada,Educación,519.24,155.49,S20250926-3736
+2025-09-26,Sucursal 2,WhatsApp,Cliente A,Clase privada,Educación,539.18,166.29,S20250926-5719
+2025-09-26,Sucursal 2,WhatsApp,Cliente G,Clase privada,Educación,499.02,144.84,S20250926-7831
+2025-09-26,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,297.06,114.37,S20250926-3239
+2025-09-26,Matriz,Web,Cliente J,Corte de cabello,Estética,292.13,110.53,S20250926-3569
+2025-09-26,Matriz,WhatsApp,Cliente G,Clase privada,Educación,516.8,152.65,S20250926-6841
+2025-09-26,Sucursal 2,Referido,Cliente C,Asesoría 1h,Consultoría,775.39,189.76,S20250926-4249
+2025-09-26,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,800.17,204.81,S20250926-1403
+2025-09-26,Sucursal 2,Referido,Cliente C,Facial express,Wellness,484.52,215.82,S20250926-2625
+2025-09-26,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,289.57,113.32,S20250926-2767
+2025-09-26,Matriz,Instagram,Cliente H,Corte de cabello,Estética,284.84,113.12,S20250926-4597
+2025-09-27,Matriz,Instagram,Cliente J,Manicure,Estética,228.75,90.73,S20250927-6672
+2025-09-27,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,792.34,202.56,S20250927-9957
+2025-09-27,Matriz,Web,Cliente G,Manicure,Estética,224.57,89.01,S20250927-9166
+2025-09-27,Matriz,Instagram,Cliente C,Asesoría 1h,Consultoría,802.13,201.29,S20250927-3557
+2025-09-27,Matriz,Instagram,Cliente A,Corte de cabello,Estética,284.01,109.47,S20250927-3609
+2025-09-27,Matriz,Web,Cliente H,Corte de cabello,Estética,300.64,116.3,S20250927-5396
+2025-09-27,Sucursal 2,Instagram,Cliente F,Corte de cabello,Estética,297.95,115.49,S20250927-7092
+2025-09-27,Matriz,Walk-in,Cliente B,Asesoría 1h,Consultoría,839.22,203.01,S20250927-4911
+2025-09-27,Sucursal 2,Referido,Cliente C,Facial express,Wellness,504.75,231.74,S20250927-6251
+2025-09-27,Matriz,Instagram,Cliente E,Masaje 60 min,Wellness,994.11,462.85,S20250927-7257
+2025-09-27,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,299.56,118.66,S20250927-9285
+2025-09-27,Sucursal 2,WhatsApp,Cliente C,Asesoría 1h,Consultoría,861.36,212.59,S20250927-6413
+2025-09-27,Matriz,Instagram,Cliente C,Manicure,Estética,232.46,89.28,S20250927-6444
+2025-09-27,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,786.54,199.88,S20250927-5196
+2025-09-27,Sucursal 2,Instagram,Cliente D,Asesoría 1h,Consultoría,765.48,192.04,S20250927-8870
+2025-09-28,Sucursal 2,WhatsApp,Cliente H,Corte de cabello,Estética,276.68,109.51,S20250928-5389
+2025-09-28,Sucursal 2,WhatsApp,Cliente A,Corte de cabello,Estética,286.6,117.49,S20250928-2153
+2025-09-28,Matriz,Walk-in,Cliente D,Clase privada,Educación,485.31,138.22,S20250928-7248
+2025-09-28,Matriz,Walk-in,Cliente H,Clase privada,Educación,508.72,147.71,S20250928-7094
+2025-09-28,Sucursal 2,Instagram,Cliente A,Masaje 60 min,Wellness,883.54,387.89,S20250928-5582
+2025-09-28,Sucursal 2,Instagram,Cliente B,Manicure,Estética,228.38,97.11,S20250928-4470
+2025-09-28,Sucursal 2,WhatsApp,Cliente I,Clase privada,Educación,488.35,155.69,S20250928-6863
+2025-09-28,Matriz,Instagram,Cliente D,Asesoría 1h,Consultoría,754.2,186.62,S20250928-7129
+2025-09-28,Sucursal 2,Web,Cliente I,Manicure,Estética,229.39,96.84,S20250928-7355
+2025-09-28,Sucursal 2,Walk-in,Cliente B,Manicure,Estética,217.88,86.28,S20250928-5774
+2025-09-28,Sucursal 2,Web,Cliente A,Masaje 60 min,Wellness,964.31,444.85,S20250928-1627
+2025-09-28,Sucursal 2,Walk-in,Cliente H,Facial express,Wellness,400.55,179.27,S20250928-7401
+2025-09-28,Matriz,WhatsApp,Cliente B,Manicure,Estética,212.95,83.66,S20250928-6749
+2025-09-29,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,281.06,110.78,S20250929-8655
+2025-09-29,Matriz,Walk-in,Cliente E,Masaje 60 min,Wellness,884.93,422.04,S20250929-5360
+2025-09-29,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,701.79,176.16,S20250929-2807
+2025-09-29,Sucursal 2,Instagram,Cliente D,Facial express,Wellness,459.93,198.07,S20250929-4530
+2025-09-29,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,716.01,172.93,S20250929-4024
+2025-09-29,Matriz,Referido,Cliente F,Masaje 60 min,Wellness,928.87,404.42,S20250929-8789
+2025-09-29,Sucursal 2,Instagram,Cliente B,Corte de cabello,Estética,285.14,109.97,S20250929-1093
+2025-09-29,Matriz,Walk-in,Cliente G,Clase privada,Educación,474.94,144.21,S20250929-5471
+2025-09-29,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,288.67,110.81,S20250929-9699
+2025-09-29,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,719.15,180.9,S20250929-1105
+2025-09-29,Matriz,Walk-in,Cliente A,Clase privada,Educación,480.26,139.0,S20250929-6747
+2025-09-29,Matriz,Instagram,Cliente G,Asesoría 1h,Consultoría,717.08,180.6,S20250929-9032
+2025-09-29,Sucursal 2,Walk-in,Cliente A,Manicure,Estética,197.12,82.79,S20250929-2900
+2025-09-29,Sucursal 2,Walk-in,Cliente F,Facial express,Wellness,477.22,222.33,S20250929-4343
+2025-09-29,Matriz,Instagram,Cliente A,Facial express,Wellness,445.41,196.17,S20250929-9208
+2025-09-29,Sucursal 2,WhatsApp,Cliente E,Masaje 60 min,Wellness,916.91,398.59,S20250929-4845
+2025-09-30,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,287.84,112.89,S20250930-4759
+2025-09-30,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,744.19,190.17,S20250930-2638
+2025-09-30,Matriz,Walk-in,Cliente I,Asesoría 1h,Consultoría,698.67,173.2,S20250930-7516
+2025-09-30,Matriz,WhatsApp,Cliente H,Clase privada,Educación,458.59,137.77,S20250930-2053
+2025-09-30,Matriz,Instagram,Cliente I,Clase privada,Educación,485.12,145.37,S20250930-9960
+2025-09-30,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,261.86,104.67,S20250930-4157
+2025-09-30,Matriz,WhatsApp,Cliente E,Clase privada,Educación,497.17,152.87,S20250930-1221
+2025-09-30,Sucursal 2,WhatsApp,Cliente J,Clase privada,Educación,483.37,142.13,S20250930-4070
+2025-09-30,Matriz,WhatsApp,Cliente A,Facial express,Wellness,418.77,190.89,S20250930-6376
+2025-09-30,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,261.4,102.29,S20250930-3680
+2025-09-30,Matriz,Instagram,Cliente D,Manicure,Estética,219.79,88.06,S20250930-6710
+2025-09-30,Matriz,Web,Cliente E,Masaje 60 min,Wellness,861.07,380.21,S20250930-2472
+2025-09-30,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,718.92,183.74,S20250930-6610
+2025-09-30,Matriz,Referido,Cliente H,Corte de cabello,Estética,268.29,102.49,S20250930-3377
+2025-09-30,Sucursal 2,Referido,Cliente J,Manicure,Estética,204.57,82.99,S20250930-1743
+2025-09-30,Matriz,WhatsApp,Cliente C,Manicure,Estética,210.42,86.5,S20250930-4914
+2025-09-30,Sucursal 2,WhatsApp,Cliente G,Corte de cabello,Estética,262.23,104.53,S20250930-5149
+2025-09-30,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,736.14,183.42,S20250930-8484
+2025-10-01,Matriz,Walk-in,Cliente D,Asesoría 1h,Consultoría,773.35,182.99,S20251001-2788
+2025-10-01,Matriz,Walk-in,Cliente B,Clase privada,Educación,479.88,147.58,S20251001-1890
+2025-10-01,Matriz,Instagram,Cliente F,Corte de cabello,Estética,288.09,117.59,S20251001-4321
+2025-10-01,Matriz,Instagram,Cliente E,Corte de cabello,Estética,289.29,118.63,S20251001-2701
+2025-10-01,Sucursal 2,Walk-in,Cliente A,Clase privada,Educación,476.7,149.41,S20251001-5908
+2025-10-01,Matriz,Instagram,Cliente C,Clase privada,Educación,515.53,148.95,S20251001-5816
+2025-10-01,Matriz,WhatsApp,Cliente F,Facial express,Wellness,425.38,193.25,S20251001-3201
+2025-10-02,Matriz,Walk-in,Cliente A,Corte de cabello,Estética,271.66,110.04,S20251002-1770
+2025-10-02,Sucursal 2,Walk-in,Cliente J,Facial express,Wellness,443.35,190.21,S20251002-8020
+2025-10-02,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,722.65,178.18,S20251002-7964
+2025-10-02,Sucursal 2,Referido,Cliente F,Manicure,Estética,219.14,89.47,S20251002-1381
+2025-10-02,Matriz,Web,Cliente C,Asesoría 1h,Consultoría,728.02,184.04,S20251002-4753
+2025-10-02,Matriz,Walk-in,Cliente C,Asesoría 1h,Consultoría,740.75,184.01,S20251002-4108
+2025-10-02,Matriz,WhatsApp,Cliente I,Manicure,Estética,199.3,78.33,S20251002-1913
+2025-10-02,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,704.8,179.23,S20251002-5022
+2025-10-02,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,779.24,196.78,S20251002-1987
+2025-10-02,Matriz,Referido,Cliente J,Manicure,Estética,237.08,95.31,S20251002-6404
+2025-10-02,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,288.22,113.82,S20251002-5725
+2025-10-02,Matriz,Walk-in,Cliente J,Manicure,Estética,222.34,86.02,S20251002-6371
+2025-10-02,Matriz,Web,Cliente B,Masaje 60 min,Wellness,886.1,409.84,S20251002-2366
+2025-10-03,Matriz,Referido,Cliente H,Masaje 60 min,Wellness,941.27,418.29,S20251003-2124
+2025-10-03,Matriz,Walk-in,Cliente H,Clase privada,Educación,520.7,158.09,S20251003-8754
+2025-10-03,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,308.76,117.69,S20251003-3392
+2025-10-03,Matriz,Walk-in,Cliente H,Corte de cabello,Estética,292.71,116.3,S20251003-2646
+2025-10-03,Matriz,Referido,Cliente I,Clase privada,Educación,518.12,154.9,S20251003-8278
+2025-10-03,Sucursal 2,Web,Cliente G,Masaje 60 min,Wellness,960.73,446.07,S20251003-5683
+2025-10-03,Sucursal 2,Referido,Cliente A,Corte de cabello,Estética,272.98,105.06,S20251003-6256
+2025-10-03,Sucursal 2,Referido,Cliente G,Manicure,Estética,231.15,88.23,S20251003-7555
+2025-10-03,Matriz,Instagram,Cliente C,Corte de cabello,Estética,298.13,115.9,S20251003-7502
+2025-10-03,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,291.24,112.13,S20251003-5475
+2025-10-03,Sucursal 2,WhatsApp,Cliente H,Asesoría 1h,Consultoría,755.9,203.62,S20251003-4765
+2025-10-03,Matriz,Web,Cliente B,Corte de cabello,Estética,288.87,120.1,S20251003-5911
+2025-10-03,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,782.72,198.71,S20251003-4078
+2025-10-03,Matriz,Walk-in,Cliente A,Corte de cabello,Estética,283.38,114.63,S20251003-6586
+2025-10-03,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,286.59,104.57,S20251003-1213
+2025-10-03,Matriz,Referido,Cliente B,Masaje 60 min,Wellness,842.19,376.26,S20251003-6168
+2025-10-03,Matriz,Walk-in,Cliente H,Manicure,Estética,235.96,91.85,S20251003-1784
+2025-10-04,Matriz,WhatsApp,Cliente H,Masaje 60 min,Wellness,900.56,396.89,S20251004-8438
+2025-10-04,Sucursal 2,WhatsApp,Cliente E,Masaje 60 min,Wellness,1001.81,424.47,S20251004-3044
+2025-10-04,Matriz,Walk-in,Cliente J,Clase privada,Educación,535.86,165.62,S20251004-3616
+2025-10-04,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,889.4,387.57,S20251004-4952
+2025-10-04,Matriz,Walk-in,Cliente G,Manicure,Estética,226.13,88.29,S20251004-9403
+2025-10-04,Matriz,Web,Cliente E,Asesoría 1h,Consultoría,813.06,202.94,S20251004-9677
+2025-10-04,Matriz,Instagram,Cliente G,Asesoría 1h,Consultoría,766.75,192.99,S20251004-8485
+2025-10-04,Matriz,Walk-in,Cliente G,Manicure,Estética,240.91,94.92,S20251004-7812
+2025-10-04,Sucursal 2,WhatsApp,Cliente A,Corte de cabello,Estética,282.86,115.83,S20251004-7145
+2025-10-04,Sucursal 2,WhatsApp,Cliente E,Clase privada,Educación,558.37,174.66,S20251004-7632
+2025-10-04,Matriz,Referido,Cliente D,Masaje 60 min,Wellness,970.91,433.34,S20251004-8699
+2025-10-04,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,809.92,205.35,S20251004-3724
+2025-10-04,Sucursal 2,WhatsApp,Cliente J,Facial express,Wellness,482.57,216.47,S20251004-3922
+2025-10-04,Matriz,Referido,Cliente G,Clase privada,Educación,545.12,167.5,S20251004-3299
+2025-10-04,Sucursal 2,WhatsApp,Cliente J,Manicure,Estética,218.94,89.28,S20251004-4134
+2025-10-05,Matriz,Referido,Cliente G,Asesoría 1h,Consultoría,718.8,180.06,S20251005-2845
+2025-10-05,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,496.24,150.81,S20251005-7045
+2025-10-05,Matriz,WhatsApp,Cliente J,Facial express,Wellness,440.34,195.78,S20251005-3953
+2025-10-05,Sucursal 2,WhatsApp,Cliente F,Corte de cabello,Estética,273.86,107.82,S20251005-6438
+2025-10-05,Matriz,WhatsApp,Cliente B,Manicure,Estética,207.24,84.09,S20251005-6215
+2025-10-05,Sucursal 2,WhatsApp,Cliente I,Masaje 60 min,Wellness,878.1,398.84,S20251005-5550
+2025-10-05,Matriz,Instagram,Cliente D,Corte de cabello,Estética,279.53,113.1,S20251005-5778
+2025-10-05,Matriz,Walk-in,Cliente D,Asesoría 1h,Consultoría,766.34,184.03,S20251005-6512
+2025-10-05,Matriz,Referido,Cliente B,Corte de cabello,Estética,278.4,111.9,S20251005-2440
+2025-10-05,Matriz,Web,Cliente J,Facial express,Wellness,437.13,192.72,S20251005-4863
+2025-10-05,Sucursal 2,Referido,Cliente F,Asesoría 1h,Consultoría,760.29,197.14,S20251005-3636
+2025-10-05,Matriz,WhatsApp,Cliente G,Manicure,Estética,224.57,91.64,S20251005-6671
+2025-10-05,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,758.86,200.35,S20251005-1189
+2025-10-05,Matriz,Walk-in,Cliente E,Facial express,Wellness,450.53,208.12,S20251005-7578
+2025-10-05,Matriz,Instagram,Cliente H,Corte de cabello,Estética,317.22,128.25,S20251005-1637
+2025-10-05,Sucursal 2,Web,Cliente D,Asesoría 1h,Consultoría,749.17,178.58,S20251005-3506
+2025-10-05,Matriz,WhatsApp,Cliente G,Masaje 60 min,Wellness,842.01,402.74,S20251005-8189
+2025-10-06,Matriz,Referido,Cliente D,Masaje 60 min,Wellness,901.73,394.72,S20251006-8641
+2025-10-06,Sucursal 2,Referido,Cliente I,Asesoría 1h,Consultoría,735.08,177.62,S20251006-4150
+2025-10-06,Sucursal 2,WhatsApp,Cliente F,Manicure,Estética,219.79,86.19,S20251006-9854
+2025-10-06,Sucursal 2,Web,Cliente C,Corte de cabello,Estética,286.27,119.55,S20251006-9360
+2025-10-06,Matriz,Walk-in,Cliente G,Facial express,Wellness,458.49,206.55,S20251006-4402
+2025-10-06,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,900.79,421.85,S20251006-6402
+2025-10-07,Matriz,Referido,Cliente I,Asesoría 1h,Consultoría,674.95,163.91,S20251007-3370
+2025-10-07,Matriz,Walk-in,Cliente J,Masaje 60 min,Wellness,836.02,362.76,S20251007-4382
+2025-10-07,Matriz,Referido,Cliente H,Asesoría 1h,Consultoría,726.61,179.56,S20251007-2163
+2025-10-07,Matriz,Walk-in,Cliente B,Corte de cabello,Estética,255.85,103.99,S20251007-8372
+2025-10-07,Matriz,Web,Cliente C,Masaje 60 min,Wellness,851.89,387.93,S20251007-3585
+2025-10-07,Matriz,WhatsApp,Cliente H,Clase privada,Educación,474.78,140.18,S20251007-4353
+2025-10-07,Sucursal 2,Referido,Cliente I,Manicure,Estética,200.16,81.15,S20251007-6753
+2025-10-07,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,686.26,176.78,S20251007-1997
+2025-10-07,Matriz,Instagram,Cliente G,Asesoría 1h,Consultoría,719.54,179.68,S20251007-8049
+2025-10-07,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,257.43,107.99,S20251007-7284
+2025-10-07,Matriz,Walk-in,Cliente H,Masaje 60 min,Wellness,846.0,386.86,S20251007-2087
+2025-10-07,Sucursal 2,WhatsApp,Cliente D,Facial express,Wellness,416.61,193.94,S20251007-1145
+2025-10-07,Matriz,Instagram,Cliente E,Masaje 60 min,Wellness,869.58,403.4,S20251007-7516
+2025-10-07,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,736.03,183.37,S20251007-2197
+2025-10-07,Matriz,Referido,Cliente F,Facial express,Wellness,412.87,186.21,S20251007-2130
+2025-10-08,Sucursal 2,Walk-in,Cliente J,Facial express,Wellness,438.85,195.41,S20251008-6566
+2025-10-08,Sucursal 2,Instagram,Cliente J,Facial express,Wellness,480.61,222.44,S20251008-5619
+2025-10-08,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,283.95,115.95,S20251008-6775
+2025-10-08,Sucursal 2,Referido,Cliente J,Asesoría 1h,Consultoría,777.92,196.07,S20251008-1134
+2025-10-08,Sucursal 2,WhatsApp,Cliente E,Masaje 60 min,Wellness,899.98,407.23,S20251008-6312
+2025-10-08,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,510.89,162.9,S20251008-8053
+2025-10-08,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,268.16,107.69,S20251008-6989
+2025-10-08,Matriz,Walk-in,Cliente E,Facial express,Wellness,441.94,213.3,S20251008-5355
+2025-10-08,Matriz,Walk-in,Cliente H,Corte de cabello,Estética,275.18,114.45,S20251008-4201
+2025-10-08,Sucursal 2,WhatsApp,Cliente B,Facial express,Wellness,462.49,211.71,S20251008-5227
+2025-10-08,Sucursal 2,WhatsApp,Cliente B,Masaje 60 min,Wellness,941.19,429.99,S20251008-2298
+2025-10-08,Matriz,WhatsApp,Cliente I,Facial express,Wellness,446.47,212.71,S20251008-3870
+2025-10-09,Matriz,WhatsApp,Cliente F,Manicure,Estética,210.84,79.97,S20251009-3812
+2025-10-09,Sucursal 2,Walk-in,Cliente J,Masaje 60 min,Wellness,876.22,403.65,S20251009-8609
+2025-10-09,Matriz,Web,Cliente H,Corte de cabello,Estética,273.78,110.17,S20251009-5600
+2025-10-09,Sucursal 2,Walk-in,Cliente G,Asesoría 1h,Consultoría,780.7,199.77,S20251009-7419
+2025-10-09,Matriz,Web,Cliente I,Clase privada,Educación,510.31,158.62,S20251009-5425
+2025-10-09,Matriz,WhatsApp,Cliente A,Asesoría 1h,Consultoría,754.91,195.41,S20251009-7653
+2025-10-09,Sucursal 2,Walk-in,Cliente D,Masaje 60 min,Wellness,911.8,430.23,S20251009-5611
+2025-10-10,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,825.57,207.75,S20251010-9707
+2025-10-10,Sucursal 2,WhatsApp,Cliente J,Facial express,Wellness,496.84,230.66,S20251010-1363
+2025-10-10,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,818.57,207.75,S20251010-2213
+2025-10-10,Matriz,Web,Cliente H,Manicure,Estética,222.1,87.98,S20251010-1264
+2025-10-10,Matriz,Walk-in,Cliente C,Masaje 60 min,Wellness,985.51,462.61,S20251010-8695
+2025-10-10,Matriz,Instagram,Cliente D,Corte de cabello,Estética,278.31,108.91,S20251010-4962
+2025-10-10,Sucursal 2,Referido,Cliente D,Clase privada,Educación,486.3,140.88,S20251010-1950
+2025-10-10,Sucursal 2,Instagram,Cliente A,Asesoría 1h,Consultoría,811.56,200.2,S20251010-5501
+2025-10-10,Matriz,WhatsApp,Cliente A,Manicure,Estética,237.02,99.27,S20251010-2300
+2025-10-10,Sucursal 2,WhatsApp,Cliente D,Facial express,Wellness,443.33,201.23,S20251010-2701
+2025-10-10,Matriz,WhatsApp,Cliente I,Manicure,Estética,235.48,95.92,S20251010-2450
+2025-10-10,Sucursal 2,WhatsApp,Cliente D,Masaje 60 min,Wellness,990.32,463.35,S20251010-6670
+2025-10-10,Sucursal 2,WhatsApp,Cliente J,Asesoría 1h,Consultoría,811.28,198.34,S20251010-2472
+2025-10-10,Sucursal 2,WhatsApp,Cliente H,Asesoría 1h,Consultoría,829.57,221.73,S20251010-1668
+2025-10-10,Sucursal 2,Walk-in,Cliente F,Facial express,Wellness,455.97,205.81,S20251010-5800
+2025-10-10,Matriz,Referido,Cliente I,Manicure,Estética,236.19,94.06,S20251010-6484
+2025-10-10,Matriz,Instagram,Cliente H,Facial express,Wellness,480.98,219.73,S20251010-2722
+2025-10-10,Matriz,WhatsApp,Cliente D,Facial express,Wellness,497.42,223.06,S20251010-4154
+2025-10-11,Matriz,Walk-in,Cliente J,Facial express,Wellness,473.83,226.78,S20251011-2417
+2025-10-11,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,828.12,205.58,S20251011-1498
+2025-10-11,Matriz,Referido,Cliente H,Clase privada,Educación,504.44,152.06,S20251011-8948
+2025-10-11,Matriz,Walk-in,Cliente F,Corte de cabello,Estética,302.67,120.97,S20251011-4326
+2025-10-11,Sucursal 2,Walk-in,Cliente H,Clase privada,Educación,500.65,145.52,S20251011-7810
+2025-10-11,Matriz,WhatsApp,Cliente H,Facial express,Wellness,463.2,209.55,S20251011-8650
+2025-10-11,Sucursal 2,Walk-in,Cliente J,Masaje 60 min,Wellness,961.3,449.04,S20251011-4612
+2025-10-11,Sucursal 2,Instagram,Cliente H,Masaje 60 min,Wellness,923.65,407.01,S20251011-1757
+2025-10-11,Sucursal 2,WhatsApp,Cliente A,Asesoría 1h,Consultoría,737.3,179.38,S20251011-5588
+2025-10-11,Matriz,Instagram,Cliente D,Corte de cabello,Estética,292.42,116.29,S20251011-8909
+2025-10-12,Matriz,Walk-in,Cliente C,Masaje 60 min,Wellness,896.48,406.95,S20251012-8630
+2025-10-12,Matriz,Referido,Cliente B,Facial express,Wellness,444.86,192.16,S20251012-3099
+2025-10-12,Sucursal 2,WhatsApp,Cliente A,Corte de cabello,Estética,283.1,114.71,S20251012-7719
+2025-10-12,Sucursal 2,WhatsApp,Cliente I,Facial express,Wellness,437.31,216.47,S20251012-1183
+2025-10-12,Sucursal 2,Instagram,Cliente B,Asesoría 1h,Consultoría,677.64,162.09,S20251012-7554
+2025-10-12,Matriz,WhatsApp,Cliente A,Clase privada,Educación,489.93,144.75,S20251012-5604
+2025-10-12,Matriz,Walk-in,Cliente B,Facial express,Wellness,434.61,197.34,S20251012-8661
+2025-10-12,Matriz,WhatsApp,Cliente A,Clase privada,Educación,523.64,159.95,S20251012-7484
+2025-10-12,Sucursal 2,Referido,Cliente C,Corte de cabello,Estética,283.16,118.81,S20251012-8620
+2025-10-12,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,263.87,105.15,S20251012-4342
+2025-10-12,Sucursal 2,Instagram,Cliente E,Manicure,Estética,221.21,87.78,S20251012-3645
+2025-10-12,Sucursal 2,Instagram,Cliente E,Corte de cabello,Estética,279.16,111.13,S20251012-2456
+2025-10-13,Matriz,Walk-in,Cliente E,Manicure,Estética,214.81,83.02,S20251013-2609
+2025-10-13,Matriz,Referido,Cliente H,Masaje 60 min,Wellness,863.07,385.24,S20251013-5531
+2025-10-13,Sucursal 2,Walk-in,Cliente I,Clase privada,Educación,509.03,155.24,S20251013-7996
+2025-10-13,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,773.27,179.51,S20251013-6149
+2025-10-13,Matriz,Instagram,Cliente C,Masaje 60 min,Wellness,868.24,377.31,S20251013-2926
+2025-10-13,Matriz,Referido,Cliente G,Masaje 60 min,Wellness,900.46,405.57,S20251013-9119
+2025-10-13,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,885.84,410.61,S20251013-1818
+2025-10-13,Matriz,WhatsApp,Cliente E,Clase privada,Educación,490.85,147.85,S20251013-4465
+2025-10-13,Matriz,Instagram,Cliente I,Manicure,Estética,224.81,91.22,S20251013-8849
+2025-10-13,Sucursal 2,Web,Cliente C,Clase privada,Educación,493.82,154.27,S20251013-8187
+2025-10-13,Matriz,Instagram,Cliente I,Manicure,Estética,226.36,93.18,S20251013-1641
+2025-10-13,Sucursal 2,Instagram,Cliente D,Manicure,Estética,222.17,89.43,S20251013-3909
+2025-10-14,Sucursal 2,WhatsApp,Cliente F,Clase privada,Educación,460.51,130.24,S20251014-5900
+2025-10-14,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,254.08,96.91,S20251014-8731
+2025-10-14,Sucursal 2,Referido,Cliente E,Facial express,Wellness,426.96,183.82,S20251014-7897
+2025-10-14,Sucursal 2,Instagram,Cliente E,Clase privada,Educación,465.28,135.69,S20251014-8832
+2025-10-14,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,855.12,382.67,S20251014-7488
+2025-10-14,Sucursal 2,WhatsApp,Cliente E,Masaje 60 min,Wellness,902.11,416.98,S20251014-4256
+2025-10-14,Matriz,Instagram,Cliente A,Clase privada,Educación,504.51,151.83,S20251014-7262
+2025-10-15,Sucursal 2,Referido,Cliente C,Corte de cabello,Estética,260.16,107.16,S20251015-8650
+2025-10-15,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,970.21,431.5,S20251015-3672
+2025-10-15,Sucursal 2,WhatsApp,Cliente B,Masaje 60 min,Wellness,951.51,426.17,S20251015-3346
+2025-10-15,Sucursal 2,WhatsApp,Cliente I,Asesoría 1h,Consultoría,753.88,187.87,S20251015-7131
+2025-10-15,Sucursal 2,WhatsApp,Cliente D,Corte de cabello,Estética,273.38,107.88,S20251015-8599
+2025-10-15,Matriz,WhatsApp,Cliente F,Manicure,Estética,204.82,82.35,S20251015-6987
+2025-10-15,Matriz,Instagram,Cliente H,Asesoría 1h,Consultoría,754.38,192.67,S20251015-5772
+2025-10-15,Matriz,Instagram,Cliente D,Manicure,Estética,219.65,88.99,S20251015-2686
+2025-10-15,Matriz,Instagram,Cliente I,Corte de cabello,Estética,305.14,125.74,S20251015-6837
+2025-10-16,Sucursal 2,Walk-in,Cliente H,Clase privada,Educación,497.48,150.43,S20251016-6423
+2025-10-16,Matriz,Instagram,Cliente D,Corte de cabello,Estética,280.36,116.51,S20251016-3578
+2025-10-16,Matriz,Referido,Cliente J,Facial express,Wellness,441.15,204.89,S20251016-3062
+2025-10-16,Matriz,Instagram,Cliente F,Manicure,Estética,223.73,82.46,S20251016-1997
+2025-10-16,Matriz,Instagram,Cliente I,Corte de cabello,Estética,285.33,112.24,S20251016-8455
+2025-10-16,Matriz,WhatsApp,Cliente H,Facial express,Wellness,433.76,195.19,S20251016-2297
+2025-10-16,Matriz,WhatsApp,Cliente I,Masaje 60 min,Wellness,911.43,440.31,S20251016-7514
+2025-10-16,Sucursal 2,Referido,Cliente E,Corte de cabello,Estética,280.9,109.47,S20251016-6001
+2025-10-16,Sucursal 2,Walk-in,Cliente I,Asesoría 1h,Consultoría,746.78,189.36,S20251016-5586
+2025-10-16,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,722.38,179.37,S20251016-9381
+2025-10-16,Matriz,Instagram,Cliente C,Clase privada,Educación,467.96,135.23,S20251016-6707
+2025-10-16,Sucursal 2,Referido,Cliente J,Asesoría 1h,Consultoría,737.43,188.46,S20251016-2845
+2025-10-16,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,723.17,176.22,S20251016-6454
+2025-10-16,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,747.43,181.25,S20251016-6253
+2025-10-16,Matriz,WhatsApp,Cliente H,Manicure,Estética,215.21,83.74,S20251016-3079
+2025-10-17,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,841.65,207.48,S20251017-8661
+2025-10-17,Sucursal 2,Instagram,Cliente A,Asesoría 1h,Consultoría,831.15,208.61,S20251017-5550
+2025-10-17,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,1011.76,442.0,S20251017-6367
+2025-10-17,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,793.11,184.08,S20251017-7746
+2025-10-17,Matriz,WhatsApp,Cliente E,Masaje 60 min,Wellness,994.02,455.64,S20251017-2915
+2025-10-17,Matriz,Web,Cliente G,Manicure,Estética,227.72,96.62,S20251017-4561
+2025-10-18,Matriz,WhatsApp,Cliente E,Clase privada,Educación,585.21,183.56,S20251018-5462
+2025-10-18,Matriz,Instagram,Cliente A,Asesoría 1h,Consultoría,837.83,209.86,S20251018-9922
+2025-10-18,Matriz,Instagram,Cliente D,Corte de cabello,Estética,284.56,108.73,S20251018-9983
+2025-10-18,Matriz,WhatsApp,Cliente J,Clase privada,Educación,547.23,154.98,S20251018-2560
+2025-10-18,Matriz,Instagram,Cliente J,Corte de cabello,Estética,291.83,122.75,S20251018-3584
+2025-10-18,Matriz,Web,Cliente I,Corte de cabello,Estética,298.34,114.88,S20251018-4485
+2025-10-18,Matriz,WhatsApp,Cliente H,Facial express,Wellness,456.5,213.36,S20251018-2080
+2025-10-18,Matriz,Referido,Cliente H,Masaje 60 min,Wellness,905.55,402.05,S20251018-4253
+2025-10-18,Sucursal 2,Referido,Cliente E,Clase privada,Educación,495.75,148.49,S20251018-3371
+2025-10-18,Matriz,Referido,Cliente H,Manicure,Estética,225.34,92.93,S20251018-6255
+2025-10-18,Matriz,WhatsApp,Cliente E,Corte de cabello,Estética,282.47,111.55,S20251018-3366
+2025-10-18,Matriz,WhatsApp,Cliente J,Manicure,Estética,209.15,86.96,S20251018-2349
+2025-10-18,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,825.8,204.76,S20251018-8791
+2025-10-18,Matriz,WhatsApp,Cliente G,Masaje 60 min,Wellness,950.96,433.8,S20251018-9835
+2025-10-18,Sucursal 2,Instagram,Cliente D,Corte de cabello,Estética,306.62,116.59,S20251018-7536
+2025-10-18,Matriz,WhatsApp,Cliente G,Clase privada,Educación,506.14,162.21,S20251018-2360
+2025-10-18,Matriz,WhatsApp,Cliente I,Clase privada,Educación,549.62,167.83,S20251018-6798
+2025-10-19,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,751.17,192.58,S20251019-8093
+2025-10-19,Matriz,Instagram,Cliente H,Masaje 60 min,Wellness,932.55,430.87,S20251019-1413
+2025-10-19,Matriz,Instagram,Cliente I,Facial express,Wellness,431.1,194.19,S20251019-3354
+2025-10-19,Matriz,Instagram,Cliente J,Facial express,Wellness,457.42,207.82,S20251019-5000
+2025-10-19,Matriz,Walk-in,Cliente D,Manicure,Estética,210.97,83.86,S20251019-2133
+2025-10-19,Sucursal 2,Referido,Cliente B,Corte de cabello,Estética,269.26,106.39,S20251019-2924
+2025-10-19,Matriz,Walk-in,Cliente D,Facial express,Wellness,454.36,208.09,S20251019-9246
+2025-10-19,Matriz,WhatsApp,Cliente A,Clase privada,Educación,512.23,158.43,S20251019-2338
+2025-10-19,Matriz,Web,Cliente F,Corte de cabello,Estética,281.95,108.59,S20251019-1435
+2025-10-19,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,280.92,110.91,S20251019-3453
+2025-10-19,Matriz,WhatsApp,Cliente J,Manicure,Estética,205.21,80.57,S20251019-6809
+2025-10-19,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,284.83,117.52,S20251019-7519
+2025-10-19,Sucursal 2,WhatsApp,Cliente H,Manicure,Estética,219.15,84.02,S20251019-9378
+2025-10-19,Sucursal 2,WhatsApp,Cliente F,Facial express,Wellness,449.33,197.83,S20251019-1502
+2025-10-19,Matriz,Walk-in,Cliente A,Corte de cabello,Estética,294.32,113.32,S20251019-1037
+2025-10-19,Sucursal 2,WhatsApp,Cliente J,Clase privada,Educación,517.37,154.2,S20251019-4181
+2025-10-19,Matriz,WhatsApp,Cliente I,Masaje 60 min,Wellness,914.63,402.93,S20251019-1874
+2025-10-19,Matriz,Referido,Cliente D,Asesoría 1h,Consultoría,766.09,191.56,S20251019-3517
+2025-10-20,Matriz,Instagram,Cliente D,Manicure,Estética,218.52,84.6,S20251020-3606
+2025-10-20,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,273.84,103.34,S20251020-5764
+2025-10-20,Sucursal 2,Web,Cliente I,Manicure,Estética,224.68,89.1,S20251020-6819
+2025-10-20,Matriz,Walk-in,Cliente F,Facial express,Wellness,477.14,205.01,S20251020-9252
+2025-10-20,Matriz,Referido,Cliente C,Asesoría 1h,Consultoría,798.02,202.33,S20251020-6056
+2025-10-20,Matriz,Instagram,Cliente J,Clase privada,Educación,491.09,149.57,S20251020-8273
+2025-10-20,Matriz,WhatsApp,Cliente H,Facial express,Wellness,427.35,184.44,S20251020-7655
+2025-10-20,Sucursal 2,Instagram,Cliente J,Facial express,Wellness,472.31,199.8,S20251020-9786
+2025-10-20,Matriz,WhatsApp,Cliente C,Clase privada,Educación,500.58,156.42,S20251020-4158
+2025-10-20,Sucursal 2,Referido,Cliente A,Asesoría 1h,Consultoría,754.03,196.2,S20251020-8449
+2025-10-21,Sucursal 2,WhatsApp,Cliente H,Facial express,Wellness,424.02,187.04,S20251021-4270
+2025-10-21,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,746.52,191.74,S20251021-3161
+2025-10-21,Matriz,WhatsApp,Cliente A,Manicure,Estética,208.49,86.93,S20251021-8736
+2025-10-21,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,254.07,104.87,S20251021-7296
+2025-10-21,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,701.74,176.77,S20251021-7120
+2025-10-21,Sucursal 2,WhatsApp,Cliente F,Manicure,Estética,210.11,84.58,S20251021-1275
+2025-10-21,Matriz,Web,Cliente G,Masaje 60 min,Wellness,874.26,410.58,S20251021-8094
+2025-10-21,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,281.41,112.99,S20251021-5127
+2025-10-21,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,858.53,375.26,S20251021-6789
+2025-10-21,Matriz,WhatsApp,Cliente I,Clase privada,Educación,507.37,156.65,S20251021-1964
+2025-10-21,Matriz,Web,Cliente I,Asesoría 1h,Consultoría,695.73,175.1,S20251021-6929
+2025-10-21,Matriz,Walk-in,Cliente B,Manicure,Estética,222.03,87.06,S20251021-4252
+2025-10-22,Matriz,Walk-in,Cliente G,Masaje 60 min,Wellness,911.5,410.65,S20251022-7291
+2025-10-22,Sucursal 2,WhatsApp,Cliente C,Masaje 60 min,Wellness,891.21,402.54,S20251022-2570
+2025-10-22,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,691.14,178.17,S20251022-9522
+2025-10-22,Matriz,Instagram,Cliente B,Facial express,Wellness,442.53,200.14,S20251022-1822
+2025-10-22,Matriz,Walk-in,Cliente F,Asesoría 1h,Consultoría,708.75,189.79,S20251022-8948
+2025-10-22,Matriz,Referido,Cliente B,Facial express,Wellness,461.23,195.64,S20251022-1614
+2025-10-22,Matriz,Referido,Cliente H,Manicure,Estética,214.92,85.19,S20251022-7836
+2025-10-23,Matriz,Walk-in,Cliente D,Manicure,Estética,211.66,81.27,S20251023-5606
+2025-10-23,Matriz,Instagram,Cliente H,Facial express,Wellness,426.63,187.16,S20251023-6127
+2025-10-23,Sucursal 2,Referido,Cliente I,Corte de cabello,Estética,282.02,113.67,S20251023-7039
+2025-10-23,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,788.96,196.34,S20251023-9417
+2025-10-23,Matriz,WhatsApp,Cliente A,Manicure,Estética,200.23,79.77,S20251023-6395
+2025-10-23,Matriz,Referido,Cliente A,Masaje 60 min,Wellness,939.87,408.02,S20251023-5757
+2025-10-23,Sucursal 2,Referido,Cliente D,Masaje 60 min,Wellness,906.83,412.21,S20251023-2534
+2025-10-24,Matriz,Walk-in,Cliente H,Corte de cabello,Estética,282.04,112.14,S20251024-9893
+2025-10-24,Matriz,Referido,Cliente B,Corte de cabello,Estética,282.07,117.76,S20251024-5084
+2025-10-24,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,301.76,120.93,S20251024-3882
+2025-10-24,Sucursal 2,WhatsApp,Cliente C,Manicure,Estética,237.47,96.95,S20251024-3858
+2025-10-24,Sucursal 2,Instagram,Cliente J,Manicure,Estética,223.1,85.72,S20251024-9041
+2025-10-24,Matriz,Instagram,Cliente A,Asesoría 1h,Consultoría,742.35,178.52,S20251024-8614
+2025-10-24,Sucursal 2,Web,Cliente D,Facial express,Wellness,488.17,227.0,S20251024-3969
+2025-10-24,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,835.91,200.62,S20251024-6180
+2025-10-24,Matriz,Walk-in,Cliente A,Asesoría 1h,Consultoría,787.53,204.19,S20251024-6230
+2025-10-24,Sucursal 2,WhatsApp,Cliente B,Corte de cabello,Estética,315.18,124.86,S20251024-7480
+2025-10-24,Matriz,Walk-in,Cliente G,Clase privada,Educación,517.33,153.45,S20251024-8189
+2025-10-24,Matriz,Web,Cliente F,Manicure,Estética,235.13,96.35,S20251024-6686
+2025-10-24,Sucursal 2,WhatsApp,Cliente E,Asesoría 1h,Consultoría,819.01,202.05,S20251024-7851
+2025-10-24,Matriz,Web,Cliente E,Facial express,Wellness,500.46,218.49,S20251024-9655
+2025-10-24,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,969.54,454.3,S20251024-2818
+2025-10-25,Sucursal 2,Walk-in,Cliente H,Masaje 60 min,Wellness,988.12,450.79,S20251025-3772
+2025-10-25,Matriz,WhatsApp,Cliente H,Manicure,Estética,227.67,90.93,S20251025-1139
+2025-10-25,Matriz,Walk-in,Cliente F,Manicure,Estética,224.48,88.01,S20251025-5274
+2025-10-25,Matriz,Referido,Cliente G,Corte de cabello,Estética,282.56,116.88,S20251025-2658
+2025-10-25,Matriz,Web,Cliente A,Masaje 60 min,Wellness,901.32,397.4,S20251025-7910
+2025-10-25,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,830.81,210.34,S20251025-1037
+2025-10-25,Matriz,Instagram,Cliente A,Asesoría 1h,Consultoría,843.23,220.95,S20251025-5042
+2025-10-25,Matriz,Walk-in,Cliente H,Facial express,Wellness,481.44,224.15,S20251025-1300
+2025-10-26,Matriz,WhatsApp,Cliente D,Masaje 60 min,Wellness,861.13,390.9,S20251026-8053
+2025-10-26,Matriz,WhatsApp,Cliente B,Corte de cabello,Estética,300.28,122.01,S20251026-8061
+2025-10-26,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,760.63,206.05,S20251026-8755
+2025-10-26,Sucursal 2,Walk-in,Cliente B,Manicure,Estética,227.8,87.35,S20251026-9126
+2025-10-26,Matriz,Referido,Cliente A,Asesoría 1h,Consultoría,786.91,182.26,S20251026-8089
+2025-10-26,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,920.68,420.08,S20251026-1680
+2025-10-26,Sucursal 2,Instagram,Cliente G,Masaje 60 min,Wellness,886.08,390.26,S20251026-7533
+2025-10-26,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,887.22,432.97,S20251026-8736
+2025-10-26,Sucursal 2,WhatsApp,Cliente G,Manicure,Estética,210.99,82.55,S20251026-6859
+2025-10-26,Matriz,WhatsApp,Cliente D,Masaje 60 min,Wellness,896.02,399.31,S20251026-5158
+2025-10-26,Matriz,Instagram,Cliente D,Facial express,Wellness,482.59,219.9,S20251026-1235
+2025-10-26,Matriz,Walk-in,Cliente J,Asesoría 1h,Consultoría,747.94,191.69,S20251026-2150
+2025-10-26,Sucursal 2,Referido,Cliente J,Masaje 60 min,Wellness,914.5,410.39,S20251026-9607
+2025-10-26,Matriz,Web,Cliente H,Facial express,Wellness,446.15,200.44,S20251026-7473
+2025-10-27,Matriz,Referido,Cliente H,Corte de cabello,Estética,279.41,110.68,S20251027-2825
+2025-10-27,Matriz,Web,Cliente A,Facial express,Wellness,450.54,211.07,S20251027-8541
+2025-10-27,Sucursal 2,WhatsApp,Cliente G,Corte de cabello,Estética,266.97,108.33,S20251027-5576
+2025-10-27,Matriz,Instagram,Cliente D,Manicure,Estética,227.34,90.93,S20251027-3425
+2025-10-27,Sucursal 2,WhatsApp,Cliente J,Asesoría 1h,Consultoría,751.73,194.89,S20251027-9076
+2025-10-27,Sucursal 2,Instagram,Cliente A,Facial express,Wellness,444.15,204.03,S20251027-8903
+2025-10-27,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,922.96,418.96,S20251027-1181
+2025-10-27,Matriz,Instagram,Cliente E,Facial express,Wellness,455.58,210.7,S20251027-2801
+2025-10-27,Matriz,Instagram,Cliente G,Facial express,Wellness,478.05,208.83,S20251027-2976
+2025-10-27,Matriz,WhatsApp,Cliente A,Asesoría 1h,Consultoría,784.1,192.59,S20251027-1221
+2025-10-27,Sucursal 2,WhatsApp,Cliente G,Masaje 60 min,Wellness,871.49,395.45,S20251027-4751
+2025-10-27,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,758.44,180.25,S20251027-9583
+2025-10-27,Matriz,Instagram,Cliente I,Masaje 60 min,Wellness,962.11,428.31,S20251027-3360
+2025-10-27,Matriz,Instagram,Cliente J,Asesoría 1h,Consultoría,773.31,196.15,S20251027-6789
+2025-10-28,Matriz,Instagram,Cliente G,Manicure,Estética,214.86,86.4,S20251028-4399
+2025-10-28,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,270.29,108.67,S20251028-2582
+2025-10-28,Matriz,WhatsApp,Cliente G,Facial express,Wellness,423.19,197.37,S20251028-8955
+2025-10-28,Sucursal 2,Referido,Cliente A,Corte de cabello,Estética,268.66,108.9,S20251028-1678
+2025-10-28,Sucursal 2,WhatsApp,Cliente F,Asesoría 1h,Consultoría,699.03,171.92,S20251028-2675
+2025-10-28,Matriz,WhatsApp,Cliente C,Manicure,Estética,211.23,81.15,S20251028-1533
+2025-10-28,Matriz,Referido,Cliente B,Facial express,Wellness,453.53,202.33,S20251028-3401
+2025-10-28,Matriz,Walk-in,Cliente C,Clase privada,Educación,470.7,139.49,S20251028-6193
+2025-10-28,Matriz,Referido,Cliente H,Asesoría 1h,Consultoría,718.8,182.97,S20251028-4972
+2025-10-28,Sucursal 2,WhatsApp,Cliente B,Masaje 60 min,Wellness,882.18,390.11,S20251028-1032
+2025-10-28,Matriz,Web,Cliente C,Facial express,Wellness,410.04,184.25,S20251028-8462
+2025-10-28,Matriz,Instagram,Cliente D,Clase privada,Educación,474.21,139.48,S20251028-5975
+2025-10-28,Matriz,Walk-in,Cliente J,Manicure,Estética,219.91,85.47,S20251028-8426
+2025-10-28,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,689.83,177.69,S20251028-8835
+2025-10-28,Matriz,Web,Cliente B,Manicure,Estética,206.34,82.24,S20251028-6826
+2025-10-28,Matriz,Referido,Cliente A,Clase privada,Educación,460.27,133.25,S20251028-7989
+2025-10-28,Matriz,WhatsApp,Cliente J,Clase privada,Educación,462.37,131.95,S20251028-7179
+2025-10-28,Matriz,WhatsApp,Cliente H,Manicure,Estética,215.5,87.1,S20251028-9664
+2025-10-29,Matriz,WhatsApp,Cliente E,Clase privada,Educación,538.78,161.52,S20251029-2035
+2025-10-29,Matriz,Instagram,Cliente D,Asesoría 1h,Consultoría,735.59,189.71,S20251029-3286
+2025-10-29,Sucursal 2,Web,Cliente F,Manicure,Estética,215.95,89.09,S20251029-8264
+2025-10-29,Matriz,WhatsApp,Cliente H,Clase privada,Educación,491.36,139.73,S20251029-6748
+2025-10-29,Matriz,Walk-in,Cliente J,Asesoría 1h,Consultoría,741.48,183.96,S20251029-3014
+2025-10-29,Matriz,WhatsApp,Cliente B,Manicure,Estética,225.03,88.95,S20251029-5586
+2025-10-29,Matriz,Instagram,Cliente J,Facial express,Wellness,455.42,206.72,S20251029-7086
+2025-10-29,Matriz,WhatsApp,Cliente F,Facial express,Wellness,435.39,189.75,S20251029-1618
+2025-10-29,Matriz,WhatsApp,Cliente E,Manicure,Estética,213.94,81.56,S20251029-3243
+2025-10-29,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,753.68,192.21,S20251029-1205
+2025-10-29,Sucursal 2,Web,Cliente C,Corte de cabello,Estética,276.9,108.78,S20251029-5367
+2025-10-30,Matriz,WhatsApp,Cliente G,Facial express,Wellness,429.79,197.26,S20251030-8877
+2025-10-30,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,782.32,183.26,S20251030-9974
+2025-10-30,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,973.57,458.43,S20251030-7741
+2025-10-30,Matriz,Referido,Cliente C,Asesoría 1h,Consultoría,735.31,183.95,S20251030-9776
+2025-10-30,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,755.53,191.22,S20251030-9278
+2025-10-30,Matriz,Instagram,Cliente I,Manicure,Estética,217.11,87.97,S20251030-9634
+2025-10-30,Matriz,Web,Cliente I,Manicure,Estética,225.8,96.91,S20251030-7093
+2025-10-30,Matriz,Web,Cliente J,Masaje 60 min,Wellness,898.66,397.09,S20251030-2544
+2025-10-30,Sucursal 2,WhatsApp,Cliente D,Facial express,Wellness,468.27,210.75,S20251030-4622
+2025-10-30,Matriz,Walk-in,Cliente J,Facial express,Wellness,453.25,204.7,S20251030-3195
+2025-10-30,Sucursal 2,Web,Cliente I,Facial express,Wellness,444.22,197.47,S20251030-6859
+2025-10-30,Matriz,Walk-in,Cliente A,Facial express,Wellness,442.18,194.73,S20251030-9327
+2025-10-30,Sucursal 2,Web,Cliente J,Clase privada,Educación,492.03,155.67,S20251030-1191
+2025-10-30,Sucursal 2,WhatsApp,Cliente J,Corte de cabello,Estética,279.62,109.38,S20251030-3502
+2025-10-30,Matriz,Referido,Cliente I,Manicure,Estética,211.7,87.71,S20251030-1258
+2025-10-31,Matriz,Referido,Cliente I,Corte de cabello,Estética,287.4,115.6,S20251031-8895
+2025-10-31,Sucursal 2,Web,Cliente B,Clase privada,Educación,490.22,138.25,S20251031-4401
+2025-10-31,Sucursal 2,Web,Cliente E,Facial express,Wellness,477.58,204.56,S20251031-6921
+2025-10-31,Matriz,Web,Cliente E,Asesoría 1h,Consultoría,794.91,203.86,S20251031-7342
+2025-10-31,Sucursal 2,WhatsApp,Cliente B,Clase privada,Educación,508.34,150.32,S20251031-7430
+2025-10-31,Matriz,Instagram,Cliente H,Facial express,Wellness,464.61,204.84,S20251031-6050
+2025-10-31,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,775.64,191.51,S20251031-6248
+2025-10-31,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,937.08,422.42,S20251031-7325
+2025-10-31,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,299.91,121.6,S20251031-3383
+2025-10-31,Matriz,Walk-in,Cliente C,Manicure,Estética,231.56,90.55,S20251031-7057
+2025-10-31,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,802.83,205.39,S20251031-3571
+2025-10-31,Sucursal 2,Walk-in,Cliente B,Asesoría 1h,Consultoría,792.12,195.95,S20251031-1116
+2025-10-31,Sucursal 2,Referido,Cliente I,Asesoría 1h,Consultoría,852.94,199.51,S20251031-9490
+2025-10-31,Matriz,Web,Cliente D,Facial express,Wellness,484.03,219.31,S20251031-4194
+2025-10-31,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,311.16,131.15,S20251031-1200
+2025-11-01,Matriz,Web,Cliente B,Manicure,Estética,236.87,93.56,S20251101-6146
+2025-11-01,Matriz,WhatsApp,Cliente G,Facial express,Wellness,483.22,210.34,S20251101-8418
+2025-11-01,Matriz,Referido,Cliente H,Asesoría 1h,Consultoría,790.78,193.47,S20251101-2544
+2025-11-01,Matriz,Referido,Cliente B,Corte de cabello,Estética,299.83,113.95,S20251101-4388
+2025-11-01,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,933.58,422.8,S20251101-1080
+2025-11-01,Matriz,Instagram,Cliente C,Manicure,Estética,229.21,90.85,S20251101-1539
+2025-11-01,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,765.54,190.17,S20251101-6345
+2025-11-01,Matriz,WhatsApp,Cliente J,Clase privada,Educación,554.96,163.8,S20251101-7687
+2025-11-01,Matriz,WhatsApp,Cliente J,Facial express,Wellness,449.58,196.46,S20251101-8488
+2025-11-01,Matriz,Referido,Cliente B,Clase privada,Educación,516.72,158.22,S20251101-1908
+2025-11-01,Sucursal 2,WhatsApp,Cliente F,Facial express,Wellness,468.07,215.48,S20251101-6430
+2025-11-01,Matriz,Referido,Cliente J,Clase privada,Educación,553.31,161.91,S20251101-9270
+2025-11-01,Matriz,Web,Cliente D,Clase privada,Educación,530.02,157.76,S20251101-1393
+2025-11-02,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,290.19,118.88,S20251102-9358
+2025-11-02,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,761.64,184.41,S20251102-5176
+2025-11-02,Sucursal 2,Web,Cliente E,Asesoría 1h,Consultoría,740.6,184.77,S20251102-9164
+2025-11-02,Matriz,Web,Cliente H,Masaje 60 min,Wellness,897.78,396.97,S20251102-3520
+2025-11-02,Matriz,Walk-in,Cliente E,Corte de cabello,Estética,282.85,114.61,S20251102-2811
+2025-11-02,Matriz,Referido,Cliente G,Facial express,Wellness,455.73,200.57,S20251102-1052
+2025-11-02,Matriz,Walk-in,Cliente F,Manicure,Estética,216.81,83.86,S20251102-8925
+2025-11-02,Matriz,Walk-in,Cliente G,Masaje 60 min,Wellness,875.2,400.88,S20251102-4648
+2025-11-02,Matriz,WhatsApp,Cliente C,Manicure,Estética,218.3,86.91,S20251102-7155
+2025-11-02,Matriz,Web,Cliente F,Masaje 60 min,Wellness,937.14,414.9,S20251102-1858
+2025-11-02,Matriz,Referido,Cliente F,Facial express,Wellness,450.33,194.16,S20251102-5674
+2025-11-02,Matriz,Instagram,Cliente J,Asesoría 1h,Consultoría,776.42,193.15,S20251102-3392
+2025-11-02,Matriz,Walk-in,Cliente J,Facial express,Wellness,463.79,213.36,S20251102-9628
+2025-11-02,Matriz,Instagram,Cliente I,Facial express,Wellness,449.41,205.49,S20251102-5862
+2025-11-02,Sucursal 2,WhatsApp,Cliente D,Corte de cabello,Estética,264.6,104.24,S20251102-1216
+2025-11-02,Matriz,Referido,Cliente C,Manicure,Estética,204.03,83.92,S20251102-9336
+2025-11-02,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,286.57,119.34,S20251102-5151
+2025-11-03,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,789.01,206.19,S20251103-8099
+2025-11-03,Matriz,Walk-in,Cliente A,Facial express,Wellness,447.0,192.66,S20251103-8651
+2025-11-03,Sucursal 2,WhatsApp,Cliente G,Masaje 60 min,Wellness,886.78,423.21,S20251103-1901
+2025-11-03,Matriz,Instagram,Cliente B,Corte de cabello,Estética,286.16,118.4,S20251103-5053
+2025-11-03,Matriz,WhatsApp,Cliente D,Clase privada,Educación,515.22,157.28,S20251103-5595
+2025-11-03,Matriz,WhatsApp,Cliente H,Clase privada,Educación,494.24,143.57,S20251103-5753
+2025-11-03,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,776.23,189.09,S20251103-1755
+2025-11-03,Matriz,Walk-in,Cliente I,Clase privada,Educación,532.21,162.34,S20251103-4951
+2025-11-03,Sucursal 2,Walk-in,Cliente H,Asesoría 1h,Consultoría,770.1,192.79,S20251103-4015
+2025-11-03,Matriz,Referido,Cliente B,Facial express,Wellness,420.92,184.73,S20251103-6475
+2025-11-03,Matriz,Instagram,Cliente F,Manicure,Estética,228.27,88.06,S20251103-6819
+2025-11-03,Sucursal 2,Web,Cliente F,Manicure,Estética,209.98,87.67,S20251103-9293
+2025-11-03,Matriz,Instagram,Cliente J,Facial express,Wellness,414.09,186.01,S20251103-9611
+2025-11-03,Matriz,WhatsApp,Cliente B,Clase privada,Educación,507.43,161.0,S20251103-2500
+2025-11-04,Matriz,Instagram,Cliente E,Manicure,Estética,217.79,88.3,S20251104-9345
+2025-11-04,Matriz,Walk-in,Cliente E,Facial express,Wellness,398.96,178.26,S20251104-7178
+2025-11-04,Matriz,WhatsApp,Cliente A,Asesoría 1h,Consultoría,666.0,167.92,S20251104-9729
+2025-11-04,Sucursal 2,Web,Cliente J,Asesoría 1h,Consultoría,674.92,173.73,S20251104-7444
+2025-11-04,Sucursal 2,Walk-in,Cliente G,Asesoría 1h,Consultoría,730.72,179.93,S20251104-5356
+2025-11-04,Matriz,WhatsApp,Cliente C,Manicure,Estética,212.59,85.63,S20251104-6758
+2025-11-04,Matriz,WhatsApp,Cliente G,Clase privada,Educación,477.49,143.4,S20251104-5461
+2025-11-04,Matriz,Instagram,Cliente B,Manicure,Estética,215.16,86.31,S20251104-4380
+2025-11-04,Matriz,Instagram,Cliente I,Manicure,Estética,206.2,83.44,S20251104-7285
+2025-11-04,Matriz,Web,Cliente I,Masaje 60 min,Wellness,832.8,388.38,S20251104-4509
+2025-11-04,Sucursal 2,WhatsApp,Cliente D,Facial express,Wellness,441.57,187.03,S20251104-2956
+2025-11-04,Matriz,Referido,Cliente I,Masaje 60 min,Wellness,846.33,379.75,S20251104-2390
+2025-11-04,Matriz,Referido,Cliente I,Corte de cabello,Estética,265.56,107.82,S20251104-2580
+2025-11-04,Sucursal 2,WhatsApp,Cliente J,Masaje 60 min,Wellness,899.77,422.61,S20251104-6687
+2025-11-04,Matriz,Instagram,Cliente G,Clase privada,Educación,439.78,135.41,S20251104-2103
+2025-11-04,Sucursal 2,Walk-in,Cliente H,Masaje 60 min,Wellness,793.57,368.22,S20251104-2304
+2025-11-04,Matriz,Instagram,Cliente C,Manicure,Estética,212.8,83.2,S20251104-7866
+2025-11-05,Matriz,Instagram,Cliente C,Facial express,Wellness,441.96,196.22,S20251105-3443
+2025-11-05,Matriz,Walk-in,Cliente D,Manicure,Estética,230.6,90.78,S20251105-6373
+2025-11-05,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,275.75,111.68,S20251105-2392
+2025-11-05,Matriz,Web,Cliente D,Asesoría 1h,Consultoría,798.54,196.38,S20251105-5387
+2025-11-05,Sucursal 2,Instagram,Cliente J,Clase privada,Educación,505.76,148.61,S20251105-7748
+2025-11-05,Sucursal 2,Instagram,Cliente J,Asesoría 1h,Consultoría,780.3,188.61,S20251105-5012
+2025-11-05,Matriz,Walk-in,Cliente D,Masaje 60 min,Wellness,914.18,416.47,S20251105-1537
+2025-11-05,Matriz,Web,Cliente H,Clase privada,Educación,492.96,152.92,S20251105-9423
+2025-11-05,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,805.11,201.46,S20251105-8717
+2025-11-06,Matriz,WhatsApp,Cliente A,Manicure,Estética,223.03,89.77,S20251106-5805
+2025-11-06,Sucursal 2,Instagram,Cliente G,Asesoría 1h,Consultoría,784.97,201.01,S20251106-5377
+2025-11-06,Sucursal 2,Web,Cliente G,Corte de cabello,Estética,281.14,112.31,S20251106-7607
+2025-11-06,Sucursal 2,WhatsApp,Cliente C,Asesoría 1h,Consultoría,728.69,180.87,S20251106-6137
+2025-11-06,Matriz,Instagram,Cliente C,Asesoría 1h,Consultoría,751.08,197.06,S20251106-4068
+2025-11-06,Matriz,WhatsApp,Cliente A,Manicure,Estética,227.6,85.43,S20251106-1385
+2025-11-06,Sucursal 2,WhatsApp,Cliente D,Asesoría 1h,Consultoría,735.43,190.52,S20251106-6387
+2025-11-06,Matriz,Web,Cliente D,Facial express,Wellness,470.15,200.78,S20251106-6376
+2025-11-06,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,279.01,116.79,S20251106-5518
+2025-11-06,Sucursal 2,Instagram,Cliente A,Clase privada,Educación,486.53,144.29,S20251106-4332
+2025-11-06,Sucursal 2,Referido,Cliente C,Facial express,Wellness,451.92,197.37,S20251106-4697
+2025-11-06,Matriz,Referido,Cliente D,Corte de cabello,Estética,291.74,117.38,S20251106-8310
+2025-11-06,Sucursal 2,WhatsApp,Cliente D,Corte de cabello,Estética,282.31,110.76,S20251106-4331
+2025-11-06,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,781.03,193.37,S20251106-9572
+2025-11-06,Matriz,Web,Cliente C,Asesoría 1h,Consultoría,727.11,180.94,S20251106-2237
+2025-11-06,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,711.72,175.0,S20251106-4075
+2025-11-06,Matriz,WhatsApp,Cliente F,Facial express,Wellness,490.47,215.67,S20251106-8655
+2025-11-06,Matriz,Instagram,Cliente A,Asesoría 1h,Consultoría,724.0,181.1,S20251106-4814
+2025-11-07,Matriz,WhatsApp,Cliente J,Manicure,Estética,233.95,94.74,S20251107-4996
+2025-11-07,Sucursal 2,Walk-in,Cliente G,Facial express,Wellness,477.13,204.29,S20251107-5427
+2025-11-07,Matriz,WhatsApp,Cliente C,Masaje 60 min,Wellness,927.96,390.65,S20251107-9040
+2025-11-07,Sucursal 2,WhatsApp,Cliente H,Corte de cabello,Estética,302.12,122.32,S20251107-1456
+2025-11-07,Matriz,WhatsApp,Cliente D,Clase privada,Educación,542.02,155.29,S20251107-6331
+2025-11-07,Matriz,Web,Cliente B,Masaje 60 min,Wellness,870.3,392.46,S20251107-9328
+2025-11-07,Matriz,Web,Cliente I,Corte de cabello,Estética,282.56,109.1,S20251107-8105
+2025-11-07,Matriz,Instagram,Cliente F,Corte de cabello,Estética,284.44,108.63,S20251107-1773
+2025-11-07,Sucursal 2,Web,Cliente A,Manicure,Estética,214.35,86.61,S20251107-2679
+2025-11-07,Matriz,Referido,Cliente I,Facial express,Wellness,477.89,219.78,S20251107-2063
+2025-11-07,Sucursal 2,Walk-in,Cliente H,Asesoría 1h,Consultoría,796.65,199.62,S20251107-3353
+2025-11-07,Matriz,WhatsApp,Cliente C,Facial express,Wellness,480.39,214.15,S20251107-5086
+2025-11-08,Matriz,Referido,Cliente A,Facial express,Wellness,474.34,212.28,S20251108-6752
+2025-11-08,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,267.74,108.22,S20251108-7989
+2025-11-08,Matriz,Instagram,Cliente A,Clase privada,Educación,559.92,175.43,S20251108-3847
+2025-11-08,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,936.16,425.44,S20251108-9194
+2025-11-08,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,296.3,124.51,S20251108-1936
+2025-11-08,Matriz,Referido,Cliente J,Facial express,Wellness,503.11,221.27,S20251108-7248
+2025-11-08,Matriz,Instagram,Cliente F,Corte de cabello,Estética,284.99,112.42,S20251108-8252
+2025-11-08,Matriz,Referido,Cliente I,Manicure,Estética,225.55,94.28,S20251108-7966
+2025-11-08,Matriz,Referido,Cliente B,Corte de cabello,Estética,271.87,105.16,S20251108-9080
+2025-11-08,Matriz,Walk-in,Cliente H,Manicure,Estética,218.14,85.51,S20251108-7630
+2025-11-08,Matriz,Web,Cliente C,Asesoría 1h,Consultoría,806.44,195.16,S20251108-9905
+2025-11-08,Matriz,WhatsApp,Cliente H,Facial express,Wellness,487.15,229.82,S20251108-8836
+2025-11-08,Matriz,Web,Cliente B,Asesoría 1h,Consultoría,792.54,205.13,S20251108-7720
+2025-11-08,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,291.34,117.74,S20251108-5763
+2025-11-08,Sucursal 2,Web,Cliente D,Masaje 60 min,Wellness,934.7,434.32,S20251108-3903
+2025-11-08,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,957.32,439.15,S20251108-1547
+2025-11-08,Matriz,WhatsApp,Cliente E,Manicure,Estética,239.1,98.55,S20251108-4292
+2025-11-08,Matriz,WhatsApp,Cliente H,Manicure,Estética,222.35,89.65,S20251108-1393
+2025-11-09,Sucursal 2,WhatsApp,Cliente A,Facial express,Wellness,437.34,194.54,S20251109-8354
+2025-11-09,Matriz,Referido,Cliente C,Masaje 60 min,Wellness,899.84,412.04,S20251109-7936
+2025-11-09,Sucursal 2,Instagram,Cliente C,Masaje 60 min,Wellness,899.29,401.98,S20251109-3444
+2025-11-09,Matriz,Referido,Cliente J,Corte de cabello,Estética,294.34,119.34,S20251109-5192
+2025-11-09,Matriz,Walk-in,Cliente B,Asesoría 1h,Consultoría,687.88,173.99,S20251109-8263
+2025-11-09,Matriz,Instagram,Cliente C,Manicure,Estética,216.14,88.14,S20251109-5765
+2025-11-09,Sucursal 2,Web,Cliente E,Facial express,Wellness,463.61,218.93,S20251109-2955
+2025-11-09,Matriz,WhatsApp,Cliente H,Clase privada,Educación,493.23,151.78,S20251109-2256
+2025-11-09,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,745.24,182.66,S20251109-4059
+2025-11-09,Sucursal 2,Web,Cliente A,Asesoría 1h,Consultoría,704.59,177.62,S20251109-1276
+2025-11-09,Matriz,Instagram,Cliente B,Asesoría 1h,Consultoría,792.86,197.03,S20251109-5244
+2025-11-10,Sucursal 2,Walk-in,Cliente I,Facial express,Wellness,468.89,211.58,S20251110-3892
+2025-11-10,Sucursal 2,Instagram,Cliente B,Corte de cabello,Estética,289.09,115.13,S20251110-4102
+2025-11-10,Matriz,Instagram,Cliente A,Facial express,Wellness,459.88,200.92,S20251110-4835
+2025-11-10,Sucursal 2,WhatsApp,Cliente B,Clase privada,Educación,514.58,162.93,S20251110-8580
+2025-11-10,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,938.7,415.95,S20251110-9625
+2025-11-10,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,834.55,377.89,S20251110-7549
+2025-11-10,Matriz,WhatsApp,Cliente E,Manicure,Estética,210.39,83.89,S20251110-2203
+2025-11-10,Matriz,Web,Cliente D,Corte de cabello,Estética,291.09,108.77,S20251110-5352
+2025-11-10,Matriz,Instagram,Cliente I,Clase privada,Educación,495.15,147.9,S20251110-4865
+2025-11-10,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,288.22,116.73,S20251110-9061
+2025-11-10,Sucursal 2,WhatsApp,Cliente G,Facial express,Wellness,480.17,218.98,S20251110-3853
+2025-11-10,Matriz,WhatsApp,Cliente D,Manicure,Estética,226.21,85.19,S20251110-8323
+2025-11-10,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,750.42,185.95,S20251110-4096
+2025-11-10,Matriz,Web,Cliente E,Corte de cabello,Estética,279.67,115.35,S20251110-7811
+2025-11-11,Matriz,Instagram,Cliente I,Manicure,Estética,199.14,73.68,S20251111-4468
+2025-11-11,Matriz,WhatsApp,Cliente C,Manicure,Estética,224.15,89.27,S20251111-3811
+2025-11-11,Matriz,WhatsApp,Cliente B,Manicure,Estética,205.98,85.9,S20251111-8315
+2025-11-11,Sucursal 2,WhatsApp,Cliente C,Corte de cabello,Estética,274.68,110.59,S20251111-5787
+2025-11-11,Matriz,Referido,Cliente I,Asesoría 1h,Consultoría,722.0,184.57,S20251111-5879
+2025-11-11,Matriz,WhatsApp,Cliente I,Manicure,Estética,201.77,81.07,S20251111-3116
+2025-11-11,Matriz,Referido,Cliente G,Facial express,Wellness,462.79,212.01,S20251111-4667
+2025-11-11,Matriz,WhatsApp,Cliente B,Clase privada,Educación,481.63,153.23,S20251111-2521
+2025-11-11,Matriz,WhatsApp,Cliente I,Masaje 60 min,Wellness,864.95,408.7,S20251111-9883
+2025-11-11,Matriz,Web,Cliente C,Masaje 60 min,Wellness,868.22,389.02,S20251111-8762
+2025-11-11,Sucursal 2,WhatsApp,Cliente I,Manicure,Estética,212.83,86.05,S20251111-9404
+2025-11-11,Matriz,Walk-in,Cliente D,Asesoría 1h,Consultoría,675.71,179.54,S20251111-3323
+2025-11-11,Matriz,Referido,Cliente D,Facial express,Wellness,437.45,209.97,S20251111-1617
+2025-11-12,Matriz,Web,Cliente A,Manicure,Estética,214.24,84.93,S20251112-7356
+2025-11-12,Matriz,Walk-in,Cliente H,Clase privada,Educación,476.77,142.61,S20251112-1635
+2025-11-12,Sucursal 2,WhatsApp,Cliente H,Facial express,Wellness,462.57,221.4,S20251112-1183
+2025-11-12,Sucursal 2,WhatsApp,Cliente J,Corte de cabello,Estética,275.8,109.49,S20251112-2025
+2025-11-12,Sucursal 2,Instagram,Cliente J,Manicure,Estética,229.12,93.23,S20251112-5276
+2025-11-12,Matriz,WhatsApp,Cliente I,Masaje 60 min,Wellness,879.15,391.06,S20251112-7567
+2025-11-12,Sucursal 2,WhatsApp,Cliente G,Asesoría 1h,Consultoría,732.34,189.99,S20251112-5157
+2025-11-12,Matriz,WhatsApp,Cliente H,Facial express,Wellness,441.01,196.87,S20251112-3833
+2025-11-13,Matriz,Instagram,Cliente H,Facial express,Wellness,471.91,209.11,S20251113-9523
+2025-11-13,Matriz,Web,Cliente J,Corte de cabello,Estética,292.18,112.17,S20251113-5368
+2025-11-13,Matriz,WhatsApp,Cliente D,Facial express,Wellness,439.67,206.28,S20251113-2699
+2025-11-13,Matriz,Referido,Cliente I,Corte de cabello,Estética,287.32,112.02,S20251113-8900
+2025-11-13,Matriz,WhatsApp,Cliente C,Manicure,Estética,210.32,80.18,S20251113-4424
+2025-11-13,Sucursal 2,Instagram,Cliente A,Masaje 60 min,Wellness,913.9,408.78,S20251113-2539
+2025-11-13,Matriz,Instagram,Cliente H,Clase privada,Educación,506.93,151.93,S20251113-7848
+2025-11-13,Matriz,Web,Cliente D,Manicure,Estética,244.58,101.59,S20251113-7884
+2025-11-13,Sucursal 2,Walk-in,Cliente D,Corte de cabello,Estética,263.6,106.39,S20251113-5468
+2025-11-13,Matriz,WhatsApp,Cliente G,Asesoría 1h,Consultoría,714.79,180.11,S20251113-2543
+2025-11-13,Sucursal 2,Instagram,Cliente G,Asesoría 1h,Consultoría,742.75,187.23,S20251113-7498
+2025-11-13,Matriz,WhatsApp,Cliente G,Masaje 60 min,Wellness,889.35,375.85,S20251113-9452
+2025-11-13,Matriz,WhatsApp,Cliente C,Masaje 60 min,Wellness,922.98,393.17,S20251113-5787
+2025-11-13,Matriz,WhatsApp,Cliente A,Manicure,Estética,212.26,83.12,S20251113-2704
+2025-11-13,Matriz,Referido,Cliente F,Asesoría 1h,Consultoría,756.02,182.35,S20251113-6178
+2025-11-13,Matriz,Referido,Cliente I,Manicure,Estética,218.87,87.83,S20251113-4197
+2025-11-14,Matriz,Referido,Cliente B,Clase privada,Educación,565.85,166.59,S20251114-9492
+2025-11-14,Matriz,Referido,Cliente E,Masaje 60 min,Wellness,956.05,439.13,S20251114-7699
+2025-11-14,Sucursal 2,WhatsApp,Cliente B,Clase privada,Educación,522.11,157.72,S20251114-9924
+2025-11-14,Matriz,Instagram,Cliente B,Clase privada,Educación,546.08,160.82,S20251114-5003
+2025-11-14,Matriz,Instagram,Cliente E,Masaje 60 min,Wellness,838.6,374.61,S20251114-3302
+2025-11-14,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,297.97,121.15,S20251114-9352
+2025-11-14,Matriz,Referido,Cliente D,Facial express,Wellness,482.63,225.06,S20251114-6099
+2025-11-14,Matriz,Walk-in,Cliente F,Manicure,Estética,232.06,91.31,S20251114-7420
+2025-11-14,Matriz,Walk-in,Cliente F,Masaje 60 min,Wellness,904.35,391.61,S20251114-3966
+2025-11-15,Sucursal 2,WhatsApp,Cliente E,Clase privada,Educación,545.78,160.96,S20251115-2117
+2025-11-15,Matriz,Web,Cliente F,Masaje 60 min,Wellness,915.86,430.9,S20251115-9291
+2025-11-15,Sucursal 2,Web,Cliente E,Masaje 60 min,Wellness,896.75,414.25,S20251115-4945
+2025-11-15,Matriz,Instagram,Cliente I,Clase privada,Educación,504.56,149.11,S20251115-4757
+2025-11-15,Matriz,WhatsApp,Cliente D,Manicure,Estética,226.43,91.66,S20251115-7953
+2025-11-15,Matriz,WhatsApp,Cliente C,Clase privada,Educación,517.88,159.76,S20251115-5107
+2025-11-15,Matriz,Referido,Cliente E,Facial express,Wellness,461.21,219.24,S20251115-7503
+2025-11-15,Sucursal 2,Referido,Cliente A,Masaje 60 min,Wellness,931.03,396.35,S20251115-2998
+2025-11-15,Matriz,Walk-in,Cliente D,Facial express,Wellness,454.43,198.72,S20251115-6134
+2025-11-15,Sucursal 2,WhatsApp,Cliente J,Corte de cabello,Estética,297.45,114.1,S20251115-2572
+2025-11-15,Sucursal 2,Instagram,Cliente D,Manicure,Estética,241.8,94.09,S20251115-8527
+2025-11-15,Matriz,Walk-in,Cliente J,Asesoría 1h,Consultoría,771.63,199.14,S20251115-5672
+2025-11-15,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,720.5,191.6,S20251115-2835
+2025-11-15,Sucursal 2,Referido,Cliente E,Facial express,Wellness,455.96,193.29,S20251115-2317
+2025-11-15,Matriz,Instagram,Cliente D,Manicure,Estética,245.02,97.38,S20251115-2237
+2025-11-15,Matriz,Instagram,Cliente I,Masaje 60 min,Wellness,877.19,402.22,S20251115-3144
+2025-11-16,Sucursal 2,Referido,Cliente D,Masaje 60 min,Wellness,958.79,452.64,S20251116-6494
+2025-11-16,Matriz,Web,Cliente H,Corte de cabello,Estética,286.84,111.31,S20251116-4934
+2025-11-16,Sucursal 2,WhatsApp,Cliente G,Corte de cabello,Estética,274.0,112.37,S20251116-8389
+2025-11-16,Sucursal 2,Web,Cliente A,Masaje 60 min,Wellness,916.47,408.85,S20251116-9665
+2025-11-16,Matriz,WhatsApp,Cliente A,Clase privada,Educación,529.66,152.77,S20251116-1836
+2025-11-16,Matriz,Web,Cliente E,Asesoría 1h,Consultoría,799.92,193.35,S20251116-1490
+2025-11-16,Sucursal 2,Walk-in,Cliente I,Asesoría 1h,Consultoría,734.93,183.27,S20251116-2305
+2025-11-16,Sucursal 2,WhatsApp,Cliente I,Corte de cabello,Estética,289.16,119.96,S20251116-1034
+2025-11-16,Sucursal 2,WhatsApp,Cliente C,Manicure,Estética,206.11,80.13,S20251116-1923
+2025-11-16,Matriz,Referido,Cliente E,Clase privada,Educación,485.88,145.18,S20251116-9782
+2025-11-16,Matriz,Web,Cliente I,Masaje 60 min,Wellness,870.71,378.75,S20251116-7098
+2025-11-17,Sucursal 2,Walk-in,Cliente B,Manicure,Estética,233.65,95.54,S20251117-3387
+2025-11-17,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,751.23,193.2,S20251117-7932
+2025-11-17,Matriz,Instagram,Cliente E,Manicure,Estética,218.08,83.14,S20251117-9958
+2025-11-17,Matriz,WhatsApp,Cliente F,Facial express,Wellness,415.87,190.74,S20251117-9648
+2025-11-17,Sucursal 2,Web,Cliente B,Manicure,Estética,219.51,87.6,S20251117-8185
+2025-11-17,Sucursal 2,Walk-in,Cliente J,Clase privada,Educación,479.7,144.61,S20251117-3113
+2025-11-17,Matriz,WhatsApp,Cliente G,Asesoría 1h,Consultoría,757.81,197.58,S20251117-4772
+2025-11-17,Matriz,WhatsApp,Cliente D,Clase privada,Educación,526.68,155.06,S20251117-7643
+2025-11-17,Matriz,Web,Cliente B,Corte de cabello,Estética,301.35,124.07,S20251117-4096
+2025-11-18,Matriz,Web,Cliente J,Corte de cabello,Estética,282.99,112.73,S20251118-1621
+2025-11-18,Matriz,Walk-in,Cliente I,Corte de cabello,Estética,277.53,105.73,S20251118-7425
+2025-11-18,Matriz,Referido,Cliente E,Facial express,Wellness,449.03,197.7,S20251118-4446
+2025-11-18,Matriz,Instagram,Cliente I,Facial express,Wellness,435.54,192.17,S20251118-2850
+2025-11-18,Matriz,Referido,Cliente H,Asesoría 1h,Consultoría,713.85,179.07,S20251118-5228
+2025-11-18,Matriz,WhatsApp,Cliente F,Manicure,Estética,198.17,79.71,S20251118-9598
+2025-11-18,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,277.06,111.3,S20251118-6013
+2025-11-18,Matriz,Walk-in,Cliente H,Manicure,Estética,219.23,94.04,S20251118-9159
+2025-11-18,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,717.61,187.29,S20251118-2142
+2025-11-18,Matriz,WhatsApp,Cliente G,Manicure,Estética,211.03,81.58,S20251118-7139
+2025-11-18,Sucursal 2,WhatsApp,Cliente H,Manicure,Estética,216.26,83.41,S20251118-1450
+2025-11-18,Sucursal 2,Instagram,Cliente G,Manicure,Estética,209.81,89.96,S20251118-9786
+2025-11-18,Matriz,Referido,Cliente B,Clase privada,Educación,462.29,134.08,S20251118-8419
+2025-11-18,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,262.46,106.56,S20251118-1866
+2025-11-19,Sucursal 2,Web,Cliente C,Clase privada,Educación,518.5,152.97,S20251119-8849
+2025-11-19,Matriz,Instagram,Cliente J,Corte de cabello,Estética,273.27,111.5,S20251119-1273
+2025-11-19,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,279.66,115.56,S20251119-1395
+2025-11-19,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,271.12,113.32,S20251119-8330
+2025-11-19,Matriz,WhatsApp,Cliente H,Facial express,Wellness,455.94,205.13,S20251119-2980
+2025-11-19,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,261.93,103.87,S20251119-9325
+2025-11-19,Matriz,WhatsApp,Cliente C,Clase privada,Educación,498.73,155.07,S20251119-2381
+2025-11-19,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,282.47,109.62,S20251119-5132
+2025-11-19,Matriz,Web,Cliente B,Asesoría 1h,Consultoría,708.57,182.23,S20251119-9601
+2025-11-19,Sucursal 2,Instagram,Cliente F,Asesoría 1h,Consultoría,715.26,188.66,S20251119-9937
+2025-11-20,Sucursal 2,WhatsApp,Cliente E,Clase privada,Educación,506.14,149.61,S20251120-1307
+2025-11-20,Matriz,WhatsApp,Cliente A,Corte de cabello,Estética,270.91,113.15,S20251120-8652
+2025-11-20,Matriz,Referido,Cliente I,Asesoría 1h,Consultoría,746.56,187.84,S20251120-3570
+2025-11-20,Matriz,Instagram,Cliente D,Manicure,Estética,202.09,81.29,S20251120-2200
+2025-11-20,Matriz,Referido,Cliente E,Facial express,Wellness,431.7,180.79,S20251120-1066
+2025-11-20,Sucursal 2,Web,Cliente E,Asesoría 1h,Consultoría,743.61,185.32,S20251120-3649
+2025-11-20,Matriz,Instagram,Cliente G,Manicure,Estética,209.0,90.96,S20251120-1959
+2025-11-20,Matriz,Web,Cliente F,Facial express,Wellness,428.81,187.77,S20251120-8031
+2025-11-20,Matriz,Web,Cliente I,Manicure,Estética,222.71,90.02,S20251120-9536
+2025-11-21,Matriz,WhatsApp,Cliente J,Manicure,Estética,233.85,92.83,S20251121-7129
+2025-11-21,Matriz,Web,Cliente C,Asesoría 1h,Consultoría,838.11,204.39,S20251121-5394
+2025-11-21,Sucursal 2,WhatsApp,Cliente D,Corte de cabello,Estética,271.76,105.24,S20251121-9336
+2025-11-21,Sucursal 2,WhatsApp,Cliente B,Manicure,Estética,229.72,92.16,S20251121-1863
+2025-11-21,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,853.01,212.79,S20251121-5043
+2025-11-21,Sucursal 2,WhatsApp,Cliente D,Corte de cabello,Estética,288.62,113.56,S20251121-5815
+2025-11-21,Sucursal 2,Walk-in,Cliente H,Masaje 60 min,Wellness,913.42,420.46,S20251121-8941
+2025-11-21,Matriz,Instagram,Cliente C,Corte de cabello,Estética,279.66,116.7,S20251121-1233
+2025-11-21,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,757.2,185.48,S20251121-3905
+2025-11-21,Matriz,Instagram,Cliente A,Manicure,Estética,231.61,87.97,S20251121-2305
+2025-11-21,Sucursal 2,WhatsApp,Cliente B,Facial express,Wellness,475.35,213.88,S20251121-1333
+2025-11-21,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,310.52,127.07,S20251121-5918
+2025-11-21,Sucursal 2,Web,Cliente H,Corte de cabello,Estética,264.67,107.12,S20251121-2710
+2025-11-21,Matriz,WhatsApp,Cliente F,Masaje 60 min,Wellness,906.28,395.63,S20251121-5250
+2025-11-21,Matriz,WhatsApp,Cliente G,Manicure,Estética,223.06,94.82,S20251121-5069
+2025-11-22,Matriz,Instagram,Cliente I,Clase privada,Educación,515.85,154.85,S20251122-5301
+2025-11-22,Sucursal 2,Walk-in,Cliente A,Manicure,Estética,239.74,101.37,S20251122-7709
+2025-11-22,Matriz,Referido,Cliente B,Asesoría 1h,Consultoría,775.27,194.75,S20251122-1075
+2025-11-22,Sucursal 2,WhatsApp,Cliente G,Clase privada,Educación,530.9,159.74,S20251122-5676
+2025-11-22,Sucursal 2,Walk-in,Cliente G,Asesoría 1h,Consultoría,780.95,188.42,S20251122-3858
+2025-11-22,Sucursal 2,Instagram,Cliente J,Manicure,Estética,226.14,88.23,S20251122-2161
+2025-11-22,Matriz,Walk-in,Cliente I,Masaje 60 min,Wellness,906.28,401.02,S20251122-1418
+2025-11-22,Matriz,WhatsApp,Cliente C,Clase privada,Educación,523.66,153.83,S20251122-1126
+2025-11-22,Matriz,Walk-in,Cliente E,Corte de cabello,Estética,289.19,118.91,S20251122-1881
+2025-11-22,Matriz,Walk-in,Cliente G,Asesoría 1h,Consultoría,811.59,196.8,S20251122-9825
+2025-11-22,Sucursal 2,WhatsApp,Cliente A,Asesoría 1h,Consultoría,728.68,196.47,S20251122-7605
+2025-11-22,Matriz,Walk-in,Cliente A,Masaje 60 min,Wellness,937.41,444.87,S20251122-3728
+2025-11-22,Sucursal 2,Instagram,Cliente B,Manicure,Estética,230.52,97.27,S20251122-4235
+2025-11-22,Matriz,Instagram,Cliente C,Corte de cabello,Estética,299.32,119.47,S20251122-1621
+2025-11-23,Sucursal 2,Instagram,Cliente C,Facial express,Wellness,439.63,196.84,S20251123-4376
+2025-11-23,Sucursal 2,Instagram,Cliente E,Corte de cabello,Estética,269.53,108.81,S20251123-3677
+2025-11-23,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,748.71,190.27,S20251123-4060
+2025-11-23,Sucursal 2,Walk-in,Cliente G,Asesoría 1h,Consultoría,766.98,185.31,S20251123-4364
+2025-11-23,Matriz,Walk-in,Cliente E,Facial express,Wellness,455.79,205.37,S20251123-5034
+2025-11-23,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,783.12,205.74,S20251123-6562
+2025-11-23,Sucursal 2,Instagram,Cliente D,Facial express,Wellness,442.66,186.22,S20251123-1654
+2025-11-23,Matriz,Walk-in,Cliente C,Manicure,Estética,219.6,87.69,S20251123-9343
+2025-11-24,Sucursal 2,Instagram,Cliente G,Manicure,Estética,210.98,85.45,S20251124-7626
+2025-11-24,Sucursal 2,WhatsApp,Cliente I,Corte de cabello,Estética,277.24,113.13,S20251124-3974
+2025-11-24,Sucursal 2,Referido,Cliente B,Corte de cabello,Estética,265.46,107.05,S20251124-6848
+2025-11-24,Matriz,WhatsApp,Cliente E,Clase privada,Educación,495.68,147.67,S20251124-1868
+2025-11-24,Matriz,WhatsApp,Cliente G,Manicure,Estética,228.69,89.73,S20251124-6925
+2025-11-24,Matriz,Referido,Cliente A,Asesoría 1h,Consultoría,737.29,188.58,S20251124-9520
+2025-11-24,Matriz,Web,Cliente E,Asesoría 1h,Consultoría,702.74,179.34,S20251124-9145
+2025-11-24,Matriz,Referido,Cliente I,Facial express,Wellness,436.43,182.4,S20251124-3006
+2025-11-24,Sucursal 2,Referido,Cliente B,Manicure,Estética,232.61,97.69,S20251124-6535
+2025-11-24,Matriz,Web,Cliente J,Asesoría 1h,Consultoría,752.21,182.02,S20251124-5539
+2025-11-24,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,694.38,175.09,S20251124-5519
+2025-11-24,Matriz,Web,Cliente C,Corte de cabello,Estética,297.12,113.19,S20251124-9830
+2025-11-24,Matriz,WhatsApp,Cliente F,Facial express,Wellness,448.34,211.23,S20251124-7551
+2025-11-24,Matriz,Referido,Cliente F,Asesoría 1h,Consultoría,773.26,191.95,S20251124-2795
+2025-11-24,Matriz,Instagram,Cliente F,Manicure,Estética,238.2,91.36,S20251124-4639
+2025-11-24,Sucursal 2,Referido,Cliente E,Manicure,Estética,224.3,92.5,S20251124-2301
+2025-11-25,Matriz,WhatsApp,Cliente B,Manicure,Estética,196.9,77.44,S20251125-4854
+2025-11-25,Sucursal 2,Web,Cliente F,Facial express,Wellness,419.28,204.58,S20251125-9538
+2025-11-25,Sucursal 2,Walk-in,Cliente B,Clase privada,Educación,472.83,141.17,S20251125-4401
+2025-11-25,Matriz,Walk-in,Cliente B,Masaje 60 min,Wellness,833.78,404.62,S20251125-7259
+2025-11-25,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,770.41,187.17,S20251125-7625
+2025-11-25,Matriz,Referido,Cliente E,Asesoría 1h,Consultoría,689.3,175.33,S20251125-9990
+2025-11-25,Sucursal 2,WhatsApp,Cliente H,Corte de cabello,Estética,267.92,108.32,S20251125-3459
+2025-11-25,Matriz,Walk-in,Cliente F,Asesoría 1h,Consultoría,690.27,162.74,S20251125-7356
+2025-11-25,Matriz,WhatsApp,Cliente A,Facial express,Wellness,429.77,187.56,S20251125-1005
+2025-11-25,Sucursal 2,Instagram,Cliente C,Masaje 60 min,Wellness,946.34,428.17,S20251125-1454
+2025-11-25,Matriz,Instagram,Cliente I,Facial express,Wellness,432.15,196.97,S20251125-1098
+2025-11-25,Matriz,WhatsApp,Cliente F,Manicure,Estética,203.58,81.94,S20251125-1723
+2025-11-26,Matriz,Referido,Cliente B,Manicure,Estética,209.94,83.99,S20251126-4621
+2025-11-26,Matriz,Walk-in,Cliente J,Corte de cabello,Estética,285.53,114.33,S20251126-2395
+2025-11-26,Sucursal 2,Instagram,Cliente B,Manicure,Estética,194.64,79.24,S20251126-4955
+2025-11-26,Matriz,WhatsApp,Cliente G,Corte de cabello,Estética,270.99,111.64,S20251126-2294
+2025-11-26,Matriz,Web,Cliente B,Manicure,Estética,220.8,88.28,S20251126-9407
+2025-11-26,Matriz,Instagram,Cliente A,Masaje 60 min,Wellness,917.89,404.79,S20251126-5886
+2025-11-26,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,501.12,148.69,S20251126-9336
+2025-11-26,Sucursal 2,WhatsApp,Cliente C,Manicure,Estética,225.1,92.58,S20251126-7060
+2025-11-26,Matriz,Referido,Cliente A,Masaje 60 min,Wellness,869.8,386.21,S20251126-9088
+2025-11-26,Sucursal 2,Walk-in,Cliente G,Manicure,Estética,212.79,89.9,S20251126-8265
+2025-11-26,Matriz,Walk-in,Cliente G,Manicure,Estética,213.04,85.04,S20251126-4815
+2025-11-26,Sucursal 2,WhatsApp,Cliente C,Corte de cabello,Estética,277.44,107.85,S20251126-6620
+2025-11-26,Sucursal 2,WhatsApp,Cliente H,Clase privada,Educación,511.52,152.19,S20251126-9276
+2025-11-26,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,782.64,190.18,S20251126-8412
+2025-11-26,Matriz,Referido,Cliente H,Asesoría 1h,Consultoría,760.92,203.31,S20251126-5945
+2025-11-26,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,290.45,116.19,S20251126-8856
+2025-11-26,Sucursal 2,Instagram,Cliente H,Asesoría 1h,Consultoría,778.6,187.51,S20251126-7175
+2025-11-27,Sucursal 2,WhatsApp,Cliente D,Corte de cabello,Estética,285.85,115.71,S20251127-9686
+2025-11-27,Matriz,WhatsApp,Cliente H,Clase privada,Educación,511.09,155.96,S20251127-8645
+2025-11-27,Matriz,Instagram,Cliente H,Corte de cabello,Estética,288.53,113.34,S20251127-9897
+2025-11-27,Matriz,Walk-in,Cliente A,Clase privada,Educación,489.72,142.35,S20251127-7004
+2025-11-27,Matriz,Web,Cliente D,Asesoría 1h,Consultoría,765.75,180.95,S20251127-3326
+2025-11-27,Matriz,WhatsApp,Cliente E,Corte de cabello,Estética,278.88,108.76,S20251127-9971
+2025-11-27,Matriz,Instagram,Cliente A,Asesoría 1h,Consultoría,756.34,202.08,S20251127-4733
+2025-11-27,Matriz,WhatsApp,Cliente D,Manicure,Estética,215.26,88.99,S20251127-1907
+2025-11-27,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,296.03,114.35,S20251127-3210
+2025-11-27,Matriz,Web,Cliente F,Clase privada,Educación,496.76,150.2,S20251127-7543
+2025-11-28,Matriz,WhatsApp,Cliente A,Manicure,Estética,223.17,88.1,S20251128-3526
+2025-11-28,Matriz,WhatsApp,Cliente J,Masaje 60 min,Wellness,936.71,423.69,S20251128-4352
+2025-11-28,Sucursal 2,Instagram,Cliente E,Masaje 60 min,Wellness,924.86,430.74,S20251128-8283
+2025-11-28,Matriz,Referido,Cliente F,Clase privada,Educación,537.09,160.8,S20251128-8655
+2025-11-28,Matriz,Web,Cliente E,Manicure,Estética,233.91,88.72,S20251128-2420
+2025-11-28,Sucursal 2,Referido,Cliente F,Masaje 60 min,Wellness,887.83,383.28,S20251128-7223
+2025-11-28,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,296.43,123.95,S20251128-7019
+2025-11-28,Matriz,WhatsApp,Cliente G,Clase privada,Educación,514.8,149.08,S20251128-4031
+2025-11-28,Matriz,WhatsApp,Cliente H,Clase privada,Educación,505.12,152.49,S20251128-4722
+2025-11-28,Matriz,WhatsApp,Cliente E,Facial express,Wellness,447.73,196.06,S20251128-8365
+2025-11-28,Matriz,Referido,Cliente G,Asesoría 1h,Consultoría,808.62,209.68,S20251128-4717
+2025-11-28,Matriz,Instagram,Cliente B,Corte de cabello,Estética,295.3,118.02,S20251128-1788
+2025-11-29,Sucursal 2,Instagram,Cliente F,Clase privada,Educación,518.22,158.13,S20251129-6975
+2025-11-29,Sucursal 2,Web,Cliente C,Clase privada,Educación,463.23,139.81,S20251129-1998
+2025-11-29,Sucursal 2,Referido,Cliente C,Clase privada,Educación,529.19,157.12,S20251129-8184
+2025-11-29,Matriz,Instagram,Cliente I,Corte de cabello,Estética,289.69,117.28,S20251129-3990
+2025-11-29,Sucursal 2,Instagram,Cliente H,Corte de cabello,Estética,288.23,117.47,S20251129-5669
+2025-11-29,Matriz,Walk-in,Cliente G,Asesoría 1h,Consultoría,762.18,192.81,S20251129-1606
+2025-11-29,Matriz,Walk-in,Cliente A,Clase privada,Educación,543.97,158.11,S20251129-4577
+2025-11-29,Matriz,WhatsApp,Cliente I,Facial express,Wellness,491.42,223.73,S20251129-3895
+2025-11-29,Matriz,WhatsApp,Cliente E,Facial express,Wellness,477.64,223.38,S20251129-6479
+2025-11-29,Sucursal 2,Referido,Cliente D,Corte de cabello,Estética,299.14,116.47,S20251129-4440
+2025-11-29,Sucursal 2,WhatsApp,Cliente J,Facial express,Wellness,484.57,225.56,S20251129-7722
+2025-11-29,Sucursal 2,Instagram,Cliente A,Masaje 60 min,Wellness,931.76,416.13,S20251129-9696
+2025-11-29,Sucursal 2,Walk-in,Cliente H,Corte de cabello,Estética,290.9,114.7,S20251129-1958
+2025-11-29,Matriz,Referido,Cliente H,Corte de cabello,Estética,284.53,116.39,S20251129-5814
+2025-11-29,Matriz,Walk-in,Cliente J,Corte de cabello,Estética,306.85,117.92,S20251129-2559
+2025-11-29,Matriz,WhatsApp,Cliente D,Facial express,Wellness,469.84,209.49,S20251129-3244
+2025-11-29,Matriz,Instagram,Cliente G,Manicure,Estética,237.78,98.18,S20251129-3271
+2025-11-29,Matriz,Walk-in,Cliente C,Asesoría 1h,Consultoría,800.66,207.26,S20251129-4640
+2025-11-30,Matriz,WhatsApp,Cliente J,Clase privada,Educación,518.72,158.76,S20251130-7411
+2025-11-30,Matriz,WhatsApp,Cliente D,Manicure,Estética,224.66,92.82,S20251130-8704
+2025-11-30,Matriz,Instagram,Cliente B,Asesoría 1h,Consultoría,734.7,177.66,S20251130-5758
+2025-11-30,Matriz,WhatsApp,Cliente A,Clase privada,Educación,517.58,159.73,S20251130-9363
+2025-11-30,Matriz,Referido,Cliente E,Manicure,Estética,234.62,93.69,S20251130-9875
+2025-11-30,Matriz,Instagram,Cliente C,Manicure,Estética,210.14,85.1,S20251130-4840
+2025-12-01,Sucursal 2,WhatsApp,Cliente A,Clase privada,Educación,529.33,156.12,S20251201-9367
+2025-12-01,Matriz,Walk-in,Cliente G,Facial express,Wellness,447.92,198.39,S20251201-5073
+2025-12-01,Sucursal 2,Walk-in,Cliente J,Masaje 60 min,Wellness,846.47,394.94,S20251201-1171
+2025-12-01,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,275.49,115.59,S20251201-2089
+2025-12-01,Sucursal 2,Walk-in,Cliente C,Manicure,Estética,216.6,82.17,S20251201-7344
+2025-12-01,Matriz,Instagram,Cliente H,Manicure,Estética,211.96,82.36,S20251201-8148
+2025-12-01,Matriz,Walk-in,Cliente J,Masaje 60 min,Wellness,875.16,391.19,S20251201-2464
+2025-12-01,Matriz,Instagram,Cliente J,Corte de cabello,Estética,275.94,115.82,S20251201-7649
+2025-12-01,Matriz,WhatsApp,Cliente J,Masaje 60 min,Wellness,819.61,357.63,S20251201-9435
+2025-12-01,Matriz,Walk-in,Cliente C,Clase privada,Educación,502.17,154.02,S20251201-7126
+2025-12-01,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,281.22,112.38,S20251201-7149
+2025-12-01,Matriz,Instagram,Cliente E,Masaje 60 min,Wellness,919.3,411.31,S20251201-3494
+2025-12-01,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,741.37,187.39,S20251201-6187
+2025-12-02,Matriz,Referido,Cliente A,Corte de cabello,Estética,250.6,100.27,S20251202-7042
+2025-12-02,Sucursal 2,Walk-in,Cliente F,Masaje 60 min,Wellness,828.0,375.43,S20251202-7338
+2025-12-02,Matriz,Walk-in,Cliente D,Manicure,Estética,207.31,86.0,S20251202-6166
+2025-12-02,Matriz,Referido,Cliente H,Clase privada,Educación,485.24,146.85,S20251202-5863
+2025-12-02,Matriz,Instagram,Cliente G,Corte de cabello,Estética,257.56,104.7,S20251202-4907
+2025-12-02,Matriz,Walk-in,Cliente F,Manicure,Estética,191.12,78.44,S20251202-6372
+2025-12-02,Matriz,Referido,Cliente J,Manicure,Estética,216.0,86.88,S20251202-2504
+2025-12-02,Matriz,Instagram,Cliente G,Manicure,Estética,214.53,82.22,S20251202-8185
+2025-12-02,Sucursal 2,WhatsApp,Cliente I,Manicure,Estética,204.86,79.75,S20251202-9535
+2025-12-02,Matriz,WhatsApp,Cliente H,Asesoría 1h,Consultoría,728.86,185.34,S20251202-7071
+2025-12-02,Sucursal 2,WhatsApp,Cliente F,Masaje 60 min,Wellness,908.3,396.03,S20251202-6532
+2025-12-02,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,687.32,173.98,S20251202-5240
+2025-12-02,Sucursal 2,WhatsApp,Cliente I,Facial express,Wellness,416.97,183.9,S20251202-8907
+2025-12-03,Matriz,Referido,Cliente F,Facial express,Wellness,461.0,207.44,S20251203-8297
+2025-12-03,Matriz,Web,Cliente D,Corte de cabello,Estética,273.61,113.0,S20251203-2765
+2025-12-03,Matriz,Instagram,Cliente A,Corte de cabello,Estética,278.7,106.8,S20251203-9448
+2025-12-03,Sucursal 2,WhatsApp,Cliente D,Clase privada,Educación,495.73,148.68,S20251203-2294
+2025-12-03,Sucursal 2,Referido,Cliente C,Masaje 60 min,Wellness,875.07,405.72,S20251203-7175
+2025-12-03,Matriz,Referido,Cliente B,Corte de cabello,Estética,283.09,115.57,S20251203-6367
+2025-12-03,Matriz,WhatsApp,Cliente G,Corte de cabello,Estética,289.78,115.03,S20251203-9728
+2025-12-04,Matriz,Instagram,Cliente F,Asesoría 1h,Consultoría,743.78,186.6,S20251204-3598
+2025-12-04,Sucursal 2,Instagram,Cliente A,Clase privada,Educación,493.0,154.32,S20251204-8261
+2025-12-04,Matriz,Walk-in,Cliente E,Asesoría 1h,Consultoría,725.19,174.32,S20251204-3587
+2025-12-04,Sucursal 2,Walk-in,Cliente E,Asesoría 1h,Consultoría,767.51,191.01,S20251204-2868
+2025-12-04,Matriz,Instagram,Cliente J,Clase privada,Educación,472.94,145.12,S20251204-2332
+2025-12-04,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,289.0,112.87,S20251204-7623
+2025-12-04,Matriz,Instagram,Cliente I,Asesoría 1h,Consultoría,716.74,183.75,S20251204-4871
+2025-12-04,Matriz,Referido,Cliente G,Clase privada,Educación,515.12,158.39,S20251204-6500
+2025-12-04,Matriz,Walk-in,Cliente C,Manicure,Estética,217.83,89.52,S20251204-5561
+2025-12-04,Matriz,Instagram,Cliente D,Facial express,Wellness,480.76,221.56,S20251204-4330
+2025-12-04,Matriz,Web,Cliente H,Asesoría 1h,Consultoría,772.55,200.19,S20251204-4765
+2025-12-04,Sucursal 2,Instagram,Cliente B,Masaje 60 min,Wellness,920.83,415.76,S20251204-4065
+2025-12-04,Matriz,Walk-in,Cliente A,Masaje 60 min,Wellness,916.4,425.42,S20251204-5670
+2025-12-04,Matriz,WhatsApp,Cliente A,Clase privada,Educación,508.26,156.04,S20251204-3781
+2025-12-04,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,741.61,185.49,S20251204-3828
+2025-12-04,Sucursal 2,Referido,Cliente B,Corte de cabello,Estética,264.94,109.08,S20251204-8412
+2025-12-04,Matriz,Walk-in,Cliente G,Asesoría 1h,Consultoría,763.49,185.68,S20251204-5009
+2025-12-04,Matriz,Instagram,Cliente G,Corte de cabello,Estética,286.15,112.13,S20251204-3316
+2025-12-05,Matriz,WhatsApp,Cliente E,Clase privada,Educación,537.63,170.9,S20251205-2374
+2025-12-05,Sucursal 2,Walk-in,Cliente D,Masaje 60 min,Wellness,953.76,421.23,S20251205-8154
+2025-12-05,Matriz,WhatsApp,Cliente I,Asesoría 1h,Consultoría,776.31,196.0,S20251205-4885
+2025-12-05,Sucursal 2,WhatsApp,Cliente G,Corte de cabello,Estética,290.09,118.55,S20251205-8783
+2025-12-05,Sucursal 2,WhatsApp,Cliente J,Clase privada,Educación,487.78,152.62,S20251205-7524
+2025-12-05,Matriz,WhatsApp,Cliente B,Masaje 60 min,Wellness,942.15,424.3,S20251205-9593
+2025-12-05,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,309.6,127.6,S20251205-1158
+2025-12-05,Sucursal 2,Instagram,Cliente E,Clase privada,Educación,489.4,141.06,S20251205-3027
+2025-12-05,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,979.42,436.17,S20251205-7596
+2025-12-05,Matriz,WhatsApp,Cliente D,Facial express,Wellness,456.39,210.36,S20251205-1919
+2025-12-05,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,292.83,118.61,S20251205-6126
+2025-12-05,Matriz,Walk-in,Cliente G,Clase privada,Educación,508.46,150.57,S20251205-8386
+2025-12-06,Sucursal 2,WhatsApp,Cliente H,Corte de cabello,Estética,292.02,117.8,S20251206-3857
+2025-12-06,Matriz,Walk-in,Cliente J,Clase privada,Educación,546.27,156.17,S20251206-4150
+2025-12-06,Matriz,WhatsApp,Cliente B,Facial express,Wellness,457.71,201.45,S20251206-6964
+2025-12-06,Matriz,Web,Cliente J,Clase privada,Educación,527.32,154.78,S20251206-4732
+2025-12-06,Matriz,Walk-in,Cliente B,Corte de cabello,Estética,294.75,121.73,S20251206-9201
+2025-12-06,Matriz,WhatsApp,Cliente F,Corte de cabello,Estética,295.51,122.43,S20251206-7265
+2025-12-06,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,786.71,186.23,S20251206-4936
+2025-12-06,Matriz,Instagram,Cliente H,Asesoría 1h,Consultoría,786.13,198.2,S20251206-3906
+2025-12-06,Matriz,WhatsApp,Cliente G,Corte de cabello,Estética,286.46,114.07,S20251206-7552
+2025-12-07,Matriz,Walk-in,Cliente H,Clase privada,Educación,524.79,159.56,S20251207-9827
+2025-12-07,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,717.99,172.77,S20251207-6021
+2025-12-07,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,287.1,116.8,S20251207-2657
+2025-12-07,Matriz,WhatsApp,Cliente J,Manicure,Estética,209.64,83.34,S20251207-3274
+2025-12-07,Matriz,Referido,Cliente I,Asesoría 1h,Consultoría,752.03,193.41,S20251207-1476
+2025-12-07,Matriz,Referido,Cliente F,Asesoría 1h,Consultoría,773.88,206.8,S20251207-4401
+2025-12-07,Matriz,Referido,Cliente B,Manicure,Estética,214.12,81.14,S20251207-9990
+2025-12-07,Sucursal 2,Walk-in,Cliente J,Masaje 60 min,Wellness,896.47,415.43,S20251207-5381
+2025-12-07,Matriz,Walk-in,Cliente J,Corte de cabello,Estética,267.65,103.71,S20251207-9591
+2025-12-07,Matriz,Walk-in,Cliente C,Clase privada,Educación,504.56,151.5,S20251207-8589
+2025-12-08,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,788.11,194.24,S20251208-2205
+2025-12-08,Matriz,Instagram,Cliente D,Corte de cabello,Estética,308.95,126.82,S20251208-4807
+2025-12-08,Sucursal 2,Instagram,Cliente H,Manicure,Estética,227.81,87.61,S20251208-9998
+2025-12-08,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,764.17,201.42,S20251208-3988
+2025-12-08,Matriz,Walk-in,Cliente F,Manicure,Estética,217.8,91.76,S20251208-9813
+2025-12-08,Matriz,Instagram,Cliente F,Facial express,Wellness,464.4,216.64,S20251208-6129
+2025-12-08,Matriz,Instagram,Cliente E,Manicure,Estética,223.89,92.32,S20251208-4642
+2025-12-08,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,260.71,103.88,S20251208-5702
+2025-12-08,Matriz,Instagram,Cliente E,Corte de cabello,Estética,275.07,110.35,S20251208-2092
+2025-12-08,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,737.79,177.71,S20251208-2880
+2025-12-08,Sucursal 2,Walk-in,Cliente J,Facial express,Wellness,457.31,207.73,S20251208-9382
+2025-12-08,Matriz,WhatsApp,Cliente G,Masaje 60 min,Wellness,899.52,416.08,S20251208-7069
+2025-12-08,Matriz,Instagram,Cliente D,Masaje 60 min,Wellness,886.97,410.2,S20251208-9102
+2025-12-09,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,274.13,106.78,S20251209-8038
+2025-12-09,Matriz,Instagram,Cliente F,Manicure,Estética,215.83,85.62,S20251209-7266
+2025-12-09,Matriz,WhatsApp,Cliente G,Manicure,Estética,211.94,83.77,S20251209-5594
+2025-12-09,Sucursal 2,Instagram,Cliente G,Facial express,Wellness,449.87,205.32,S20251209-3777
+2025-12-09,Matriz,Instagram,Cliente F,Facial express,Wellness,382.78,167.38,S20251209-7037
+2025-12-09,Matriz,Referido,Cliente F,Asesoría 1h,Consultoría,676.76,167.78,S20251209-6557
+2025-12-09,Sucursal 2,Walk-in,Cliente B,Facial express,Wellness,439.11,198.01,S20251209-2417
+2025-12-09,Matriz,Instagram,Cliente C,Clase privada,Educación,442.21,124.27,S20251209-4846
+2025-12-09,Matriz,WhatsApp,Cliente I,Clase privada,Educación,474.93,141.24,S20251209-3957
+2025-12-09,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,274.64,111.67,S20251209-1611
+2025-12-09,Matriz,Instagram,Cliente F,Clase privada,Educación,479.62,149.86,S20251209-4408
+2025-12-10,Matriz,Instagram,Cliente I,Corte de cabello,Estética,283.87,115.96,S20251210-3721
+2025-12-10,Matriz,Referido,Cliente J,Manicure,Estética,215.95,87.41,S20251210-5878
+2025-12-10,Matriz,WhatsApp,Cliente A,Masaje 60 min,Wellness,960.82,417.93,S20251210-6092
+2025-12-10,Matriz,WhatsApp,Cliente E,Facial express,Wellness,427.6,189.73,S20251210-1490
+2025-12-10,Matriz,Web,Cliente C,Clase privada,Educación,522.09,156.88,S20251210-5851
+2025-12-10,Sucursal 2,Walk-in,Cliente G,Manicure,Estética,213.54,86.92,S20251210-2068
+2025-12-10,Matriz,Instagram,Cliente B,Clase privada,Educación,498.78,149.58,S20251210-6854
+2025-12-10,Matriz,Walk-in,Cliente E,Manicure,Estética,208.38,78.72,S20251210-6453
+2025-12-10,Matriz,Instagram,Cliente B,Clase privada,Educación,508.78,150.12,S20251210-2055
+2025-12-10,Sucursal 2,Walk-in,Cliente A,Manicure,Estética,226.17,95.91,S20251210-2729
+2025-12-10,Matriz,WhatsApp,Cliente C,Masaje 60 min,Wellness,929.92,403.44,S20251210-4069
+2025-12-10,Matriz,WhatsApp,Cliente F,Masaje 60 min,Wellness,909.59,402.17,S20251210-2753
+2025-12-10,Sucursal 2,Referido,Cliente C,Masaje 60 min,Wellness,911.24,421.07,S20251210-7559
+2025-12-10,Sucursal 2,Instagram,Cliente F,Corte de cabello,Estética,276.55,112.51,S20251210-6847
+2025-12-10,Sucursal 2,Instagram,Cliente J,Corte de cabello,Estética,281.67,114.35,S20251210-7274
+2025-12-10,Sucursal 2,Walk-in,Cliente G,Facial express,Wellness,465.26,209.08,S20251210-6124
+2025-12-10,Matriz,WhatsApp,Cliente F,Facial express,Wellness,470.43,219.93,S20251210-4849
+2025-12-11,Sucursal 2,Walk-in,Cliente I,Corte de cabello,Estética,270.39,107.69,S20251211-2915
+2025-12-11,Matriz,Instagram,Cliente F,Manicure,Estética,219.84,82.9,S20251211-1066
+2025-12-11,Matriz,Referido,Cliente C,Clase privada,Educación,482.19,150.19,S20251211-3054
+2025-12-11,Sucursal 2,Instagram,Cliente E,Masaje 60 min,Wellness,921.46,415.68,S20251211-7041
+2025-12-11,Sucursal 2,Walk-in,Cliente J,Manicure,Estética,221.96,91.37,S20251211-6559
+2025-12-11,Matriz,Web,Cliente B,Clase privada,Educación,476.83,149.45,S20251211-7016
+2025-12-12,Sucursal 2,Referido,Cliente H,Corte de cabello,Estética,287.5,113.74,S20251212-9555
+2025-12-12,Sucursal 2,Walk-in,Cliente F,Corte de cabello,Estética,282.0,113.88,S20251212-9531
+2025-12-12,Matriz,Walk-in,Cliente H,Facial express,Wellness,456.58,204.96,S20251212-8398
+2025-12-12,Matriz,Referido,Cliente H,Corte de cabello,Estética,283.51,117.29,S20251212-9760
+2025-12-12,Matriz,WhatsApp,Cliente A,Asesoría 1h,Consultoría,828.17,202.33,S20251212-1342
+2025-12-12,Matriz,Walk-in,Cliente J,Asesoría 1h,Consultoría,745.06,179.06,S20251212-2530
+2025-12-12,Sucursal 2,Referido,Cliente I,Manicure,Estética,238.06,91.46,S20251212-6427
+2025-12-12,Matriz,WhatsApp,Cliente C,Asesoría 1h,Consultoría,759.22,189.22,S20251212-7714
+2025-12-12,Matriz,Web,Cliente F,Manicure,Estética,244.39,97.87,S20251212-4888
+2025-12-12,Sucursal 2,Walk-in,Cliente C,Facial express,Wellness,466.97,214.29,S20251212-1426
+2025-12-12,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,274.02,106.0,S20251212-1541
+2025-12-12,Matriz,WhatsApp,Cliente B,Clase privada,Educación,544.82,168.72,S20251212-1464
+2025-12-12,Sucursal 2,WhatsApp,Cliente C,Asesoría 1h,Consultoría,804.46,203.46,S20251212-4818
+2025-12-13,Sucursal 2,Referido,Cliente G,Masaje 60 min,Wellness,933.57,417.03,S20251213-8837
+2025-12-13,Sucursal 2,Walk-in,Cliente A,Corte de cabello,Estética,314.46,122.05,S20251213-5592
+2025-12-13,Matriz,Instagram,Cliente B,Masaje 60 min,Wellness,992.35,445.86,S20251213-8321
+2025-12-13,Matriz,Walk-in,Cliente D,Masaje 60 min,Wellness,886.41,405.44,S20251213-3283
+2025-12-13,Matriz,WhatsApp,Cliente A,Clase privada,Educación,508.21,154.28,S20251213-8112
+2025-12-13,Matriz,Walk-in,Cliente G,Facial express,Wellness,479.19,230.49,S20251213-7226
+2025-12-14,Matriz,WhatsApp,Cliente B,Asesoría 1h,Consultoría,732.23,172.29,S20251214-4696
+2025-12-14,Matriz,Instagram,Cliente G,Corte de cabello,Estética,284.58,116.02,S20251214-6214
+2025-12-14,Sucursal 2,WhatsApp,Cliente E,Corte de cabello,Estética,277.26,108.45,S20251214-1899
+2025-12-14,Sucursal 2,Instagram,Cliente G,Asesoría 1h,Consultoría,764.74,195.14,S20251214-3030
+2025-12-14,Matriz,Instagram,Cliente D,Facial express,Wellness,442.58,204.12,S20251214-6352
+2025-12-14,Matriz,WhatsApp,Cliente G,Manicure,Estética,220.5,88.01,S20251214-7980
+2025-12-15,Sucursal 2,Web,Cliente F,Corte de cabello,Estética,266.69,104.59,S20251215-3202
+2025-12-15,Matriz,WhatsApp,Cliente H,Facial express,Wellness,461.95,215.65,S20251215-1871
+2025-12-15,Sucursal 2,Walk-in,Cliente D,Facial express,Wellness,470.49,211.19,S20251215-3029
+2025-12-15,Matriz,Referido,Cliente J,Manicure,Estética,218.68,85.26,S20251215-2682
+2025-12-15,Sucursal 2,Referido,Cliente D,Facial express,Wellness,435.96,194.09,S20251215-2586
+2025-12-15,Matriz,Referido,Cliente G,Corte de cabello,Estética,290.74,120.42,S20251215-9334
+2025-12-15,Matriz,Walk-in,Cliente D,Corte de cabello,Estética,283.99,115.52,S20251215-8521
+2025-12-16,Matriz,Instagram,Cliente D,Manicure,Estética,201.21,80.05,S20251216-6357
+2025-12-16,Matriz,WhatsApp,Cliente I,Facial express,Wellness,439.35,198.07,S20251216-7408
+2025-12-16,Matriz,Web,Cliente B,Masaje 60 min,Wellness,874.76,378.43,S20251216-3750
+2025-12-16,Matriz,Instagram,Cliente C,Clase privada,Educación,503.58,149.68,S20251216-1948
+2025-12-16,Sucursal 2,Referido,Cliente F,Corte de cabello,Estética,259.36,104.07,S20251216-7093
+2025-12-16,Matriz,Instagram,Cliente C,Manicure,Estética,178.31,70.62,S20251216-9413
+2025-12-16,Matriz,WhatsApp,Cliente C,Clase privada,Educación,512.63,151.13,S20251216-5536
+2025-12-16,Sucursal 2,WhatsApp,Cliente G,Manicure,Estética,216.83,82.39,S20251216-4069
+2025-12-16,Matriz,WhatsApp,Cliente G,Facial express,Wellness,403.55,172.98,S20251216-5719
+2025-12-17,Matriz,WhatsApp,Cliente B,Clase privada,Educación,527.24,149.24,S20251217-1591
+2025-12-17,Sucursal 2,Walk-in,Cliente H,Corte de cabello,Estética,283.17,110.47,S20251217-2415
+2025-12-17,Matriz,WhatsApp,Cliente A,Clase privada,Educación,512.87,148.9,S20251217-6646
+2025-12-17,Sucursal 2,Referido,Cliente J,Corte de cabello,Estética,272.34,110.14,S20251217-5075
+2025-12-17,Matriz,Instagram,Cliente B,Facial express,Wellness,418.76,176.94,S20251217-5177
+2025-12-17,Matriz,Walk-in,Cliente C,Corte de cabello,Estética,302.32,121.2,S20251217-2804
+2025-12-17,Matriz,Walk-in,Cliente B,Clase privada,Educación,509.85,152.97,S20251217-2259
+2025-12-18,Sucursal 2,Walk-in,Cliente I,Corte de cabello,Estética,284.01,113.63,S20251218-5943
+2025-12-18,Sucursal 2,Walk-in,Cliente F,Corte de cabello,Estética,284.55,109.6,S20251218-3851
+2025-12-18,Sucursal 2,WhatsApp,Cliente J,Corte de cabello,Estética,250.93,98.38,S20251218-5915
+2025-12-18,Matriz,Walk-in,Cliente H,Asesoría 1h,Consultoría,796.45,195.24,S20251218-8130
+2025-12-18,Matriz,Referido,Cliente E,Asesoría 1h,Consultoría,695.2,181.74,S20251218-5326
+2025-12-18,Sucursal 2,Instagram,Cliente D,Masaje 60 min,Wellness,937.41,414.45,S20251218-8604
+2025-12-18,Matriz,Walk-in,Cliente D,Manicure,Estética,226.68,92.14,S20251218-7733
+2025-12-18,Matriz,Instagram,Cliente A,Facial express,Wellness,427.65,199.46,S20251218-8524
+2025-12-18,Matriz,Referido,Cliente E,Manicure,Estética,225.73,91.55,S20251218-9210
+2025-12-19,Matriz,WhatsApp,Cliente G,Manicure,Estética,241.34,91.0,S20251219-1448
+2025-12-19,Matriz,Walk-in,Cliente D,Facial express,Wellness,470.64,221.74,S20251219-7442
+2025-12-19,Matriz,Instagram,Cliente E,Manicure,Estética,242.93,92.95,S20251219-6819
+2025-12-19,Matriz,WhatsApp,Cliente F,Manicure,Estética,237.01,93.01,S20251219-7180
+2025-12-19,Matriz,WhatsApp,Cliente F,Asesoría 1h,Consultoría,800.07,195.56,S20251219-8328
+2025-12-19,Matriz,Referido,Cliente C,Manicure,Estética,243.85,103.76,S20251219-8538
+2025-12-19,Matriz,WhatsApp,Cliente F,Masaje 60 min,Wellness,986.54,458.96,S20251219-1037
+2025-12-20,Matriz,Referido,Cliente C,Manicure,Estética,233.37,93.02,S20251220-7368
+2025-12-20,Matriz,Instagram,Cliente I,Manicure,Estética,245.46,100.93,S20251220-9627
+2025-12-20,Matriz,Referido,Cliente D,Facial express,Wellness,479.6,212.23,S20251220-1804
+2025-12-20,Matriz,Walk-in,Cliente E,Facial express,Wellness,453.0,209.67,S20251220-5371
+2025-12-20,Sucursal 2,Instagram,Cliente B,Corte de cabello,Estética,305.11,122.4,S20251220-2438
+2025-12-20,Matriz,WhatsApp,Cliente C,Facial express,Wellness,475.92,205.5,S20251220-3321
+2025-12-20,Matriz,WhatsApp,Cliente D,Asesoría 1h,Consultoría,767.81,186.86,S20251220-8575
+2025-12-21,Matriz,Web,Cliente B,Corte de cabello,Estética,287.07,114.45,S20251221-5012
+2025-12-21,Matriz,Instagram,Cliente F,Manicure,Estética,220.7,86.55,S20251221-8187
+2025-12-21,Sucursal 2,Referido,Cliente B,Asesoría 1h,Consultoría,754.81,179.8,S20251221-6290
+2025-12-21,Matriz,WhatsApp,Cliente H,Masaje 60 min,Wellness,965.86,436.17,S20251221-5207
+2025-12-21,Matriz,Referido,Cliente E,Asesoría 1h,Consultoría,767.29,194.83,S20251221-4420
+2025-12-21,Matriz,WhatsApp,Cliente E,Asesoría 1h,Consultoría,727.29,189.75,S20251221-8977
+2025-12-22,Matriz,WhatsApp,Cliente J,Corte de cabello,Estética,282.92,112.97,S20251222-7661
+2025-12-22,Matriz,Web,Cliente C,Asesoría 1h,Consultoría,783.47,191.12,S20251222-9284
+2025-12-22,Matriz,WhatsApp,Cliente C,Facial express,Wellness,463.45,220.16,S20251222-1015
+2025-12-22,Matriz,Referido,Cliente C,Asesoría 1h,Consultoría,738.42,187.63,S20251222-4755
+2025-12-22,Sucursal 2,WhatsApp,Cliente D,Masaje 60 min,Wellness,856.01,389.17,S20251222-5949
+2025-12-22,Sucursal 2,Walk-in,Cliente E,Asesoría 1h,Consultoría,761.47,181.64,S20251222-4168
+2025-12-22,Matriz,Walk-in,Cliente E,Corte de cabello,Estética,299.26,127.39,S20251222-6851
+2025-12-22,Matriz,WhatsApp,Cliente J,Facial express,Wellness,417.97,191.04,S20251222-4799
+2025-12-22,Matriz,WhatsApp,Cliente B,Clase privada,Educación,493.65,147.41,S20251222-9665
+2025-12-22,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,285.67,114.79,S20251222-9436
+2025-12-23,Matriz,WhatsApp,Cliente E,Clase privada,Educación,472.97,143.5,S20251223-8168
+2025-12-23,Matriz,WhatsApp,Cliente A,Manicure,Estética,206.51,83.37,S20251223-8377
+2025-12-23,Sucursal 2,Referido,Cliente B,Clase privada,Educación,463.94,143.24,S20251223-5328
+2025-12-23,Sucursal 2,Instagram,Cliente B,Asesoría 1h,Consultoría,772.16,193.72,S20251223-1286
+2025-12-23,Matriz,Walk-in,Cliente G,Corte de cabello,Estética,263.73,110.05,S20251223-9639
+2025-12-23,Matriz,Web,Cliente J,Manicure,Estética,193.3,77.1,S20251223-6444
+2025-12-23,Matriz,WhatsApp,Cliente G,Manicure,Estética,200.2,78.94,S20251223-3589
+2025-12-23,Matriz,Instagram,Cliente E,Clase privada,Educación,456.31,136.03,S20251223-5550
+2025-12-23,Matriz,Instagram,Cliente A,Clase privada,Educación,499.51,146.36,S20251223-9008
+2025-12-24,Matriz,Instagram,Cliente A,Corte de cabello,Estética,278.35,115.35,S20251224-1836
+2025-12-24,Sucursal 2,Instagram,Cliente H,Asesoría 1h,Consultoría,767.4,196.48,S20251224-7974
+2025-12-24,Matriz,WhatsApp,Cliente D,Corte de cabello,Estética,279.34,110.21,S20251224-7574
+2025-12-24,Matriz,Walk-in,Cliente F,Corte de cabello,Estética,275.62,109.17,S20251224-4049
+2025-12-24,Sucursal 2,Referido,Cliente H,Asesoría 1h,Consultoría,712.32,165.81,S20251224-6536
+2025-12-24,Sucursal 2,WhatsApp,Cliente J,Corte de cabello,Estética,274.67,110.74,S20251224-3945
+2025-12-24,Matriz,WhatsApp,Cliente A,Manicure,Estética,215.42,89.08,S20251224-4909
+2025-12-24,Matriz,Instagram,Cliente B,Facial express,Wellness,471.52,212.96,S20251224-3843
+2025-12-24,Matriz,Web,Cliente B,Corte de cabello,Estética,276.69,112.27,S20251224-9988
+2025-12-25,Matriz,WhatsApp,Cliente H,Corte de cabello,Estética,274.67,109.26,S20251225-9953
+2025-12-25,Matriz,Instagram,Cliente B,Clase privada,Educación,483.88,142.46,S20251225-1672
+2025-12-25,Matriz,WhatsApp,Cliente E,Facial express,Wellness,461.0,205.1,S20251225-1660
+2025-12-25,Matriz,Referido,Cliente C,Asesoría 1h,Consultoría,765.85,191.67,S20251225-3242
+2025-12-25,Matriz,Web,Cliente G,Corte de cabello,Estética,281.24,113.74,S20251225-3039
+2025-12-25,Matriz,Walk-in,Cliente I,Manicure,Estética,201.03,79.48,S20251225-6884
+2025-12-25,Matriz,Referido,Cliente G,Asesoría 1h,Consultoría,759.93,198.43,S20251225-9673
+2025-12-25,Matriz,Referido,Cliente H,Corte de cabello,Estética,286.33,123.39,S20251225-9141
+2025-12-25,Matriz,WhatsApp,Cliente J,Masaje 60 min,Wellness,948.27,429.19,S20251225-5970
+2025-12-25,Matriz,Referido,Cliente I,Corte de cabello,Estética,266.25,105.71,S20251225-6099
+2025-12-25,Matriz,Walk-in,Cliente I,Manicure,Estética,218.51,87.77,S20251225-6779
+2025-12-25,Matriz,WhatsApp,Cliente C,Corte de cabello,Estética,284.79,109.59,S20251225-4502
+2025-12-25,Matriz,Instagram,Cliente E,Asesoría 1h,Consultoría,766.45,190.25,S20251225-6057
+2025-12-26,Sucursal 2,Instagram,Cliente B,Clase privada,Educación,512.05,147.91,S20251226-6622
+2025-12-26,Sucursal 2,Referido,Cliente I,Facial express,Wellness,477.22,211.7,S20251226-2203
+2025-12-26,Sucursal 2,Web,Cliente E,Manicure,Estética,210.65,84.52,S20251226-9553
+2025-12-26,Sucursal 2,Instagram,Cliente H,Asesoría 1h,Consultoría,782.35,186.09,S20251226-5857
+2025-12-26,Sucursal 2,WhatsApp,Cliente C,Asesoría 1h,Consultoría,808.23,200.54,S20251226-1240
+2025-12-26,Matriz,Referido,Cliente D,Facial express,Wellness,480.29,208.3,S20251226-3217
+2025-12-26,Matriz,Web,Cliente E,Facial express,Wellness,462.78,210.67,S20251226-9585
+2025-12-26,Matriz,Referido,Cliente J,Clase privada,Educación,539.35,158.54,S20251226-2494
+2025-12-26,Matriz,Referido,Cliente B,Facial express,Wellness,423.15,191.74,S20251226-7856
+2025-12-26,Matriz,Web,Cliente B,Corte de cabello,Estética,291.58,121.51,S20251226-4750
+2025-12-26,Sucursal 2,WhatsApp,Cliente E,Manicure,Estética,221.74,89.96,S20251226-4276
+2025-12-26,Matriz,Web,Cliente E,Manicure,Estética,217.54,87.81,S20251226-6583
+2025-12-26,Matriz,Instagram,Cliente F,Asesoría 1h,Consultoría,776.43,195.44,S20251226-6852
+2025-12-26,Matriz,Instagram,Cliente F,Facial express,Wellness,471.36,211.03,S20251226-3573
+2025-12-26,Matriz,Walk-in,Cliente G,Facial express,Wellness,502.11,233.93,S20251226-6501
+2025-12-26,Sucursal 2,WhatsApp,Cliente C,Corte de cabello,Estética,294.18,114.45,S20251226-3243
+2025-12-27,Sucursal 2,Walk-in,Cliente B,Manicure,Estética,223.54,92.29,S20251227-2897
+2025-12-27,Matriz,Referido,Cliente B,Masaje 60 min,Wellness,946.9,416.98,S20251227-4125
+2025-12-27,Matriz,Walk-in,Cliente C,Asesoría 1h,Consultoría,766.66,199.54,S20251227-6779
+2025-12-27,Matriz,Web,Cliente J,Corte de cabello,Estética,295.55,115.15,S20251227-8293
+2025-12-27,Matriz,Instagram,Cliente G,Corte de cabello,Estética,311.86,126.18,S20251227-6554
+2025-12-27,Sucursal 2,WhatsApp,Cliente C,Corte de cabello,Estética,277.79,106.98,S20251227-4145
+2025-12-27,Matriz,WhatsApp,Cliente J,Asesoría 1h,Consultoría,797.52,195.0,S20251227-2358
+2025-12-27,Matriz,Referido,Cliente B,Asesoría 1h,Consultoría,773.94,204.03,S20251227-9012
+2025-12-27,Sucursal 2,Referido,Cliente H,Corte de cabello,Estética,317.14,133.76,S20251227-2036
+2025-12-27,Matriz,Walk-in,Cliente J,Clase privada,Educación,535.29,161.97,S20251227-8614
+2025-12-27,Matriz,Instagram,Cliente A,Corte de cabello,Estética,280.95,108.49,S20251227-9006
+2025-12-27,Matriz,Walk-in,Cliente H,Manicure,Estética,232.18,93.37,S20251227-9908
+2025-12-27,Matriz,Walk-in,Cliente G,Manicure,Estética,240.1,98.49,S20251227-9370
+2025-12-27,Matriz,WhatsApp,Cliente G,Manicure,Estética,235.7,96.13,S20251227-6372
+2025-12-27,Matriz,Instagram,Cliente I,Clase privada,Educación,531.14,165.79,S20251227-9569
+2025-12-27,Matriz,WhatsApp,Cliente D,Facial express,Wellness,452.5,215.99,S20251227-8922
+2025-12-28,Sucursal 2,Referido,Cliente E,Corte de cabello,Estética,287.1,110.35,S20251228-2712
+2025-12-28,Matriz,Walk-in,Cliente F,Clase privada,Educación,506.39,159.96,S20251228-6761
+2025-12-28,Matriz,Walk-in,Cliente H,Facial express,Wellness,439.8,201.31,S20251228-2819
+2025-12-28,Sucursal 2,Web,Cliente F,Clase privada,Educación,499.45,156.63,S20251228-3329
+2025-12-28,Matriz,Instagram,Cliente C,Manicure,Estética,222.43,87.44,S20251228-1283
+2025-12-28,Matriz,WhatsApp,Cliente I,Corte de cabello,Estética,285.59,116.03,S20251228-6731
+2025-12-28,Sucursal 2,Referido,Cliente C,Masaje 60 min,Wellness,905.5,401.28,S20251228-5367
+2025-12-28,Sucursal 2,Web,Cliente B,Asesoría 1h,Consultoría,709.08,177.29,S20251228-6637
+2025-12-28,Matriz,Instagram,Cliente F,Facial express,Wellness,421.62,185.06,S20251228-4342
